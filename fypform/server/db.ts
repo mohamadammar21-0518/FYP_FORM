@@ -9,7 +9,7 @@ export function getDb() {
   if (!_db) {
     const url = process.env.DATABASE_URL;
     if (!url) throw new Error("DATABASE_URL environment variable is not set");
-    const pool = new Pool({ connectionString: url, ssl: { rejectUnauthorized: false } });
+    const pool = new Pool({ connectionString: url, ssl: process.env.DATABASE_SSL === "disable" ? false : { rejectUnauthorized: true } });
     _db = drizzle(pool);
   }
   return _db;

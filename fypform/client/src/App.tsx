@@ -1,3 +1,4 @@
+import Advisor from "./pages/Advisor";
 import { Toaster } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import NotFound from "@/pages/NotFound";
@@ -6,11 +7,14 @@ import { Route, Switch } from "wouter";
 import ErrorBoundary from "./components/ErrorBoundary";
 import { ThemeProvider } from "./contexts/ThemeContext";
 import Home from "./pages/Home";
+import StudentPreview from "./pages/StudentPreview";
 
 function Router() {
   return (
     <Switch>
-      <Route path="/" component={Home} />
+      <Route path="/">{import.meta.env.DEV ? <StudentPreview /> : <Home />}</Route>
+      <Route path="/student-form">{() => <Home />}</Route>
+      <Route path="/advisor" component={Advisor} />
       <Route path="/admin" component={Admin} />
       <Route path="/404" component={NotFound} />
       <Route component={NotFound} />

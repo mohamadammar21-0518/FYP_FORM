@@ -1,3 +1,4 @@
+import "dotenv/config";
 import { defineConfig } from "drizzle-kit";
 
 const connectionString = process.env.DATABASE_URL;
@@ -11,6 +12,6 @@ export default defineConfig({
   dialect: "postgresql",
   dbCredentials: {
     url: connectionString,
-    ssl: true,
+    ssl: process.env.DATABASE_SSL === "disable" ? false : { rejectUnauthorized: true },
   },
 });

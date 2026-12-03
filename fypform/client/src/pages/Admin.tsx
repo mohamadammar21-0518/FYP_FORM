@@ -1,16 +1,26 @@
+import {Directory} from "@/components/Directory";
 import { useState } from "react";
 import { trpc } from "@/lib/trpc";
-import type { CourseAttendanceEntry } from "@shared/courses";
+import { formatIntake, intakeList, type CourseAttendanceEntry } from "@shared/courses";
+import { useQueryClient } from "@tanstack/react-query";
+
 import { Lock, LogOut, Download, Users, BookOpen, AlertCircle, Trash2, Trash, X, Search, ChevronDown, ChevronUp } from "lucide-react";
 
-const STORAGE_KEY = "fyp_admin_pw";
+function csvCell(value: string | number | null) {
+  let text = String(value ?? "");
+  if (typeof value === "string" && /^[\s\uFEFF]*[=+@-]|^[\t\r\n]/.test(text)) {
+    text = "'" + text;
+  }
+  return '"' + text.replaceAll('"', '""') + '"';
+}
 
 type Submission = {
   id: number;
   fullName: string;
   studentId: string;
-  intakeYear: "2026/2027 October" | "2026/27 March";
-  semester: string;
+  studentAdvisor: string | null;
+  intakeYear: typeof intakeList[number];
+  semester: string | null;
   courseAttendance: CourseAttendanceEntry[];
   gpa: string | null;
   cgpa: string | null;
@@ -18,7 +28,7 @@ type Submission = {
 };
 
 export default function Admin() {
-  const [password, setPassword] = useState(() => sessionStorage.getItem(STORAGE_KEY) ?? "");
+  const [password, setPassword] = useState("");
   const [inputPw, setInputPw] = useState("");
   const [loginError, setLoginError] = useState("");
   const [confirmDeleteId, setConfirmDeleteId] = useState<number | null>(null);
@@ -27,11 +37,14 @@ export default function Admin() {
   const [expandedId, setExpandedId] = useState<number | null>(null);
   const [filterSemester, setFilterSemester] = useState("");
 
+  const [filterIntake, setFilterIntake] = useState("");
+  const queryClient = useQueryClient();
+
   const isLoggedIn = password.length > 0;
   const utils = trpc.useUtils();
 
   const login = trpc.admin.login.useMutation({
-    onSuccess: () => { sessionStorage.setItem(STORAGE_KEY, inputPw); setPassword(inputPw); setLoginError(""); },
+    onSuccess: () => { setPassword(inputPw); setInputPw(""); setLoginError(""); },
     onError: (err) => setLoginError(err.message),
   });
 
@@ -50,43 +63,51 @@ export default function Admin() {
     onSuccess: () => { utils.admin.getSubmissions.invalidate(); setConfirmDeleteAll(false); },
   });
 
-  const handleLogout = () => { sessionStorage.removeItem(STORAGE_KEY); setPassword(""); setInputPw(""); };
+  const handleLogout = () => {
+    setPassword("");
+    setInputPw("");
+    setConfirmDeleteAll(false);
+    setConfirmDeleteId(null);
+    setExpandedId(null);
+    queryClient.clear();
+  };
 
   const handleExportCSV = () => {
-    if (!submissions?.length) return;
-    const maxCourses = Math.max(...submissions.map(s => s.courseAttendance?.length ?? 0));
+    if (!filtered.length) return;
+    const maxCourses = Math.max(...filtered.map(s => s.courseAttendance?.length ?? 0));
     const courseHeaders = Array.from({ length: maxCourses }, (_, i) =>
-      [`Course ${i + 1} Code`, `Course ${i + 1} Name`, `Course ${i + 1} Attendance (%)`]
+      [`Course ${i + 1} Code`, `Course ${i + 1} Name`, `Course ${i + 1} Attendance (%)`, `Course ${i + 1} Grade`]
     ).flat();
-    const headers = ["#", "Full Name", "Student ID", "Intake Year", "Semester", ...courseHeaders, "GPA", "CGPA", "Submitted At"];
-    const rows = submissions.map((s, i) => {
+    const headers = ["#", "Full Name", "Student ID", "Intake Year", "Semester", ...courseHeaders, "GPA", "CGPA", "Submitted At", "Student Advisor"];
+    const rows = filtered.map((s, i) => {
       const ca = s.courseAttendance ?? [];
       const courseCols = Array.from({ length: maxCourses }, (_, ci) => {
         const c = ca[ci];
-        return c ? [c.courseCode, `"${c.courseName}"`, c.attendancePercentage] : ["", "", ""];
+        return c ? [c.courseCode, c.courseName, c.attendancePercentage, c.grade ?? ""] : ["", "", "", ""];
       }).flat();
-      return [i + 1, `"${s.fullName}"`, s.studentId, `"${s.intakeYear}"`, s.semester,
-        ...courseCols, s.gpa ?? "", s.cgpa ?? "", new Date(s.createdAt).toLocaleString()];
+      return [i + 1, s.fullName, s.studentId, formatIntake(s.intakeYear), s.semester,
+        ...courseCols, s.gpa ?? "", s.cgpa ?? "", new Date(s.createdAt).toISOString(), s.studentAdvisor];
     });
-    const csv = [headers.join(","), ...rows.map(r => r.join(","))].join("\n");
-    const blob = new Blob([csv], { type: "text/csv" });
+    const csv = [headers, ...rows].map(row => row.map(csvCell).join(",")).join("\r\n");
+    const blob = new Blob(["\uFEFF", csv], { type: "text/csv;charset=utf-8" });
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
     a.download = `aiu-data-collection-${new Date().toISOString().slice(0, 10)}.csv`;
     a.click();
-    URL.revokeObjectURL(url);
+    window.setTimeout(() => URL.revokeObjectURL(url), 0);
   };
 
   // Filter logic
+  const semesterLabel = (semester: string | null) => semester ?? "Unrecorded";
   const filtered = submissions?.filter(s => {
-    const q = search.toLowerCase();
+    const q = search.trim().toLowerCase();
     const matchSearch = !q || s.fullName.toLowerCase().includes(q) || s.studentId.toLowerCase().includes(q);
-    const matchSemester = !filterSemester || s.semester === filterSemester;
-    return matchSearch && matchSemester;
+    const matchSemester = !filterSemester || semesterLabel(s.semester) === filterSemester;
+    return matchSearch && matchSemester && (!filterIntake || s.intakeYear === filterIntake);
   }) ?? [];
 
-  const semesterOptions = [...new Set(submissions?.map(s => s.semester) ?? [])].sort();
+  const semesterOptions = [...new Set(submissions?.map(s => semesterLabel(s.semester)) ?? [])].sort();
 
   // ── Login ──
   if (!isLoggedIn) {
@@ -97,7 +118,7 @@ export default function Admin() {
           <h1>Admin access</h1>
           <p>Enter the admin password to manage submissions.</p>
           <form onSubmit={e => { e.preventDefault(); login.mutate({ password: inputPw }); }} className="admin-login-form">
-            <input type="password" placeholder="Password" value={inputPw}
+            <input type="password" aria-label="Admin password" autoComplete="current-password" placeholder="Password" value={inputPw}
               onChange={e => { setInputPw(e.target.value); setLoginError(""); }} autoFocus required />
             {loginError && <p className="admin-error"><AlertCircle size={13} /> {loginError}</p>}
             <button type="submit" disabled={login.isPending || !inputPw}>
@@ -124,8 +145,8 @@ export default function Admin() {
           </div>
         </div>
         <div className="admin-topbar-actions">
-          <button className="admin-export-btn" onClick={handleExportCSV} disabled={!submissions?.length}>
-            <Download size={15} /> Export CSV
+          <button className="admin-export-btn" onClick={handleExportCSV} disabled={!filtered.length}>
+            <Download size={15} /> Export shown ({filtered.length})
           </button>
           <button className="admin-delete-all-btn" onClick={() => setConfirmDeleteAll(true)} disabled={!submissions?.length}>
             <Trash size={15} /> Delete all
@@ -136,13 +157,14 @@ export default function Admin() {
         </div>
       </div>
 
+      <Directory password={password}/>
       {/* Stats row */}
       <div className="admin-stats">
         <div className="admin-stat-card">
           <div className="admin-stat-icon"><Users size={18} /></div>
           <div>
             <span className="admin-stat-value">{submissions?.length ?? "—"}</span>
-            <span className="admin-stat-label">Total students</span>
+            <span className="admin-stat-label">Total submissions</span>
           </div>
         </div>
       </div>
@@ -166,7 +188,8 @@ export default function Admin() {
             <Search size={14} className="admin-search-icon" />
             <input
               className="admin-search"
-              type="text"
+              type="search"
+              aria-label="Search by name or student ID"
               placeholder="Search by name or student ID…"
               value={search}
               onChange={e => setSearch(e.target.value)}
@@ -174,18 +197,28 @@ export default function Admin() {
           </div>
           <select
             className="admin-filter-select"
+            aria-label="Filter by semester"
             value={filterSemester}
             onChange={e => setFilterSemester(e.target.value)}
           >
             <option value="">All semesters</option>
             {semesterOptions.map(s => <option key={s} value={s}>{s}</option>)}
           </select>
-          {(search || filterSemester) && (
-            <button className="admin-clear-filter" onClick={() => { setSearch(""); setFilterSemester(""); }}>
+          <select
+            className="admin-filter-select"
+            aria-label="Filter by intake"
+            value={filterIntake}
+            onChange={e => setFilterIntake(e.target.value)}
+          >
+            <option value="">All intakes</option>
+            {intakeList.map(intake => <option key={intake} value={intake}>{formatIntake(intake)}</option>)}
+          </select>
+          {(search || filterSemester || filterIntake) && (
+            <button className="admin-clear-filter" onClick={() => { setSearch(""); setFilterSemester(""); setFilterIntake(""); }}>
               <X size={13} /> Clear
             </button>
           )}
-          <span className="admin-result-count">{filtered.length} of {submissions.length} shown</span>
+          <span className="admin-result-count" aria-live="polite">{filtered.length} of {submissions.length} shown</span>
         </div>
       )}
 
@@ -193,9 +226,11 @@ export default function Admin() {
       {error && <p className="admin-error-block"><AlertCircle size={14} /> Could not load submissions.</p>}
       {submissions?.length === 0 && <p className="admin-empty">No submissions yet.</p>}
 
+      {!!submissions?.length && filtered.length === 0 && <p className="admin-empty">No submissions match your filters.</p>}
+
       {/* Cards */}
       <div className="admin-cards">
-        {filtered.map((s, i) => {
+        {filtered.map(s => {
           const courses = s.courseAttendance ?? [];
           const isExpanded = expandedId === s.id;
 
@@ -207,10 +242,11 @@ export default function Admin() {
                 <div className="admin-card-identity">
                   <strong>{s.fullName}</strong>
                   <span>{s.studentId}</span>
+                  <span>Advisor: {s.studentAdvisor ?? "Unrecorded"}</span>
                 </div>
                 <div className="admin-card-badges">
-                  <span className="admin-badge admin-badge-intake">{s.intakeYear}</span>
-                  <span className="admin-badge admin-badge-semester">{s.semester}</span>
+                  <span className="admin-badge admin-badge-intake">{formatIntake(s.intakeYear)}</span>
+                  <span className="admin-badge admin-badge-semester">{semesterLabel(s.semester)}</span>
                 </div>
                 <div className="admin-card-actions">
                   {confirmDeleteId === s.id ? (
@@ -267,7 +303,7 @@ export default function Admin() {
                         <th>#</th>
                         <th>Course Code</th>
                         <th>Course Name</th>
-                        <th>Attendance</th>
+                        <th>Grade</th><th>Attendance</th>
                       </tr>
                     </thead>
                     <tbody>
@@ -276,7 +312,7 @@ export default function Admin() {
                           <td className="admin-td-num">{ci + 1}</td>
                           <td className="admin-td-mono">{c.courseCode}</td>
                           <td>{c.courseName}</td>
-                          <td className="admin-td-pct"><strong>{c.attendancePercentage}%</strong></td>
+                          <td>{c.grade ?? "—"}</td><td className="admin-td-pct"><strong>{c.attendancePercentage}%</strong></td>
                         </tr>
                       ))}
                     </tbody>

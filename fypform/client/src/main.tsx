@@ -12,6 +12,7 @@ const trpcClient = trpc.createClient({
   links: [
     httpBatchLink({
       url: "/api/trpc",
+      methodOverride: "POST",
       transformer: superjson,
     }),
   ],

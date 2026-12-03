@@ -30,7 +30,7 @@ export type CourseCode = typeof courseList[number]["code"];
 export type CourseAttendanceEntry = {
   courseCode: string;
   courseName: string;
-  attendancePercentage: number;
+  attendancePercentage: number; grade?: Grade;
 };
 
 export const semesterList = [
@@ -40,3 +40,41 @@ export const semesterList = [
 ] as const;
 
 export type Semester = typeof semesterList[number];
+
+export const intakeList = ["2026/2027 October", "2026/27 March"] as const;
+
+export function formatIntake(intake: typeof intakeList[number]) {
+  return intake === "2026/27 March" ? "2026/2027 March" : intake;
+}
+export const grades = ["A","A-","B+","B","B-","C+","C","C-","D","F"] as const;
+export type Grade = typeof grades[number];
+export type PastGrade = { semester: string; courseCode: string; grade: Grade };
+
+export const schoolList = [
+  {
+    name: "School of Computing and Informatics",
+    programmes: [
+      "Bachelor in Data Science (Honours)",
+      "Bachelor in Information Systems (Honours)",
+      "Bachelor in Information Technology (Honours)",
+    ],
+  },
+  {
+    name: "School of Business and Entrepreneurship",
+    programmes: [
+      "Bachelor in Business Administration (Honours)",
+      "Bachelor in Accounting (Honours)",
+      "Bachelor in Finance (Honours)",
+    ],
+  },
+  {
+    name: "School of Social Sciences and Humanities",
+    programmes: [
+      "Bachelor in Communication (Honours)",
+      "Bachelor in Psychology (Honours)",
+      "Bachelor in English Language Studies (Honours)",
+    ],
+  },
+] as const;
+
+export type SchoolName = typeof schoolList[number]["name"];

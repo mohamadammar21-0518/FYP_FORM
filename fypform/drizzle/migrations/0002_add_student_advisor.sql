@@ -1,0 +1,1 @@
+ALTER TABLE "attendance_submissions" ADD COLUMN "student_advisor" varchar(150);

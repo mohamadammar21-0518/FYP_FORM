@@ -272,7 +272,7 @@ body::before {
   .stepper { gap: 2px; padding: 13px 8px 12px; }
   .stepper-track { top: 27px; right: calc(16.66% + 10px); left: calc(16.66% + 10px); }
   .step-marker { width: 28px; height: 28px; font-size: 9px; }
-  .step-label { font-size: 9px; max-width: 80px; }
+  .step-label { font-size: 11px; max-width: 90px; }
 
   .form-section { padding: 18px 15px 20px; }
   .section-heading { gap: 8px; margin-bottom: 16px; }
@@ -290,7 +290,7 @@ body::before {
   .course-name label { font-size: 12px; }
   .percentage-input input { font-size: 16px; }
 
-  .field-hint { font-size: 10px; }
+  .field-hint { font-size: 12px; }
 
   /* Review */
   .review-card { padding: 14px; border-radius: 6px; }
@@ -758,6 +758,36 @@ body::before {
   .admin-card-courses { padding: 0 16px 14px; }
   .admin-courses-table th, .admin-courses-table td { padding: 7px 8px; }
   .admin-toolbar { gap: 8px; }
-  .admin-search-wrap { min-width: 0; }
-  .admin-result-count { display: none; }
+  .admin-search-wrap { flex-basis: 100%; min-width: 0; }
+  .admin-search, .admin-filter-select { font-size: 16px; }
+  .admin-filter-select { flex: 1; min-width: 0; }
+  .admin-result-count { flex-basis: 100%; margin-left: 0; }
 }
+.advisor-page {max-width:960px;margin:auto;color:#20394f}
+.advisor-page header,.grade-bar {display:flex;align-items:center;gap:1rem}
+.advisor-page header {justify-content:space-between}
+.advisor-page section {background:white;border:1px solid #d5e0e8;border-radius:12px;padding:clamp(1rem,3vw,2rem);margin:1rem 0}
+.advisor-page h1,.advisor-page h2,.advisor-page h3 {font-weight:700;margin:.6rem 0}
+.advisor-page h2 {font-size:1.4rem}
+.advisor-page p,.advisor-page label {margin:.6rem 0}
+.advisor-page label,.advisor-page textarea {display:block}
+.advisor-page select,.advisor-page textarea,.advisor-page input,.advisor-page button {padding:.55rem;border:1px solid #bbcbd7;border-radius:6px}
+.advisor-page table,.advisor-page textarea,.roster-row {width:100%}
+.advisor-page td,.advisor-page th,.roster-row {padding:.6rem;text-align:left}
+.roster-row {display:block;margin:.4rem 0}
+.grade-bar span {min-width:2rem}.grade-bar meter {width:min(70%,28rem)}
+.advisor-filters {display:flex;flex-wrap:wrap;gap:1rem}
+.advisor-filters label {flex:1 1 12rem}
+.advisor-filters input,.advisor-filters select {display:block;width:100%;margin-top:.3rem}
+.roster-status {display:block;color:#476078;font-size:.875rem}
+.advisor-page .roster-row:hover {background:#eef8f7}
+
+.student-preview-stats { display: flex; flex-wrap: wrap; gap: 1rem; margin: 1rem 0; }
+.student-preview-stats > div { flex: 1 1 10rem; padding: .9rem; border-radius: 8px; background: #edf6f5; }
+.student-preview-stats dd { font-weight: 700; margin: .35rem 0 0; }
+.student-preview form button { background: #155e63; color: #fff; }
+.student-preview details { padding: .8rem 0; border-top: 1px solid #d5e0e8; }
+.student-preview summary { cursor: pointer; }
+.student-preview ul { padding-left: 1.25rem; list-style: disc; }
+.student-preview-strip { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; padding: .8rem 1rem; background: #edf6f5; }
+.student-preview-strip button { text-decoration: underline; }
