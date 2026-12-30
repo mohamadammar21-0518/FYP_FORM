@@ -1,0 +1,89 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "visual019",
+  "position": {
+    "x": 650,
+    "y": 170,
+    "width": 610,
+    "height": 285,
+    "z": 19,
+    "tabOrder": 19
+  },
+  "visual": {
+    "visualType": "lineChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "PrecisionRecall"
+                    }
+                  },
+                  "Property": "recall"
+                }
+              },
+              "queryRef": "PrecisionRecall.recall.None",
+              "nativeQueryRef": "recall"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "PrecisionRecall"
+                        }
+                      },
+                      "Property": "precision"
+                    }
+                  },
+                  "Function": 1
+                }
+              },
+              "queryRef": "PrecisionRecall.precision.1",
+              "nativeQueryRef": "precision"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Precision\u2013recall curve \u2022 synthetic outcomes'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "14D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

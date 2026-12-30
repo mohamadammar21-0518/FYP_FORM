@@ -1,0 +1,5517 @@
+{
+  "students": [
+    {
+      "student_id": "AIU20230000",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.06,
+        "attendance_sem1": 94.3,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250001",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 40.0,
+        "gpa_sem1": 1.51,
+        "attendance_sem1": 81.4,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20250002",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 2.75,
+        "attendance_sem1": 94.2,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250003",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 80.0,
+        "gpa_sem1": 2.5,
+        "attendance_sem1": 99.1,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250004",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.25,
+        "attendance_sem1": 88.8,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240005",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 83.3,
+        "gpa_sem1": 2.83,
+        "attendance_sem1": 86.1,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240006",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 50.0,
+        "gpa_sem1": 1.97,
+        "attendance_sem1": 70.6,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20250007",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.0,
+        "attendance_sem1": 90.0,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230008",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.07,
+        "attendance_sem1": 87.8,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240009",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 20.0,
+        "gpa_sem1": 1.18,
+        "attendance_sem1": 69.8,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20250010",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 50.0,
+        "gpa_sem1": 1.47,
+        "attendance_sem1": 75.8,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20250011",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 60.0,
+        "gpa_sem1": 2.11,
+        "attendance_sem1": 71.3,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230012",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.27,
+        "attendance_sem1": 91.9,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250013",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 80.0,
+        "gpa_sem1": 2.68,
+        "attendance_sem1": 95.6,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250014",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 16.7,
+        "gpa_sem1": 0.81,
+        "attendance_sem1": 48.4,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20250015",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 80.0,
+        "gpa_sem1": 2.46,
+        "attendance_sem1": 94.6,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230016",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 33.3,
+        "gpa_sem1": 1.4,
+        "attendance_sem1": 79.9,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20230017",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 80.0,
+        "gpa_sem1": 2.79,
+        "attendance_sem1": 89.9,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250018",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.04,
+        "attendance_sem1": 87.8,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230019",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 75.0,
+        "gpa_sem1": 3.15,
+        "attendance_sem1": 96.8,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250020",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 50.0,
+        "gpa_sem1": 2.18,
+        "attendance_sem1": 41.8,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20240021",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 50.0,
+        "gpa_sem1": 1.9,
+        "attendance_sem1": 76.2,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230022",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 2.94,
+        "attendance_sem1": 85.1,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230023",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 80.0,
+        "gpa_sem1": 2.33,
+        "attendance_sem1": 71.2,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20250024",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.0,
+        "attendance_sem1": 86.3,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240025",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 25.0,
+        "gpa_sem1": 0.69,
+        "attendance_sem1": 61.3,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20240026",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 80.0,
+        "gpa_sem1": 2.72,
+        "attendance_sem1": 92.8,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250027",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.12,
+        "attendance_sem1": 99.2,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240028",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 2.55,
+        "attendance_sem1": 97.0,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240029",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 80.0,
+        "gpa_sem1": 2.72,
+        "attendance_sem1": 95.4,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250030",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.52,
+        "attendance_sem1": 93.2,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240031",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 83.3,
+        "gpa_sem1": 2.9,
+        "attendance_sem1": 91.0,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240032",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.24,
+        "attendance_sem1": 89.1,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240033",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.47,
+        "attendance_sem1": 98.7,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230034",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.05,
+        "attendance_sem1": 97.1,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250035",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 2.75,
+        "attendance_sem1": 94.2,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250036",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 16.7,
+        "gpa_sem1": 1.27,
+        "attendance_sem1": 60.6,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20250037",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.26,
+        "attendance_sem1": 89.3,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250038",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.31,
+        "attendance_sem1": 91.9,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240039",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.28,
+        "attendance_sem1": 89.7,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250040",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 50.0,
+        "gpa_sem1": 2.15,
+        "attendance_sem1": 76.2,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240041",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.33,
+        "attendance_sem1": 91.1,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250042",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 2.95,
+        "attendance_sem1": 85.2,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240043",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 80.0,
+        "gpa_sem1": 2.86,
+        "attendance_sem1": 90.5,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240044",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 83.3,
+        "gpa_sem1": 2.76,
+        "attendance_sem1": 78.5,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250045",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.46,
+        "attendance_sem1": 99.7,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230046",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 50.0,
+        "gpa_sem1": 2.06,
+        "attendance_sem1": 95.2,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240047",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 75.0,
+        "gpa_sem1": 2.22,
+        "attendance_sem1": 76.2,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20240048",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.35,
+        "attendance_sem1": 89.4,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240049",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 83.3,
+        "gpa_sem1": 2.94,
+        "attendance_sem1": 93.0,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240050",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.52,
+        "attendance_sem1": 98.4,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230051",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.28,
+        "attendance_sem1": 88.5,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230052",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 75.0,
+        "gpa_sem1": 2.14,
+        "attendance_sem1": 66.4,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20230053",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.0,
+        "attendance_sem1": 83.9,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240054",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 2.81,
+        "attendance_sem1": 97.5,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250055",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 2.39,
+        "attendance_sem1": 86.6,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20230056",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.3,
+        "attendance_sem1": 94.7,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240057",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.25,
+        "attendance_sem1": 90.9,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250058",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.14,
+        "attendance_sem1": 87.0,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240059",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 60.0,
+        "gpa_sem1": 2.41,
+        "attendance_sem1": 69.2,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20240060",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.16,
+        "attendance_sem1": 94.5,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230061",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 75.0,
+        "gpa_sem1": 2.33,
+        "attendance_sem1": 65.9,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230062",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.09,
+        "attendance_sem1": 86.1,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230063",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.41,
+        "attendance_sem1": 88.1,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230064",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.08,
+        "attendance_sem1": 94.6,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240065",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.63,
+        "attendance_sem1": 90.0,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230066",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 75.0,
+        "gpa_sem1": 2.57,
+        "attendance_sem1": 71.4,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20230067",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 2.85,
+        "attendance_sem1": 96.4,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230068",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 75.0,
+        "gpa_sem1": 1.95,
+        "attendance_sem1": 76.4,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20240069",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 33.3,
+        "gpa_sem1": 1.49,
+        "attendance_sem1": 60.9,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20230070",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.03,
+        "attendance_sem1": 92.4,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250071",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 50.0,
+        "gpa_sem1": 1.9,
+        "attendance_sem1": 68.0,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20250072",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.35,
+        "attendance_sem1": 90.1,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230073",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 50.0,
+        "gpa_sem1": 2.08,
+        "attendance_sem1": 72.8,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20230074",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 60.0,
+        "gpa_sem1": 2.55,
+        "attendance_sem1": 82.6,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230075",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 83.3,
+        "gpa_sem1": 2.86,
+        "attendance_sem1": 76.0,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240076",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.43,
+        "attendance_sem1": 97.1,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240077",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 50.0,
+        "gpa_sem1": 1.56,
+        "attendance_sem1": 66.7,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20250078",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.37,
+        "attendance_sem1": 90.1,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250079",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.15,
+        "attendance_sem1": 85.5,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240080",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 80.0,
+        "gpa_sem1": 2.88,
+        "attendance_sem1": 92.7,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230081",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.22,
+        "attendance_sem1": 88.9,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230082",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 33.3,
+        "gpa_sem1": 1.6,
+        "attendance_sem1": 49.9,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20230083",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.74,
+        "attendance_sem1": 86.9,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230084",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.44,
+        "attendance_sem1": 67.5,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250085",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 16.7,
+        "gpa_sem1": 1.26,
+        "attendance_sem1": 45.6,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20250086",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 66.7,
+        "gpa_sem1": 2.05,
+        "attendance_sem1": 67.3,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20240087",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.0,
+        "attendance_sem1": 92.2,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250088",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 33.3,
+        "gpa_sem1": 1.5,
+        "attendance_sem1": 52.9,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20230089",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.16,
+        "attendance_sem1": 86.6,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240090",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 2.86,
+        "attendance_sem1": 99.6,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240091",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 83.3,
+        "gpa_sem1": 3.08,
+        "attendance_sem1": 95.4,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250092",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.26,
+        "attendance_sem1": 89.4,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250093",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.31,
+        "attendance_sem1": 95.0,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240094",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 83.3,
+        "gpa_sem1": 2.83,
+        "attendance_sem1": 97.5,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240095",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.17,
+        "attendance_sem1": 90.7,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230096",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.25,
+        "attendance_sem1": 87.9,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230097",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 66.7,
+        "gpa_sem1": 2.46,
+        "attendance_sem1": 71.6,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230098",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 80.0,
+        "gpa_sem1": 2.2,
+        "attendance_sem1": 84.6,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20230099",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 2.96,
+        "attendance_sem1": 90.5,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250100",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.28,
+        "attendance_sem1": 88.2,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230101",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 40.0,
+        "gpa_sem1": 1.64,
+        "attendance_sem1": 78.7,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250102",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.24,
+        "attendance_sem1": 98.7,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240103",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 83.3,
+        "gpa_sem1": 2.38,
+        "attendance_sem1": 82.1,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230104",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.14,
+        "attendance_sem1": 85.9,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240105",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 66.7,
+        "gpa_sem1": 1.87,
+        "attendance_sem1": 83.6,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20240106",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 80.0,
+        "gpa_sem1": 3.08,
+        "attendance_sem1": 93.0,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240107",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 33.3,
+        "gpa_sem1": 1.93,
+        "attendance_sem1": 68.7,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240108",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.37,
+        "attendance_sem1": 93.6,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240109",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 2.62,
+        "attendance_sem1": 83.6,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20240110",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 2.9,
+        "attendance_sem1": 96.2,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230111",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 50.0,
+        "gpa_sem1": 1.78,
+        "attendance_sem1": 84.5,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20240112",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.08,
+        "attendance_sem1": 91.2,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250113",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.52,
+        "attendance_sem1": 88.5,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240114",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 60.0,
+        "gpa_sem1": 1.92,
+        "attendance_sem1": 77.6,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250115",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 2.85,
+        "attendance_sem1": 57.5,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20240116",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 60.0,
+        "gpa_sem1": 1.66,
+        "attendance_sem1": 44.5,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20250117",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.61,
+        "attendance_sem1": 94.9,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230118",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.47,
+        "attendance_sem1": 91.2,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240119",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.12,
+        "attendance_sem1": 99.7,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240120",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 83.3,
+        "gpa_sem1": 2.93,
+        "attendance_sem1": 93.9,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240121",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 2.93,
+        "attendance_sem1": 86.2,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250122",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 40.0,
+        "gpa_sem1": 1.83,
+        "attendance_sem1": 67.7,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20230123",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.35,
+        "attendance_sem1": 98.0,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250124",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.31,
+        "attendance_sem1": 98.4,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230125",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 0.0,
+        "gpa_sem1": 0.81,
+        "attendance_sem1": 83.3,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20250126",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.15,
+        "attendance_sem1": 92.4,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240127",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.16,
+        "attendance_sem1": 91.9,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230128",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 80.0,
+        "gpa_sem1": 2.44,
+        "attendance_sem1": 93.9,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250129",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 25.0,
+        "gpa_sem1": 1.36,
+        "attendance_sem1": 79.6,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20250130",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 75.0,
+        "gpa_sem1": 3.14,
+        "attendance_sem1": 84.9,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250131",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.09,
+        "attendance_sem1": 95.9,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250132",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.48,
+        "attendance_sem1": 93.2,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250133",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 50.0,
+        "gpa_sem1": 1.8,
+        "attendance_sem1": 47.9,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20230134",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.56,
+        "attendance_sem1": 98.9,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250135",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.18,
+        "attendance_sem1": 88.1,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250136",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.24,
+        "attendance_sem1": 92.1,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240137",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 83.3,
+        "gpa_sem1": 2.79,
+        "attendance_sem1": 76.8,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20240138",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.15,
+        "attendance_sem1": 71.0,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20250139",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 60.0,
+        "gpa_sem1": 2.14,
+        "attendance_sem1": 58.8,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20230140",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 80.0,
+        "gpa_sem1": 2.95,
+        "attendance_sem1": 92.2,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230141",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 33.3,
+        "gpa_sem1": 1.29,
+        "attendance_sem1": 56.2,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20250142",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 2.74,
+        "attendance_sem1": 96.6,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240143",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 50.0,
+        "gpa_sem1": 1.9,
+        "attendance_sem1": 90.3,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240144",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 50.0,
+        "gpa_sem1": 1.99,
+        "attendance_sem1": 86.3,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240145",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.17,
+        "attendance_sem1": 87.2,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250146",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 60.0,
+        "gpa_sem1": 1.91,
+        "attendance_sem1": 84.9,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20230147",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 2.75,
+        "attendance_sem1": 85.6,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250148",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.7,
+        "attendance_sem1": 85.9,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240149",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 75.0,
+        "gpa_sem1": 2.56,
+        "attendance_sem1": 45.0,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20230150",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 80.0,
+        "gpa_sem1": 2.63,
+        "attendance_sem1": 89.1,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250151",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.22,
+        "attendance_sem1": 98.4,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230152",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 25.0,
+        "gpa_sem1": 0.79,
+        "attendance_sem1": 65.4,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20250153",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.6,
+        "attendance_sem1": 95.4,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20250154",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 80.0,
+        "gpa_sem1": 2.16,
+        "attendance_sem1": 72.3,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20240155",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 40.0,
+        "gpa_sem1": 1.37,
+        "attendance_sem1": 65.2,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20230156",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 33.3,
+        "gpa_sem1": 1.22,
+        "attendance_sem1": 73.9,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20250157",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 2.87,
+        "attendance_sem1": 90.6,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250158",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 66.7,
+        "gpa_sem1": 2.08,
+        "attendance_sem1": 46.2,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20240159",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.05,
+        "attendance_sem1": 87.1,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250160",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 80.0,
+        "gpa_sem1": 2.92,
+        "attendance_sem1": 92.1,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240161",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.53,
+        "attendance_sem1": 96.5,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230162",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 2.93,
+        "attendance_sem1": 98.3,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230163",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.44,
+        "attendance_sem1": 97.7,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250164",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 83.3,
+        "gpa_sem1": 2.3,
+        "attendance_sem1": 76.1,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240165",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 66.7,
+        "gpa_sem1": 2.24,
+        "attendance_sem1": 81.9,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20240166",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.43,
+        "attendance_sem1": 94.9,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240167",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.1,
+        "attendance_sem1": 99.6,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250168",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 75.0,
+        "gpa_sem1": 2.32,
+        "attendance_sem1": 74.4,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20240169",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 33.3,
+        "gpa_sem1": 1.84,
+        "attendance_sem1": 70.5,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20230170",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.3,
+        "attendance_sem1": 95.3,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240171",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 75.0,
+        "gpa_sem1": 2.81,
+        "attendance_sem1": 91.0,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240172",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 50.0,
+        "gpa_sem1": 2.06,
+        "attendance_sem1": 71.3,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230173",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 75.0,
+        "gpa_sem1": 2.87,
+        "attendance_sem1": 96.8,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250174",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.6,
+        "attendance_sem1": 96.9,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250175",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.08,
+        "attendance_sem1": 97.4,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230176",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.44,
+        "attendance_sem1": 92.1,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240177",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.17,
+        "attendance_sem1": 98.4,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240178",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 40.0,
+        "gpa_sem1": 1.78,
+        "attendance_sem1": 68.6,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20230179",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 83.3,
+        "gpa_sem1": 1.99,
+        "attendance_sem1": 55.3,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20230180",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 80.0,
+        "gpa_sem1": 2.99,
+        "attendance_sem1": 99.0,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230181",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.57,
+        "attendance_sem1": 87.7,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250182",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 80.0,
+        "gpa_sem1": 2.57,
+        "attendance_sem1": 97.1,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250183",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 50.0,
+        "gpa_sem1": 2.0,
+        "attendance_sem1": 56.4,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20250184",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 83.3,
+        "gpa_sem1": 2.34,
+        "attendance_sem1": 79.5,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20230185",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 2.88,
+        "attendance_sem1": 90.1,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230186",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.1,
+        "attendance_sem1": 90.0,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240187",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 40.0,
+        "gpa_sem1": 1.71,
+        "attendance_sem1": 67.5,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20250188",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 80.0,
+        "gpa_sem1": 2.72,
+        "attendance_sem1": 98.2,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230189",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.31,
+        "attendance_sem1": 90.1,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240190",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 80.0,
+        "gpa_sem1": 2.51,
+        "attendance_sem1": 84.9,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20240191",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.06,
+        "attendance_sem1": 85.0,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230192",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 40.0,
+        "gpa_sem1": 1.6,
+        "attendance_sem1": 77.9,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20230193",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 60.0,
+        "gpa_sem1": 2.22,
+        "attendance_sem1": 44.0,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20230194",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.47,
+        "attendance_sem1": 95.1,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20240195",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 75.0,
+        "gpa_sem1": 2.6,
+        "attendance_sem1": 96.1,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250196",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 66.7,
+        "gpa_sem1": 2.8,
+        "attendance_sem1": 92.3,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240197",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 83.3,
+        "gpa_sem1": 2.67,
+        "attendance_sem1": 87.6,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250198",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.1,
+        "attendance_sem1": 85.1,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250199",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 40.0,
+        "gpa_sem1": 1.95,
+        "attendance_sem1": 83.3,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250200",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.26,
+        "attendance_sem1": 98.6,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240201",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.03,
+        "attendance_sem1": 96.8,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240202",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.06,
+        "attendance_sem1": 72.2,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20250203",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 25.0,
+        "gpa_sem1": 0.62,
+        "attendance_sem1": 41.8,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20230204",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.17,
+        "attendance_sem1": 92.0,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240205",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 40.0,
+        "gpa_sem1": 1.51,
+        "attendance_sem1": 40.7,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20240206",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 80.0,
+        "gpa_sem1": 2.63,
+        "attendance_sem1": 88.4,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20230207",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 2.99,
+        "attendance_sem1": 99.7,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230208",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.25,
+        "attendance_sem1": 90.8,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240209",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 80.0,
+        "gpa_sem1": 2.82,
+        "attendance_sem1": 91.5,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240210",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 66.7,
+        "gpa_sem1": 2.42,
+        "attendance_sem1": 74.3,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20230211",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 66.7,
+        "gpa_sem1": 2.18,
+        "attendance_sem1": 83.2,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20250212",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 50.0,
+        "gpa_sem1": 2.35,
+        "attendance_sem1": 58.4,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20250213",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.4,
+        "attendance_sem1": 89.6,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250214",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 0.0,
+        "gpa_sem1": 0.74,
+        "attendance_sem1": 41.8,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20250215",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 60.0,
+        "gpa_sem1": 2.18,
+        "attendance_sem1": 80.2,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240216",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 80.0,
+        "gpa_sem1": 2.5,
+        "attendance_sem1": 90.2,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250217",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 16.7,
+        "gpa_sem1": 0.68,
+        "attendance_sem1": 57.8,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20230218",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 40.0,
+        "gpa_sem1": 1.29,
+        "attendance_sem1": 42.2,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20230219",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 83.3,
+        "gpa_sem1": 2.5,
+        "attendance_sem1": 98.1,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250220",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 66.7,
+        "gpa_sem1": 2.64,
+        "attendance_sem1": 90.8,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230221",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 16.7,
+        "gpa_sem1": 0.95,
+        "attendance_sem1": 64.4,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20250222",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.52,
+        "attendance_sem1": 97.0,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250223",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 40.0,
+        "gpa_sem1": 1.32,
+        "attendance_sem1": 82.1,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250224",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.38,
+        "attendance_sem1": 95.2,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250225",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 60.0,
+        "gpa_sem1": 2.18,
+        "attendance_sem1": 67.6,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20230226",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.47,
+        "attendance_sem1": 97.8,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250227",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 50.0,
+        "gpa_sem1": 1.85,
+        "attendance_sem1": 67.6,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20230228",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.42,
+        "attendance_sem1": 90.7,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240229",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 40.0,
+        "gpa_sem1": 1.34,
+        "attendance_sem1": 59.8,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20240230",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 0.0,
+        "gpa_sem1": 0.36,
+        "attendance_sem1": 43.8,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20250231",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 80.0,
+        "gpa_sem1": 2.58,
+        "attendance_sem1": 76.4,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20230232",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.24,
+        "attendance_sem1": 94.8,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250233",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 66.7,
+        "gpa_sem1": 2.09,
+        "attendance_sem1": 70.6,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230234",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.28,
+        "attendance_sem1": 90.7,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230235",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 40.0,
+        "gpa_sem1": 1.94,
+        "attendance_sem1": 75.6,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20240236",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 75.0,
+        "gpa_sem1": 2.14,
+        "attendance_sem1": 92.2,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230237",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 66.7,
+        "gpa_sem1": 1.42,
+        "attendance_sem1": 47.5,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20230238",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.3,
+        "attendance_sem1": 87.7,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250239",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.23,
+        "attendance_sem1": 89.7,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230240",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 75.0,
+        "gpa_sem1": 2.22,
+        "attendance_sem1": 66.7,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20240241",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 75.0,
+        "gpa_sem1": 3.21,
+        "attendance_sem1": 88.4,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240242",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.32,
+        "attendance_sem1": 87.2,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250243",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.07,
+        "attendance_sem1": 89.4,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230244",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.45,
+        "attendance_sem1": 92.1,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240245",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.04,
+        "attendance_sem1": 92.2,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240246",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 75.0,
+        "gpa_sem1": 2.32,
+        "attendance_sem1": 95.5,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240247",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 33.3,
+        "gpa_sem1": 1.52,
+        "attendance_sem1": 61.7,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20230248",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 2.59,
+        "attendance_sem1": 97.7,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230249",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.24,
+        "attendance_sem1": 92.3,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230250",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 75.0,
+        "gpa_sem1": 2.89,
+        "attendance_sem1": 90.1,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250251",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 40.0,
+        "gpa_sem1": 1.72,
+        "attendance_sem1": 66.9,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250252",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 60.0,
+        "gpa_sem1": 2.36,
+        "attendance_sem1": 50.7,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20230253",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 40.0,
+        "gpa_sem1": 1.32,
+        "attendance_sem1": 40.9,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20230254",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 50.0,
+        "gpa_sem1": 1.3,
+        "attendance_sem1": 45.7,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20240255",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.17,
+        "attendance_sem1": 98.0,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240256",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 80.0,
+        "gpa_sem1": 2.38,
+        "attendance_sem1": 92.3,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240257",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 20.0,
+        "gpa_sem1": 0.86,
+        "attendance_sem1": 44.8,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20250258",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 83.3,
+        "gpa_sem1": 3.22,
+        "attendance_sem1": 90.6,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250259",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.39,
+        "attendance_sem1": 89.3,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240260",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.52,
+        "attendance_sem1": 97.9,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230261",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 83.3,
+        "gpa_sem1": 2.28,
+        "attendance_sem1": 79.7,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20240262",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 75.0,
+        "gpa_sem1": 2.7,
+        "attendance_sem1": 94.7,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240263",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.04,
+        "attendance_sem1": 86.6,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250264",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.37,
+        "attendance_sem1": 97.8,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250265",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 75.0,
+        "gpa_sem1": 2.66,
+        "attendance_sem1": 67.0,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20230266",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 50.0,
+        "gpa_sem1": 1.9,
+        "attendance_sem1": 64.6,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20240267",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.31,
+        "attendance_sem1": 81.7,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240268",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 50.0,
+        "gpa_sem1": 1.84,
+        "attendance_sem1": 67.8,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20250269",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 2.75,
+        "attendance_sem1": 92.7,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250270",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.6,
+        "attendance_sem1": 94.1,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250271",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 75.0,
+        "gpa_sem1": 2.32,
+        "attendance_sem1": 78.4,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20230272",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 83.3,
+        "gpa_sem1": 2.68,
+        "attendance_sem1": 94.1,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250273",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 80.0,
+        "gpa_sem1": 1.96,
+        "attendance_sem1": 74.0,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20230274",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 2.86,
+        "attendance_sem1": 97.0,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250275",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 83.3,
+        "gpa_sem1": 2.6,
+        "attendance_sem1": 98.7,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250276",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.55,
+        "attendance_sem1": 93.0,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250277",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.24,
+        "attendance_sem1": 94.1,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240278",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 75.0,
+        "gpa_sem1": 2.7,
+        "attendance_sem1": 79.0,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230279",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 20.0,
+        "gpa_sem1": 1.2,
+        "attendance_sem1": 82.2,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20240280",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.46,
+        "attendance_sem1": 93.3,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250281",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.28,
+        "attendance_sem1": 89.9,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230282",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 50.0,
+        "gpa_sem1": 1.98,
+        "attendance_sem1": 76.3,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20240283",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 20.0,
+        "gpa_sem1": 1.06,
+        "attendance_sem1": 77.1,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20230284",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 75.0,
+        "gpa_sem1": 1.93,
+        "attendance_sem1": 76.8,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250285",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 66.7,
+        "gpa_sem1": 1.95,
+        "attendance_sem1": 83.6,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240286",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 50.0,
+        "gpa_sem1": 2.61,
+        "attendance_sem1": 65.1,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20230287",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.03,
+        "attendance_sem1": 89.8,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230288",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.32,
+        "attendance_sem1": 92.3,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230289",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.26,
+        "attendance_sem1": 88.9,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240290",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.23,
+        "attendance_sem1": 97.6,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240291",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.0,
+        "attendance_sem1": 96.9,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240292",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.57,
+        "attendance_sem1": 90.0,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240293",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 75.0,
+        "gpa_sem1": 2.02,
+        "attendance_sem1": 75.0,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20230294",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 83.3,
+        "gpa_sem1": 2.99,
+        "attendance_sem1": 89.4,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240295",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.04,
+        "attendance_sem1": 90.5,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230296",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.04,
+        "attendance_sem1": 72.5,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240297",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 66.7,
+        "gpa_sem1": 2.74,
+        "attendance_sem1": 70.5,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250298",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.12,
+        "attendance_sem1": 98.5,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230299",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.65,
+        "attendance_sem1": 88.3,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230300",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 2.94,
+        "attendance_sem1": 90.2,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250301",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.59,
+        "attendance_sem1": 91.6,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250302",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 83.3,
+        "gpa_sem1": 2.94,
+        "attendance_sem1": 69.1,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240303",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 50.0,
+        "gpa_sem1": 1.91,
+        "attendance_sem1": 78.4,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20230304",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.33,
+        "attendance_sem1": 90.2,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250305",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 66.7,
+        "gpa_sem1": 2.72,
+        "attendance_sem1": 95.9,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20230306",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.21,
+        "attendance_sem1": 98.8,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250307",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 60.0,
+        "gpa_sem1": 1.69,
+        "attendance_sem1": 69.1,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20240308",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 75.0,
+        "gpa_sem1": 2.51,
+        "attendance_sem1": 90.5,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250309",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 50.0,
+        "gpa_sem1": 2.15,
+        "attendance_sem1": 89.2,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240310",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 83.3,
+        "gpa_sem1": 2.78,
+        "attendance_sem1": 93.5,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230311",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 2.62,
+        "attendance_sem1": 98.3,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250312",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.28,
+        "attendance_sem1": 95.5,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230313",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 66.7,
+        "gpa_sem1": 2.3,
+        "attendance_sem1": 76.7,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20230314",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 33.3,
+        "gpa_sem1": 1.37,
+        "attendance_sem1": 52.5,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20230315",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 75.0,
+        "gpa_sem1": 2.18,
+        "attendance_sem1": 74.6,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240316",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 50.0,
+        "gpa_sem1": 1.81,
+        "attendance_sem1": 74.4,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20250317",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 83.3,
+        "gpa_sem1": 2.73,
+        "attendance_sem1": 92.1,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230318",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.03,
+        "attendance_sem1": 89.9,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250319",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.43,
+        "attendance_sem1": 98.1,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230320",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.18,
+        "attendance_sem1": 87.4,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240321",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 83.3,
+        "gpa_sem1": 2.94,
+        "attendance_sem1": 98.0,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230322",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 75.0,
+        "gpa_sem1": 2.07,
+        "attendance_sem1": 45.8,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20240323",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.09,
+        "attendance_sem1": 99.4,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250324",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 25.0,
+        "gpa_sem1": 1.23,
+        "attendance_sem1": 48.2,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20240325",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 75.0,
+        "gpa_sem1": 2.64,
+        "attendance_sem1": 91.6,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230326",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.22,
+        "attendance_sem1": 94.9,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250327",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 60.0,
+        "gpa_sem1": 1.7,
+        "attendance_sem1": 52.8,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20230328",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 50.0,
+        "gpa_sem1": 1.27,
+        "attendance_sem1": 41.3,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20240329",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 33.3,
+        "gpa_sem1": 1.47,
+        "attendance_sem1": 51.0,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20240330",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 66.7,
+        "gpa_sem1": 2.37,
+        "attendance_sem1": 73.5,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250331",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 40.0,
+        "gpa_sem1": 1.97,
+        "attendance_sem1": 76.2,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20240332",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 66.7,
+        "gpa_sem1": 2.06,
+        "attendance_sem1": 59.6,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20250333",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 2.67,
+        "attendance_sem1": 95.5,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240334",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.4,
+        "attendance_sem1": 97.6,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250335",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.25,
+        "attendance_sem1": 99.3,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240336",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 2.78,
+        "attendance_sem1": 95.7,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250337",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.72,
+        "attendance_sem1": 92.9,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230338",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 80.0,
+        "gpa_sem1": 2.84,
+        "attendance_sem1": 99.0,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250339",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 50.0,
+        "gpa_sem1": 2.25,
+        "attendance_sem1": 66.8,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20240340",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 75.0,
+        "gpa_sem1": 2.57,
+        "attendance_sem1": 90.8,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250341",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 2.83,
+        "attendance_sem1": 95.0,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230342",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.34,
+        "attendance_sem1": 99.3,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230343",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 50.0,
+        "gpa_sem1": 2.08,
+        "attendance_sem1": 66.3,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20230344",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 75.0,
+        "gpa_sem1": 2.47,
+        "attendance_sem1": 61.3,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20250345",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 33.3,
+        "gpa_sem1": 1.53,
+        "attendance_sem1": 63.8,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20250346",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 40.0,
+        "gpa_sem1": 1.28,
+        "attendance_sem1": 50.8,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20250347",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.31,
+        "attendance_sem1": 97.6,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240348",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 80.0,
+        "gpa_sem1": 2.76,
+        "attendance_sem1": 98.4,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250349",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.43,
+        "attendance_sem1": 90.1,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250350",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 2.92,
+        "attendance_sem1": 97.1,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230351",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.45,
+        "attendance_sem1": 94.1,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230352",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.32,
+        "attendance_sem1": 93.0,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240353",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.28,
+        "attendance_sem1": 91.8,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240354",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 75.0,
+        "gpa_sem1": 2.41,
+        "attendance_sem1": 74.7,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20240355",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 66.7,
+        "gpa_sem1": 2.2,
+        "attendance_sem1": 62.0,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20240356",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.55,
+        "attendance_sem1": 94.5,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230357",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.32,
+        "attendance_sem1": 93.3,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230358",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.34,
+        "attendance_sem1": 96.3,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230359",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.28,
+        "attendance_sem1": 98.2,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230360",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.42,
+        "attendance_sem1": 98.3,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230361",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.31,
+        "attendance_sem1": 86.5,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230362",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 25.0,
+        "gpa_sem1": 1.21,
+        "attendance_sem1": 46.0,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230363",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.03,
+        "attendance_sem1": 91.0,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250364",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 50.0,
+        "gpa_sem1": 1.72,
+        "attendance_sem1": 60.7,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20230365",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 50.0,
+        "gpa_sem1": 2.55,
+        "attendance_sem1": 48.3,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20250366",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 80.0,
+        "gpa_sem1": 2.88,
+        "attendance_sem1": 92.4,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230367",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 2.8,
+        "attendance_sem1": 88.8,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250368",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 60.0,
+        "gpa_sem1": 2.12,
+        "attendance_sem1": 74.9,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20250369",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.67,
+        "attendance_sem1": 86.7,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250370",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.42,
+        "attendance_sem1": 90.9,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230371",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 40.0,
+        "gpa_sem1": 1.56,
+        "attendance_sem1": 78.9,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20230372",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 75.0,
+        "gpa_sem1": 1.99,
+        "attendance_sem1": 81.0,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240373",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 50.0,
+        "gpa_sem1": 1.96,
+        "attendance_sem1": 74.1,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20240374",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 50.0,
+        "gpa_sem1": 1.37,
+        "attendance_sem1": 83.6,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230375",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.14,
+        "attendance_sem1": 97.7,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250376",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 75.0,
+        "gpa_sem1": 2.37,
+        "attendance_sem1": 99.0,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240377",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.37,
+        "attendance_sem1": 91.8,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230378",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.66,
+        "attendance_sem1": 96.5,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230379",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 2.77,
+        "attendance_sem1": 99.4,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230380",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.02,
+        "attendance_sem1": 98.5,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240381",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 60.0,
+        "gpa_sem1": 1.87,
+        "attendance_sem1": 52.9,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20250382",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.37,
+        "attendance_sem1": 87.9,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240383",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.29,
+        "attendance_sem1": 89.5,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250384",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.23,
+        "attendance_sem1": 93.8,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230385",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 40.0,
+        "gpa_sem1": 1.99,
+        "attendance_sem1": 65.0,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230386",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 20.0,
+        "gpa_sem1": 1.16,
+        "attendance_sem1": 62.2,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20250387",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.32,
+        "attendance_sem1": 96.2,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230388",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 60.0,
+        "gpa_sem1": 2.21,
+        "attendance_sem1": 77.2,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240389",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 60.0,
+        "gpa_sem1": 1.94,
+        "attendance_sem1": 40.1,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20250390",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.16,
+        "attendance_sem1": 95.1,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240391",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 40.0,
+        "gpa_sem1": 1.31,
+        "attendance_sem1": 67.8,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20250392",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.27,
+        "attendance_sem1": 99.5,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240393",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 75.0,
+        "gpa_sem1": 2.97,
+        "attendance_sem1": 84.6,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20250394",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 75.0,
+        "gpa_sem1": 3.0,
+        "attendance_sem1": 66.6,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20250395",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 25.0,
+        "gpa_sem1": 1.22,
+        "attendance_sem1": 53.8,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20240396",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.59,
+        "attendance_sem1": 95.3,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250397",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 83.3,
+        "gpa_sem1": 2.96,
+        "attendance_sem1": 96.2,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240398",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 40.0,
+        "gpa_sem1": 1.56,
+        "attendance_sem1": 65.4,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20230399",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 60.0,
+        "gpa_sem1": 2.27,
+        "attendance_sem1": 66.9,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230400",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.1,
+        "attendance_sem1": 97.1,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240401",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 60.0,
+        "gpa_sem1": 2.14,
+        "attendance_sem1": 69.0,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20240402",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 2.53,
+        "attendance_sem1": 82.7,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20250403",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 0.0,
+        "gpa_sem1": 0.67,
+        "attendance_sem1": 41.5,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20240404",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.23,
+        "attendance_sem1": 97.9,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250405",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 60.0,
+        "gpa_sem1": 2.48,
+        "attendance_sem1": 74.8,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20240406",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.35,
+        "attendance_sem1": 88.4,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250407",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 75.0,
+        "gpa_sem1": 2.63,
+        "attendance_sem1": 94.4,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250408",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.38,
+        "attendance_sem1": 86.2,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240409",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.21,
+        "attendance_sem1": 87.7,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250410",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.07,
+        "attendance_sem1": 93.9,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240411",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 50.0,
+        "gpa_sem1": 1.66,
+        "attendance_sem1": 76.9,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240412",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 2.93,
+        "attendance_sem1": 91.0,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250413",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 75.0,
+        "gpa_sem1": 1.74,
+        "attendance_sem1": 63.7,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20250414",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 0.0,
+        "gpa_sem1": 0.59,
+        "attendance_sem1": 57.4,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20250415",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.29,
+        "attendance_sem1": 99.9,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240416",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 33.3,
+        "gpa_sem1": 1.26,
+        "attendance_sem1": 61.8,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20230417",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 40.0,
+        "gpa_sem1": 1.19,
+        "attendance_sem1": 63.2,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20240418",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.38,
+        "attendance_sem1": 93.8,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250419",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 80.0,
+        "gpa_sem1": 2.55,
+        "attendance_sem1": 68.9,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20230420",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.25,
+        "attendance_sem1": 88.0,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250421",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 60.0,
+        "gpa_sem1": 2.25,
+        "attendance_sem1": 66.0,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20230422",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 80.0,
+        "gpa_sem1": 2.41,
+        "attendance_sem1": 88.6,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230423",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.41,
+        "attendance_sem1": 89.9,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240424",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 33.3,
+        "gpa_sem1": 1.81,
+        "attendance_sem1": 73.7,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20240425",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 2.82,
+        "attendance_sem1": 92.4,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250426",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.21,
+        "attendance_sem1": 97.8,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250427",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.0,
+        "attendance_sem1": 88.3,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230428",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 20.0,
+        "gpa_sem1": 1.6,
+        "attendance_sem1": 69.0,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20250429",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 40.0,
+        "gpa_sem1": 1.52,
+        "attendance_sem1": 75.6,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20230430",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 50.0,
+        "gpa_sem1": 1.64,
+        "attendance_sem1": 74.9,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20240431",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.56,
+        "attendance_sem1": 97.0,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240432",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 80.0,
+        "gpa_sem1": 3.06,
+        "attendance_sem1": 92.9,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250433",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.32,
+        "attendance_sem1": 87.3,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230434",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.0,
+        "attendance_sem1": 98.6,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250435",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 80.0,
+        "gpa_sem1": 2.88,
+        "attendance_sem1": 97.2,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250436",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.05,
+        "attendance_sem1": 90.2,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250437",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.27,
+        "attendance_sem1": 86.4,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230438",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 50.0,
+        "gpa_sem1": 1.51,
+        "attendance_sem1": 79.9,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230439",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.5,
+        "attendance_sem1": 95.2,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230440",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.11,
+        "attendance_sem1": 72.3,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230441",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.5,
+        "attendance_sem1": 86.9,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240442",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 66.7,
+        "gpa_sem1": 2.85,
+        "attendance_sem1": 75.3,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240443",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 2.78,
+        "attendance_sem1": 91.5,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230444",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 25.0,
+        "gpa_sem1": 1.43,
+        "attendance_sem1": 61.1,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20250445",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.2,
+        "attendance_sem1": 97.3,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230446",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.07,
+        "attendance_sem1": 97.7,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250447",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 75.0,
+        "gpa_sem1": 2.61,
+        "attendance_sem1": 99.6,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240448",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 40.0,
+        "gpa_sem1": 1.56,
+        "attendance_sem1": 56.8,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20240449",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 40.0,
+        "gpa_sem1": 1.14,
+        "attendance_sem1": 50.5,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20250450",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 2.91,
+        "attendance_sem1": 94.3,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230451",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 50.0,
+        "gpa_sem1": 1.62,
+        "attendance_sem1": 83.1,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230452",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.41,
+        "attendance_sem1": 93.2,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250453",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.33,
+        "attendance_sem1": 97.1,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250454",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 20.0,
+        "gpa_sem1": 0.81,
+        "attendance_sem1": 62.1,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20240455",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.41,
+        "attendance_sem1": 89.4,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230456",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 33.3,
+        "gpa_sem1": 1.44,
+        "attendance_sem1": 51.4,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20230457",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 60.0,
+        "gpa_sem1": 1.38,
+        "attendance_sem1": 83.9,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240458",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.39,
+        "attendance_sem1": 90.3,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240459",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 60.0,
+        "gpa_sem1": 2.38,
+        "attendance_sem1": 81.9,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20250460",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 50.0,
+        "gpa_sem1": 1.93,
+        "attendance_sem1": 75.3,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250461",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 75.0,
+        "gpa_sem1": 3.01,
+        "attendance_sem1": 93.2,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230462",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 50.0,
+        "gpa_sem1": 1.92,
+        "attendance_sem1": 58.8,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20250463",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 60.0,
+        "gpa_sem1": 1.89,
+        "attendance_sem1": 65.1,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250464",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.09,
+        "attendance_sem1": 90.7,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230465",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 50.0,
+        "gpa_sem1": 1.62,
+        "attendance_sem1": 82.1,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250466",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.33,
+        "attendance_sem1": 86.6,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240467",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 75.0,
+        "gpa_sem1": 2.36,
+        "attendance_sem1": 85.1,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240468",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 60.0,
+        "gpa_sem1": 2.22,
+        "attendance_sem1": 91.4,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250469",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 16.7,
+        "gpa_sem1": 0.89,
+        "attendance_sem1": 51.6,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20250470",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 50.0,
+        "gpa_sem1": 1.78,
+        "attendance_sem1": 73.4,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20250471",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 60.0,
+        "gpa_sem1": 2.18,
+        "attendance_sem1": 66.6,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230472",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 0.0,
+        "gpa_sem1": 0.38,
+        "attendance_sem1": 79.0,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20230473",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 2.84,
+        "attendance_sem1": 86.5,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20250474",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 2.58,
+        "attendance_sem1": 98.2,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20250475",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 83.3,
+        "gpa_sem1": 2.95,
+        "attendance_sem1": 97.9,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240476",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 80.0,
+        "gpa_sem1": 2.26,
+        "attendance_sem1": 66.9,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20230477",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 2.92,
+        "attendance_sem1": 91.8,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240478",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.31,
+        "attendance_sem1": 86.0,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240479",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 2.74,
+        "attendance_sem1": 92.6,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240480",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 83.3,
+        "gpa_sem1": 3.09,
+        "attendance_sem1": 87.0,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250481",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.04,
+        "attendance_sem1": 89.0,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240482",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.32,
+        "attendance_sem1": 91.6,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250483",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 66.7,
+        "gpa_sem1": 2.12,
+        "attendance_sem1": 94.6,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230484",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 2.31,
+        "attendance_sem1": 74.1,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20240485",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.23,
+        "attendance_sem1": 96.7,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240486",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.14,
+        "attendance_sem1": 87.1,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20240487",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 25.0,
+        "gpa_sem1": 1.09,
+        "attendance_sem1": 46.2,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20230488",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 33.3,
+        "gpa_sem1": 1.62,
+        "attendance_sem1": 61.4,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20250489",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 50.0,
+        "gpa_sem1": 2.04,
+        "attendance_sem1": 68.8,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20230490",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.7,
+        "attendance_sem1": 88.3,
+        "courses_enrolled_sem2": 5
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230491",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 66.7,
+        "gpa_sem1": 2.11,
+        "attendance_sem1": 73.1,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20240492",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.54,
+        "attendance_sem1": 93.6,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250493",
+      "features": {
+        "courses_enrolled_sem1": 6,
+        "pass_rate_sem1": 83.3,
+        "gpa_sem1": 2.74,
+        "attendance_sem1": 86.4,
+        "courses_enrolled_sem2": 4
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250494",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.3,
+        "attendance_sem1": 93.0,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230495",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.12,
+        "attendance_sem1": 90.9,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20230496",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 2.63,
+        "attendance_sem1": 72.4,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 1
+    },
+    {
+      "student_id": "AIU20240497",
+      "features": {
+        "courses_enrolled_sem1": 5,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.02,
+        "attendance_sem1": 89.1,
+        "courses_enrolled_sem2": 7
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250498",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 100.0,
+        "gpa_sem1": 3.4,
+        "attendance_sem1": 98.5,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 0
+    },
+    {
+      "student_id": "AIU20250499",
+      "features": {
+        "courses_enrolled_sem1": 4,
+        "pass_rate_sem1": 25.0,
+        "gpa_sem1": 1.6,
+        "attendance_sem1": 68.8,
+        "courses_enrolled_sem2": 6
+      },
+      "label": 1
+    }
+  ],
+  "metadata": {
+    "total_samples": 500,
+    "positive_class": 160,
+    "negative_class": 340,
+    "features": [
+      "courses_enrolled_sem1",
+      "pass_rate_sem1",
+      "gpa_sem1",
+      "attendance_sem1",
+      "courses_enrolled_sem2"
+    ],
+    "generated_at": "2026-12-17T20:23:35.098115"
+  }
+}

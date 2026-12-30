@@ -1,0 +1,17 @@
+// Create these measures in the corresponding Power BI tables after importing CSVs.
+// Empty CSV numeric cells must be null; do not replace them with zero.
+Students = DISTINCTCOUNT(Students[student_id])
+Average prior GPA = AVERAGE(Academic[prior_gpa])
+Attendance reporting coverage = DIVIDE(COUNT(Academic[attendance]), COUNTROWS(Academic))
+Open cases = CALCULATE(COUNTROWS(Cases), Cases[status] <> "resolved")
+Resolved cases = CALCULATE(COUNTROWS(Cases), Cases[status] = "resolved")
+Resolution share = DIVIDE([Resolved cases], COUNTROWS(Cases))
+// Fixed date makes the synthetic demo reproducible. Live reporting should use a refresh-date parameter.
+Overdue cases = COUNTROWS(FILTER(Cases, Cases[status] <> "resolved" && NOT ISBLANK(Cases[due_date]) && Cases[due_date] < DATE(2026,12,14)))
+Average first response days = AVERAGEX(FILTER(Cases, NOT ISBLANK(Cases[first_response_date])), DATEDIFF(Cases[created_date], Cases[first_response_date], DAY))
+True positives = COUNTROWS(FILTER(Predictions, Predictions[actual] = 1 && Predictions[predicted] = 1))
+False positives = COUNTROWS(FILTER(Predictions, Predictions[actual] = 0 && Predictions[predicted] = 1))
+False negatives = COUNTROWS(FILTER(Predictions, Predictions[actual] = 1 && Predictions[predicted] = 0))
+Precision = DIVIDE([True positives], [True positives] + [False positives])
+Recall = DIVIDE([True positives], [True positives] + [False negatives])
+Brier score = AVERAGEX(Predictions, POWER(Predictions[probability] - Predictions[actual], 2))

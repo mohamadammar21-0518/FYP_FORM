@@ -1,0 +1,501 @@
+student_id,name,programme,intake_year,sem1_courses,sem1_pass_rate,sem1_gpa,sem1_attendance,sem2_courses,sem2_pass_rate,sem2_gpa,sem2_attendance,outcome,risk_level
+AIU20230000,Mohamed Das,Islamic Studies,2024,5,100.0,3.06,94.3,4,100.0,3.43,94.2,success,low_risk
+AIU20250001,Ahmad Hussein,Law,2023,5,40.0,1.51,81.4,5,60.0,1.94,73.0,struggled,medium_risk
+AIU20250002,Ahmad Mohamed,Data Science,2023,4,100.0,2.75,94.2,7,100.0,3.3,87.1,success,low_risk
+AIU20250003,Linh Ibrahim,Business Administration,2024,5,80.0,2.5,99.1,6,83.3,2.57,93.0,success,low_risk
+AIU20250004,Ibrahim Ahmad,Business Administration,2024,4,100.0,3.25,88.8,4,25.0,1.6,77.4,success,low_risk
+AIU20240005,Zhang Ali,Medicine,2024,6,83.3,2.83,86.1,5,100.0,3.12,97.3,success,low_risk
+AIU20240006,Abdullah Choi,Engineering,2024,4,50.0,1.97,70.6,7,71.4,2.32,69.8,struggled,medium_risk
+AIU20250007,Deepa Hashim,Accounting,2024,4,100.0,3.0,90.0,7,57.1,1.79,69.5,success,low_risk
+AIU20230008,Nadia Nguyen,Law,2023,4,100.0,3.07,87.8,4,100.0,3.29,99.9,success,low_risk
+AIU20240009,Khan Patel,Data Science,2024,5,20.0,1.18,69.8,4,100.0,2.7,69.7,struggled,medium_risk
+AIU20250010,Zahra Hassan,Data Science,2023,6,50.0,1.47,75.8,7,57.1,1.85,83.3,struggled,medium_risk
+AIU20250011,Hana Ismail,Business Administration,2024,5,60.0,2.11,71.3,6,66.7,2.53,73.8,success,medium_risk
+AIU20230012,Aisha Shah,Engineering,2024,6,100.0,3.27,91.9,5,100.0,3.0,97.6,success,low_risk
+AIU20250013,Anita Tran,Accounting,2024,5,80.0,2.68,95.6,7,57.1,2.1,71.8,success,low_risk
+AIU20250014,Priya Sharma,Data Science,2024,6,16.7,0.81,48.4,4,75.0,2.99,57.1,struggled,high_risk
+AIU20250015,Deepa Ismail,Engineering,2023,5,80.0,2.46,94.6,7,57.1,1.7,81.7,success,low_risk
+AIU20230016,Khan Zhao,Medicine,2023,6,33.3,1.4,79.9,5,20.0,0.89,84.3,struggled,medium_risk
+AIU20230017,Ayumi Ahmed,Islamic Studies,2023,5,80.0,2.79,89.9,5,100.0,3.32,90.8,success,low_risk
+AIU20250018,Rashid Chowdhury,Engineering,2024,6,100.0,3.04,87.8,4,100.0,3.65,86.0,success,low_risk
+AIU20230019,Zahra Ibrahim,Medicine,2024,4,75.0,3.15,96.8,5,80.0,3.26,83.9,success,low_risk
+AIU20250020,Maryam Hussein,Accounting,2023,4,50.0,2.18,41.8,6,16.7,0.91,51.2,struggled,high_risk
+AIU20240021,Hana Singh,Law,2024,4,50.0,1.9,76.2,4,75.0,2.19,69.3,success,medium_risk
+AIU20230022,Mohamed Zhao,Islamic Studies,2023,5,100.0,2.94,85.1,5,100.0,3.11,93.9,success,low_risk
+AIU20230023,Tan Wang,Business Administration,2024,5,80.0,2.33,71.2,5,80.0,2.77,75.7,struggled,medium_risk
+AIU20250024,Zhang Zhao,Business Administration,2024,6,100.0,3.0,86.3,4,100.0,3.68,93.0,success,low_risk
+AIU20240025,Ravi Tran,Medicine,2023,4,25.0,0.69,61.3,7,28.6,1.18,57.2,struggled,high_risk
+AIU20240026,Zahra Chen,Accounting,2023,5,80.0,2.72,92.8,5,100.0,3.37,98.1,success,low_risk
+AIU20250027,Zhang Tran,Islamic Studies,2024,6,100.0,3.12,99.2,7,85.7,2.83,95.8,success,low_risk
+AIU20240028,Ayumi Shah,Accounting,2024,6,100.0,2.55,97.0,5,100.0,2.83,86.4,success,low_risk
+AIU20240029,Ravi Ahmad,Data Science,2023,5,80.0,2.72,95.4,5,80.0,2.99,66.0,success,low_risk
+AIU20250030,Leila Kumar,Business Administration,2024,6,100.0,3.52,93.2,4,100.0,3.17,96.6,success,low_risk
+AIU20240031,Nguyen Chen,Islamic Studies,2024,6,83.3,2.9,91.0,7,100.0,3.12,89.0,success,low_risk
+AIU20240032,Priya Das,Engineering,2024,5,100.0,3.24,89.1,4,100.0,3.34,88.5,success,low_risk
+AIU20240033,Omar Chen,Engineering,2024,5,100.0,3.47,98.7,4,100.0,2.68,87.6,success,low_risk
+AIU20230034,Ayumi Singh,Islamic Studies,2023,6,100.0,3.05,97.1,5,100.0,3.22,90.2,success,low_risk
+AIU20250035,Abdullah Kim,Engineering,2024,6,100.0,2.75,94.2,4,100.0,2.98,89.0,success,low_risk
+AIU20250036,Wong Ahmad,Accounting,2024,6,16.7,1.27,60.6,6,83.3,3.03,83.0,struggled,high_risk
+AIU20250037,Patel Singh,Medicine,2023,5,100.0,3.26,89.3,4,100.0,3.61,86.1,success,low_risk
+AIU20250038,Noor Ali,Engineering,2023,5,100.0,3.31,91.9,5,100.0,3.11,90.5,success,low_risk
+AIU20240039,Zahra Hussein,Computer Science,2024,5,100.0,3.28,89.7,5,80.0,2.56,99.4,success,low_risk
+AIU20250040,Siti Zhao,Law,2024,4,50.0,2.15,76.2,6,50.0,1.99,69.3,success,medium_risk
+AIU20240041,Sakura Tan,Engineering,2023,6,100.0,3.33,91.1,7,100.0,2.87,96.8,success,low_risk
+AIU20250042,Chen Chen,Computer Science,2024,6,100.0,2.95,85.2,6,100.0,3.05,85.1,success,low_risk
+AIU20240043,Noor Sharma,Law,2023,5,80.0,2.86,90.5,5,100.0,2.87,92.9,success,low_risk
+AIU20240044,Raj Ali,Computer Science,2023,6,83.3,2.76,78.5,6,50.0,2.15,80.3,success,medium_risk
+AIU20250045,Wong Liu,Data Science,2024,5,100.0,3.46,99.7,7,100.0,3.88,91.0,success,low_risk
+AIU20230046,Lin Nguyen,Law,2023,6,50.0,2.06,95.2,7,100.0,3.45,90.8,success,low_risk
+AIU20240047,Hana Singh,Accounting,2024,4,75.0,2.22,76.2,7,85.7,2.61,71.2,struggled,medium_risk
+AIU20240048,Leila Mohamed,Accounting,2024,4,100.0,3.35,89.4,5,80.0,2.61,87.5,success,low_risk
+AIU20240049,Mei Wang,Computer Science,2023,6,83.3,2.94,93.0,7,71.4,2.73,66.6,success,low_risk
+AIU20240050,Ibrahim Shah,Medicine,2024,6,100.0,3.52,98.4,4,50.0,2.29,87.7,success,low_risk
+AIU20230051,Zainab Tran,Data Science,2023,5,100.0,3.28,88.5,4,100.0,3.22,93.3,success,low_risk
+AIU20230052,Ayumi Khan,Business Administration,2024,4,75.0,2.14,66.4,7,57.1,1.99,60.3,struggled,high_risk
+AIU20230053,Ibrahim Lee,Data Science,2023,4,100.0,3.0,83.9,7,42.9,1.64,70.8,success,medium_risk
+AIU20240054,Ibrahim Shah,Islamic Studies,2024,5,100.0,2.81,97.5,4,100.0,3.17,93.0,success,low_risk
+AIU20250055,Wong Chen,Islamic Studies,2023,4,100.0,2.39,86.6,4,100.0,3.1,90.2,struggled,low_risk
+AIU20230056,Chen Chowdhury,Business Administration,2023,6,100.0,3.3,94.7,5,100.0,3.07,98.2,success,low_risk
+AIU20240057,Omar Abdullah,Medicine,2023,5,100.0,3.25,90.9,4,75.0,2.9,89.6,success,low_risk
+AIU20250058,Linh Khan,Data Science,2023,6,100.0,3.14,87.0,7,100.0,3.36,96.6,success,low_risk
+AIU20240059,Lee Chen,Accounting,2023,5,60.0,2.41,69.2,6,100.0,2.49,81.3,struggled,medium_risk
+AIU20240060,Lin Tan,Engineering,2023,4,100.0,3.16,94.5,4,100.0,2.75,94.5,success,low_risk
+AIU20230061,Lee Ahmed,Medicine,2024,4,75.0,2.33,65.9,7,71.4,2.22,71.1,success,medium_risk
+AIU20230062,Hana Singh,Business Administration,2023,4,100.0,3.09,86.1,7,85.7,3.27,95.3,success,low_risk
+AIU20230063,Mohamed Nguyen,Business Administration,2024,5,100.0,3.41,88.1,5,100.0,3.14,91.3,success,low_risk
+AIU20230064,Singh Kumar,Computer Science,2023,4,100.0,3.08,94.6,5,100.0,3.19,85.9,success,low_risk
+AIU20240065,Fatima Choi,Computer Science,2024,6,100.0,3.63,90.0,7,85.7,3.38,85.7,success,low_risk
+AIU20230066,Wei Hashim,Islamic Studies,2024,4,75.0,2.57,71.4,4,50.0,1.92,80.5,struggled,medium_risk
+AIU20230067,Sakura Choi,Computer Science,2024,4,100.0,2.85,96.4,5,100.0,3.06,99.7,success,low_risk
+AIU20230068,Linh Tan,Business Administration,2023,4,75.0,1.95,76.4,7,71.4,2.84,69.2,struggled,medium_risk
+AIU20240069,Fatima Singh,Engineering,2024,6,33.3,1.49,60.9,5,60.0,1.82,76.6,struggled,high_risk
+AIU20230070,Aisha Kumar,Medicine,2024,4,100.0,3.03,92.4,7,100.0,3.18,88.7,success,low_risk
+AIU20250071,Aisha Khan,Islamic Studies,2024,6,50.0,1.9,68.0,5,40.0,1.48,44.9,struggled,high_risk
+AIU20250072,Rashid Zhao,Computer Science,2024,6,100.0,3.35,90.1,5,100.0,3.11,89.5,success,low_risk
+AIU20230073,Patel Das,Accounting,2024,4,50.0,2.08,72.8,4,100.0,2.82,84.6,struggled,medium_risk
+AIU20230074,Nadia Sharma,Accounting,2023,5,60.0,2.55,82.6,6,83.3,2.96,79.6,success,medium_risk
+AIU20230075,Siti Hashim,Computer Science,2024,6,83.3,2.86,76.0,7,85.7,3.0,70.3,success,medium_risk
+AIU20240076,Mei Liu,Data Science,2024,4,100.0,3.43,97.1,7,57.1,1.87,87.2,success,low_risk
+AIU20240077,Mei Lee,Medicine,2023,4,50.0,1.56,66.7,7,28.6,1.55,82.6,struggled,medium_risk
+AIU20250078,Anita Hashim,Computer Science,2023,5,100.0,3.37,90.1,6,83.3,2.09,69.2,success,low_risk
+AIU20250079,Anita Liu,Computer Science,2023,4,100.0,3.15,85.5,4,100.0,3.35,91.7,success,low_risk
+AIU20240080,Zahra Zhao,Islamic Studies,2023,5,80.0,2.88,92.7,4,100.0,3.32,97.8,success,low_risk
+AIU20230081,Leila Hussein,Data Science,2023,4,100.0,3.22,88.9,6,100.0,3.35,93.7,success,low_risk
+AIU20230082,Siti Patel,Accounting,2024,6,33.3,1.6,49.9,6,50.0,1.5,51.6,struggled,high_risk
+AIU20230083,Nguyen Hassan,Islamic Studies,2024,6,100.0,3.74,86.9,7,85.7,3.21,89.6,success,low_risk
+AIU20230084,Yuki Rahman,Accounting,2024,5,100.0,3.44,67.5,4,25.0,1.75,73.3,success,medium_risk
+AIU20250085,Ali Hashim,Engineering,2023,6,16.7,1.26,45.6,5,60.0,2.62,65.4,struggled,high_risk
+AIU20250086,Anita Tran,Business Administration,2023,6,66.7,2.05,67.3,4,50.0,1.53,68.7,struggled,medium_risk
+AIU20240087,Noor Khan,Accounting,2024,6,100.0,3.0,92.2,7,71.4,2.56,92.2,success,low_risk
+AIU20250088,Omar Tran,Computer Science,2023,6,33.3,1.5,52.9,7,14.3,0.66,50.2,struggled,high_risk
+AIU20230089,Leila Sharma,Accounting,2024,6,100.0,3.16,86.6,5,100.0,2.94,99.3,success,low_risk
+AIU20240090,Ahmad Wang,Data Science,2024,6,100.0,2.86,99.6,7,85.7,2.89,92.6,success,low_risk
+AIU20240091,Nadia Ali,Islamic Studies,2024,6,83.3,3.08,95.4,6,16.7,1.15,73.3,success,low_risk
+AIU20250092,Arif Wang,Computer Science,2024,4,100.0,3.26,89.4,5,100.0,3.21,65.8,success,low_risk
+AIU20250093,Lin Hussein,Accounting,2024,4,100.0,3.31,95.0,6,83.3,2.55,98.7,success,low_risk
+AIU20240094,Ali Rahman,Computer Science,2024,6,83.3,2.83,97.5,5,100.0,3.28,91.1,success,low_risk
+AIU20240095,Hana Singh,Computer Science,2024,6,100.0,3.17,90.7,4,50.0,1.08,82.3,success,low_risk
+AIU20230096,Sakura Tran,Business Administration,2023,4,100.0,3.25,87.9,5,100.0,3.37,86.5,success,low_risk
+AIU20230097,Arif Ismail,Accounting,2024,6,66.7,2.46,71.6,7,28.6,1.49,76.6,success,medium_risk
+AIU20230098,Wei Wong,Accounting,2023,5,80.0,2.2,84.6,5,40.0,1.94,72.4,struggled,medium_risk
+AIU20230099,Maryam Liu,Data Science,2024,5,100.0,2.96,90.5,4,100.0,3.07,91.6,success,low_risk
+AIU20250100,Hana Tan,Medicine,2023,4,100.0,3.28,88.2,5,100.0,3.1,94.0,success,low_risk
+AIU20230101,Patel Rahman,Business Administration,2023,5,40.0,1.64,78.7,7,57.1,1.75,78.2,success,medium_risk
+AIU20250102,Ahmad Das,Data Science,2024,4,100.0,3.24,98.7,4,100.0,3.55,91.1,success,low_risk
+AIU20240103,Hana Wong,Law,2024,6,83.3,2.38,82.1,4,50.0,2.0,68.2,success,medium_risk
+AIU20230104,Priya Tran,Accounting,2024,4,100.0,3.14,85.9,5,100.0,3.62,99.6,success,low_risk
+AIU20240105,Amina Zhao,Data Science,2024,6,66.7,1.87,83.6,4,50.0,2.06,70.0,struggled,medium_risk
+AIU20240106,Ibrahim Hashim,Medicine,2024,5,80.0,3.08,93.0,6,50.0,1.96,69.7,success,low_risk
+AIU20240107,Zainab Patel,Medicine,2023,6,33.3,1.93,68.7,6,66.7,2.09,65.2,success,medium_risk
+AIU20240108,Zahra Mohamed,Islamic Studies,2024,6,100.0,3.37,93.6,5,100.0,3.14,93.0,success,low_risk
+AIU20240109,Yuki Wong,Computer Science,2024,4,100.0,2.62,83.6,6,50.0,1.97,82.8,struggled,medium_risk
+AIU20240110,Leila Tran,Engineering,2024,5,100.0,2.9,96.2,7,100.0,3.42,86.6,success,low_risk
+AIU20230111,Hana Khan,Law,2023,4,50.0,1.78,84.5,6,50.0,1.68,72.3,struggled,medium_risk
+AIU20240112,Ahmad Abdullah,Engineering,2024,5,100.0,3.08,91.2,7,100.0,3.34,87.7,success,low_risk
+AIU20250113,Leila Park,Law,2024,4,100.0,3.52,88.5,5,100.0,3.35,87.7,success,low_risk
+AIU20240114,Omar Abdullah,Business Administration,2023,5,60.0,1.92,77.6,4,25.0,1.35,65.3,success,medium_risk
+AIU20250115,Fatima Ahmed,Medicine,2023,4,100.0,2.85,57.5,4,50.0,1.69,60.5,struggled,high_risk
+AIU20240116,Ravi Nguyen,Law,2023,5,60.0,1.66,44.5,5,40.0,1.88,49.0,struggled,high_risk
+AIU20250117,Omar Hassan,Accounting,2023,6,100.0,3.61,94.9,6,33.3,1.56,81.5,success,low_risk
+AIU20230118,Patel Kumar,Law,2023,4,100.0,3.47,91.2,4,100.0,2.75,100.0,success,low_risk
+AIU20240119,Arif Singh,Islamic Studies,2024,6,100.0,3.12,99.7,4,75.0,2.57,87.3,success,low_risk
+AIU20240120,Linh Nguyen,Law,2024,6,83.3,2.93,93.9,6,83.3,2.49,96.7,success,low_risk
+AIU20240121,Maryam Chen,Islamic Studies,2023,5,100.0,2.93,86.2,4,100.0,3.06,87.9,success,low_risk
+AIU20250122,Maryam Shah,Medicine,2023,5,40.0,1.83,67.7,7,57.1,2.09,71.6,struggled,high_risk
+AIU20230123,Zainab Wong,Accounting,2023,6,100.0,3.35,98.0,4,75.0,2.65,92.5,success,low_risk
+AIU20250124,Aisha Chen,Medicine,2024,5,100.0,3.31,98.4,4,50.0,2.01,88.4,success,low_risk
+AIU20230125,Hana Hussein,Islamic Studies,2024,6,0.0,0.81,83.3,6,33.3,1.25,67.1,struggled,medium_risk
+AIU20250126,Meera Tan,Medicine,2023,4,100.0,3.15,92.4,5,100.0,3.25,98.0,success,low_risk
+AIU20240127,Leila Shah,Data Science,2024,4,100.0,3.16,91.9,4,100.0,3.32,96.6,success,low_risk
+AIU20230128,Hana Rahman,Computer Science,2023,5,80.0,2.44,93.9,5,100.0,3.59,95.9,success,low_risk
+AIU20250129,Tan Khan,Data Science,2023,4,25.0,1.36,79.6,7,71.4,2.74,77.0,struggled,medium_risk
+AIU20250130,Noor Ibrahim,Computer Science,2023,4,75.0,3.14,84.9,5,60.0,2.4,81.4,success,medium_risk
+AIU20250131,Raj Rahman,Accounting,2023,4,100.0,3.09,95.9,6,100.0,3.3,85.0,success,low_risk
+AIU20250132,Fatima Ibrahim,Data Science,2024,4,100.0,3.48,93.2,4,100.0,3.09,98.7,success,low_risk
+AIU20250133,Nguyen Hashim,Engineering,2024,6,50.0,1.8,47.9,4,25.0,1.72,59.9,struggled,high_risk
+AIU20230134,Anita Shah,Islamic Studies,2024,5,100.0,3.56,98.9,6,83.3,3.04,86.5,success,low_risk
+AIU20250135,Yuki Ahmad,Law,2023,5,100.0,3.18,88.1,6,83.3,3.1,87.7,success,low_risk
+AIU20250136,Abdullah Park,Islamic Studies,2024,5,100.0,3.24,92.1,5,100.0,3.47,97.7,success,low_risk
+AIU20240137,Khan Nguyen,Business Administration,2024,6,83.3,2.79,76.8,7,71.4,2.48,80.4,struggled,medium_risk
+AIU20240138,Hana Wang,Business Administration,2023,4,100.0,3.15,71.0,6,66.7,2.03,82.3,struggled,medium_risk
+AIU20250139,Zahra Ahmed,Islamic Studies,2024,5,60.0,2.14,58.8,5,20.0,0.89,56.9,struggled,high_risk
+AIU20230140,Leila Das,Accounting,2024,5,80.0,2.95,92.2,6,100.0,3.29,97.0,success,low_risk
+AIU20230141,Siti Abdullah,Accounting,2024,6,33.3,1.29,56.2,4,75.0,2.25,70.5,struggled,high_risk
+AIU20250142,Fatima Kim,Engineering,2024,5,100.0,2.74,96.6,5,100.0,3.39,88.5,success,low_risk
+AIU20240143,Singh Wong,Engineering,2024,4,50.0,1.9,90.3,7,100.0,3.54,92.9,success,low_risk
+AIU20240144,Kumar Rahman,Law,2023,4,50.0,1.99,86.3,5,100.0,3.58,88.9,success,low_risk
+AIU20240145,Lin Khan,Data Science,2024,4,100.0,3.17,87.2,7,85.7,2.53,83.1,success,low_risk
+AIU20250146,Nadia Ismail,Accounting,2024,5,60.0,1.91,84.9,4,75.0,2.66,71.0,struggled,medium_risk
+AIU20230147,Abdullah Zhao,Accounting,2023,6,100.0,2.75,85.6,4,100.0,3.03,85.6,success,low_risk
+AIU20250148,Aisha Hashim,Computer Science,2023,6,100.0,3.7,85.9,5,100.0,3.22,86.8,success,low_risk
+AIU20240149,Tan Liu,Engineering,2024,4,75.0,2.56,45.0,4,50.0,1.86,57.1,struggled,high_risk
+AIU20230150,Nadia Ismail,Business Administration,2024,5,80.0,2.63,89.1,5,100.0,3.19,85.6,success,low_risk
+AIU20250151,Mei Lee,Computer Science,2024,6,100.0,3.22,98.4,4,100.0,3.0,99.6,success,low_risk
+AIU20230152,Wei Wang,Law,2023,4,25.0,0.79,65.4,5,60.0,2.2,56.2,struggled,high_risk
+AIU20250153,Linh Abdullah,Data Science,2023,4,100.0,3.6,95.4,7,28.6,1.46,79.1,struggled,low_risk
+AIU20250154,Raj Khan,Islamic Studies,2023,5,80.0,2.16,72.3,4,75.0,2.36,69.8,struggled,medium_risk
+AIU20240155,Pooja Ibrahim,Medicine,2024,5,40.0,1.37,65.2,7,100.0,3.09,84.4,struggled,high_risk
+AIU20230156,Singh Zhao,Data Science,2024,6,33.3,1.22,73.9,6,50.0,1.75,68.6,struggled,medium_risk
+AIU20250157,Rashid Tran,Engineering,2023,4,100.0,2.87,90.6,5,100.0,2.7,99.5,success,low_risk
+AIU20250158,Zhang Tran,Accounting,2024,6,66.7,2.08,46.2,6,66.7,2.13,63.9,struggled,high_risk
+AIU20240159,Ahmad Rahman,Islamic Studies,2024,5,100.0,3.05,87.1,4,100.0,3.32,91.2,success,low_risk
+AIU20250160,Ibrahim Nguyen,Medicine,2023,5,80.0,2.92,92.1,6,50.0,2.01,84.5,success,low_risk
+AIU20240161,Yusuf Ahmad,Law,2023,6,100.0,3.53,96.5,5,100.0,3.07,91.2,success,low_risk
+AIU20230162,Mohamed Ibrahim,Engineering,2023,4,100.0,2.93,98.3,6,100.0,3.01,96.4,success,low_risk
+AIU20230163,Wei Wang,Accounting,2023,5,100.0,3.44,97.7,6,83.3,3.23,98.9,success,low_risk
+AIU20250164,Singh Liu,Engineering,2024,6,83.3,2.3,76.1,4,100.0,2.22,73.6,success,medium_risk
+AIU20240165,Ayumi Liu,Engineering,2023,6,66.7,2.24,81.9,7,42.9,1.57,74.1,struggled,medium_risk
+AIU20240166,Anita Patel,Engineering,2023,4,100.0,3.43,94.9,7,100.0,3.09,98.3,success,low_risk
+AIU20240167,Nguyen Hussein,Data Science,2024,4,100.0,3.1,99.6,6,66.7,2.23,78.2,success,low_risk
+AIU20250168,Yuki Singh,Business Administration,2024,4,75.0,2.32,74.4,4,100.0,2.55,78.3,struggled,medium_risk
+AIU20240169,Lakshmi Das,Medicine,2024,6,33.3,1.84,70.5,7,57.1,2.35,82.3,struggled,medium_risk
+AIU20230170,Zhang Choi,Law,2024,6,100.0,3.3,95.3,5,40.0,1.6,67.7,success,low_risk
+AIU20240171,Zhang Kim,Computer Science,2024,4,75.0,2.81,91.0,5,80.0,2.88,89.9,success,low_risk
+AIU20240172,Pooja Shah,Data Science,2023,4,50.0,2.06,71.3,7,42.9,1.63,72.3,success,medium_risk
+AIU20230173,Lee Shah,Accounting,2024,4,75.0,2.87,96.8,6,100.0,2.88,95.4,success,low_risk
+AIU20250174,Hana Kim,Accounting,2023,4,100.0,3.6,96.9,6,83.3,2.98,98.8,success,low_risk
+AIU20250175,Kumar Singh,Accounting,2023,5,100.0,3.08,97.4,7,85.7,3.04,88.5,success,low_risk
+AIU20230176,Lakshmi Choi,Business Administration,2023,5,100.0,3.44,92.1,6,100.0,2.98,86.3,success,low_risk
+AIU20240177,Linh Wong,Business Administration,2024,4,100.0,3.17,98.4,6,100.0,3.33,99.8,success,low_risk
+AIU20240178,Anita Ali,Engineering,2023,5,40.0,1.78,68.6,4,50.0,2.0,81.7,struggled,medium_risk
+AIU20230179,Leila Hashim,Accounting,2024,6,83.3,1.99,55.3,7,42.9,1.47,66.9,struggled,high_risk
+AIU20230180,Anita Park,Data Science,2024,5,80.0,2.99,99.0,4,75.0,2.61,93.5,success,low_risk
+AIU20230181,Yusuf Mohamed,Data Science,2024,4,100.0,3.57,87.7,5,100.0,3.41,96.2,success,low_risk
+AIU20250182,Mohamed Das,Computer Science,2023,5,80.0,2.57,97.1,4,50.0,2.22,81.8,success,low_risk
+AIU20250183,Hassan Singh,Law,2024,4,50.0,2.0,56.4,5,20.0,0.57,41.0,struggled,high_risk
+AIU20250184,Zahra Ismail,Medicine,2023,6,83.3,2.34,79.5,7,14.3,1.05,78.3,struggled,medium_risk
+AIU20230185,Tan Ismail,Business Administration,2024,5,100.0,2.88,90.1,4,75.0,2.38,94.1,success,low_risk
+AIU20230186,Kamal Choi,Business Administration,2023,6,100.0,3.1,90.0,5,100.0,3.12,87.3,success,low_risk
+AIU20240187,Kumar Nguyen,Data Science,2024,5,40.0,1.71,67.5,5,20.0,0.5,59.6,struggled,high_risk
+AIU20250188,Pooja Singh,Islamic Studies,2023,5,80.0,2.72,98.2,4,100.0,3.47,92.8,success,low_risk
+AIU20230189,Aisha Ahmad,Law,2023,5,100.0,3.31,90.1,5,100.0,3.18,91.8,success,low_risk
+AIU20240190,Wong Singh,Business Administration,2023,5,80.0,2.51,84.9,7,71.4,2.72,67.2,struggled,medium_risk
+AIU20240191,Wei Tran,Business Administration,2024,5,100.0,3.06,85.0,6,100.0,3.14,87.2,success,low_risk
+AIU20230192,Meera Chowdhury,Data Science,2023,5,40.0,1.6,77.9,4,75.0,2.55,68.6,struggled,medium_risk
+AIU20230193,Deepa Park,Business Administration,2024,5,60.0,2.22,44.0,6,66.7,2.24,83.0,struggled,high_risk
+AIU20230194,Khan Shah,Accounting,2024,4,100.0,3.47,95.1,5,20.0,1.39,74.0,struggled,low_risk
+AIU20240195,Meera Rahman,Engineering,2023,4,75.0,2.6,96.1,4,50.0,1.72,82.7,success,low_risk
+AIU20250196,Ali Park,Law,2023,6,66.7,2.8,92.3,7,100.0,3.05,85.1,success,low_risk
+AIU20240197,Ayumi Zhao,Medicine,2023,6,83.3,2.67,87.6,5,60.0,1.72,78.6,success,low_risk
+AIU20250198,Sakura Choi,Computer Science,2024,6,100.0,3.1,85.1,5,100.0,3.07,97.1,success,low_risk
+AIU20250199,Siti Wong,Medicine,2023,5,40.0,1.95,83.3,7,71.4,2.49,82.3,success,medium_risk
+AIU20250200,Ahmad Choi,Data Science,2024,5,100.0,3.26,98.6,5,100.0,3.29,96.6,success,low_risk
+AIU20240201,Khan Sharma,Law,2024,4,100.0,3.03,96.8,6,100.0,3.51,94.6,success,low_risk
+AIU20240202,Meera Ibrahim,Medicine,2024,6,100.0,3.06,72.2,4,100.0,3.0,70.2,struggled,medium_risk
+AIU20250203,Nguyen Khan,Business Administration,2024,4,25.0,0.62,41.8,5,60.0,1.66,48.2,struggled,high_risk
+AIU20230204,Lin Tan,Engineering,2024,4,100.0,3.17,92.0,6,100.0,3.35,93.6,success,low_risk
+AIU20240205,Ali Singh,Engineering,2023,5,40.0,1.51,40.7,7,71.4,2.51,60.9,struggled,high_risk
+AIU20240206,Hassan Nguyen,Law,2023,5,80.0,2.63,88.4,5,100.0,3.3,97.8,struggled,low_risk
+AIU20230207,Ibrahim Nguyen,Law,2023,5,100.0,2.99,99.7,6,100.0,3.33,92.3,success,low_risk
+AIU20230208,Omar Rahman,Medicine,2023,5,100.0,3.25,90.8,5,100.0,3.37,99.9,success,low_risk
+AIU20240209,Khan Shah,Islamic Studies,2024,5,80.0,2.82,91.5,7,85.7,2.83,92.6,success,low_risk
+AIU20240210,Kamal Lee,Law,2023,6,66.7,2.42,74.3,7,71.4,2.57,68.1,struggled,medium_risk
+AIU20230211,Nadia Chen,Medicine,2024,6,66.7,2.18,83.2,5,60.0,2.29,81.3,struggled,medium_risk
+AIU20250212,Hassan Ibrahim,Data Science,2024,4,50.0,2.35,58.4,6,16.7,0.95,43.7,struggled,high_risk
+AIU20250213,Arif Hashim,Business Administration,2024,4,100.0,3.4,89.6,7,85.7,2.94,92.8,success,low_risk
+AIU20250214,Chen Ahmad,Medicine,2024,5,0.0,0.74,41.8,7,85.7,2.64,71.1,struggled,high_risk
+AIU20250215,Hassan Tan,Accounting,2023,5,60.0,2.18,80.2,6,83.3,2.55,75.0,success,medium_risk
+AIU20240216,Amina Chowdhury,Data Science,2024,5,80.0,2.5,90.2,7,100.0,3.2,85.2,success,low_risk
+AIU20250217,Nadia Khan,Data Science,2023,6,16.7,0.68,57.8,6,33.3,1.31,44.9,struggled,high_risk
+AIU20230218,Hassan Ismail,Engineering,2023,5,40.0,1.29,42.2,4,25.0,1.46,58.6,struggled,high_risk
+AIU20230219,Mohamed Ibrahim,Computer Science,2024,6,83.3,2.5,98.1,4,100.0,2.86,90.5,success,low_risk
+AIU20250220,Singh Chowdhury,Medicine,2023,6,66.7,2.64,90.8,5,100.0,2.74,94.9,success,low_risk
+AIU20230221,Tan Singh,Business Administration,2024,6,16.7,0.95,64.4,4,50.0,1.95,42.5,struggled,high_risk
+AIU20250222,Zahra Hassan,Business Administration,2024,4,100.0,3.52,97.0,5,100.0,3.52,94.0,success,low_risk
+AIU20250223,Fatima Tan,Accounting,2023,5,40.0,1.32,82.1,7,57.1,1.79,76.6,success,medium_risk
+AIU20250224,Yuki Choi,Engineering,2023,5,100.0,3.38,95.2,5,100.0,3.26,88.6,success,low_risk
+AIU20250225,Khan Kim,Data Science,2023,5,60.0,2.18,67.6,7,42.9,1.42,61.9,struggled,high_risk
+AIU20230226,Maryam Ali,Medicine,2023,4,100.0,3.47,97.8,4,75.0,2.43,98.6,success,low_risk
+AIU20250227,Kamal Nguyen,Accounting,2024,6,50.0,1.85,67.6,7,28.6,1.44,77.1,struggled,medium_risk
+AIU20230228,Arif Das,Data Science,2023,6,100.0,3.42,90.7,5,80.0,2.68,86.5,success,low_risk
+AIU20240229,Omar Kim,Islamic Studies,2024,5,40.0,1.34,59.8,5,40.0,1.06,42.4,struggled,high_risk
+AIU20240230,Priya Singh,Business Administration,2023,4,0.0,0.36,43.8,7,0.0,0.5,42.1,struggled,high_risk
+AIU20250231,Ravi Wang,Data Science,2024,5,80.0,2.58,76.4,5,60.0,2.32,68.7,struggled,medium_risk
+AIU20230232,Hana Ismail,Medicine,2023,6,100.0,3.24,94.8,7,85.7,3.17,91.3,success,low_risk
+AIU20250233,Nadia Nguyen,Islamic Studies,2024,6,66.7,2.09,70.6,4,25.0,1.59,69.0,success,medium_risk
+AIU20230234,Rashid Kim,Medicine,2023,4,100.0,3.28,90.7,6,100.0,3.59,85.8,success,low_risk
+AIU20230235,Chen Hashim,Law,2023,5,40.0,1.94,75.6,6,50.0,1.72,77.4,struggled,medium_risk
+AIU20240236,Hassan Tran,Computer Science,2023,4,75.0,2.14,92.2,4,100.0,3.0,98.1,success,low_risk
+AIU20230237,Kamal Khan,Data Science,2024,6,66.7,1.42,47.5,4,25.0,1.37,77.8,struggled,high_risk
+AIU20230238,Lee Ali,Computer Science,2024,6,100.0,3.3,87.7,4,100.0,3.0,87.3,success,low_risk
+AIU20250239,Hana Liu,Engineering,2024,4,100.0,3.23,89.7,5,60.0,1.94,67.0,success,low_risk
+AIU20230240,Ahmad Chen,Engineering,2023,4,75.0,2.22,66.7,5,100.0,2.68,70.9,struggled,medium_risk
+AIU20240241,Linh Abdullah,Medicine,2023,4,75.0,3.21,88.4,6,100.0,3.17,90.2,success,low_risk
+AIU20240242,Zhang Liu,Law,2023,4,100.0,3.32,87.2,6,100.0,3.0,97.3,success,low_risk
+AIU20250243,Nadia Chowdhury,Medicine,2023,4,100.0,3.07,89.4,5,100.0,3.74,92.2,success,low_risk
+AIU20230244,Aisha Tran,Islamic Studies,2023,4,100.0,3.45,92.1,6,100.0,2.5,70.2,success,low_risk
+AIU20240245,Nadia Patel,Data Science,2023,5,100.0,3.04,92.2,7,100.0,3.44,94.6,success,low_risk
+AIU20240246,Priya Chen,Accounting,2023,4,75.0,2.32,95.5,4,50.0,1.63,70.8,success,low_risk
+AIU20240247,Priya Singh,Medicine,2023,6,33.3,1.52,61.7,7,57.1,1.84,56.1,struggled,high_risk
+AIU20230248,Mei Choi,Law,2024,5,100.0,2.59,97.7,6,83.3,3.2,93.6,success,low_risk
+AIU20230249,Omar Choi,Business Administration,2024,5,100.0,3.24,92.3,7,42.9,1.85,70.4,success,low_risk
+AIU20230250,Linh Kumar,Law,2024,4,75.0,2.89,90.1,6,100.0,3.05,95.0,success,low_risk
+AIU20250251,Pooja Singh,Computer Science,2023,5,40.0,1.72,66.9,5,40.0,2.0,75.0,success,medium_risk
+AIU20250252,Anita Choi,Data Science,2024,5,60.0,2.36,50.7,7,42.9,1.46,52.7,struggled,high_risk
+AIU20230253,Singh Ali,Islamic Studies,2024,5,40.0,1.32,40.9,4,25.0,1.25,45.4,struggled,high_risk
+AIU20230254,Ibrahim Das,Engineering,2024,6,50.0,1.3,45.7,4,25.0,1.39,67.5,struggled,high_risk
+AIU20240255,Mei Shah,Medicine,2024,4,100.0,3.17,98.0,4,75.0,2.63,80.9,success,low_risk
+AIU20240256,Abdullah Kumar,Medicine,2024,5,80.0,2.38,92.3,4,100.0,3.47,86.7,success,low_risk
+AIU20240257,Nguyen Patel,Business Administration,2023,5,20.0,0.86,44.8,6,83.3,2.47,76.3,struggled,high_risk
+AIU20250258,Raj Park,Engineering,2023,6,83.3,3.22,90.6,6,83.3,2.66,99.2,success,low_risk
+AIU20250259,Raj Chowdhury,Data Science,2024,5,100.0,3.39,89.3,4,100.0,2.5,73.3,success,low_risk
+AIU20240260,Ravi Ahmed,Business Administration,2024,5,100.0,3.52,97.9,7,85.7,3.03,91.9,success,low_risk
+AIU20230261,Zahra Chowdhury,Accounting,2023,6,83.3,2.28,79.7,5,80.0,2.59,80.2,struggled,medium_risk
+AIU20240262,Hana Tran,Business Administration,2023,4,75.0,2.7,94.7,5,100.0,2.86,90.3,success,low_risk
+AIU20240263,Yusuf Das,Islamic Studies,2023,5,100.0,3.04,86.6,4,75.0,2.75,72.8,success,low_risk
+AIU20250264,Rashid Tan,Accounting,2023,4,100.0,3.37,97.8,5,80.0,2.47,95.2,success,low_risk
+AIU20250265,Ravi Hashim,Computer Science,2024,4,75.0,2.66,67.0,6,66.7,2.41,68.0,struggled,medium_risk
+AIU20230266,Zhang Tran,Islamic Studies,2024,4,50.0,1.9,64.6,7,28.6,1.43,54.0,struggled,high_risk
+AIU20240267,Ayumi Tran,Law,2023,5,100.0,3.31,81.7,4,50.0,1.92,73.6,success,medium_risk
+AIU20240268,Kumar Chen,Accounting,2024,4,50.0,1.84,67.8,5,60.0,2.19,73.8,struggled,medium_risk
+AIU20250269,Nadia Zhao,Accounting,2024,5,100.0,2.75,92.7,5,100.0,3.65,97.3,success,low_risk
+AIU20250270,Siti Wang,Business Administration,2023,6,100.0,3.6,94.1,4,100.0,3.02,97.6,success,low_risk
+AIU20250271,Ayumi Park,Business Administration,2024,4,75.0,2.32,78.4,7,71.4,3.13,82.6,struggled,medium_risk
+AIU20230272,Tan Zhao,Medicine,2024,6,83.3,2.68,94.1,5,100.0,3.54,89.9,success,low_risk
+AIU20250273,Deepa Mohamed,Engineering,2024,5,80.0,1.96,74.0,5,100.0,2.26,66.9,struggled,medium_risk
+AIU20230274,Ahmad Liu,Data Science,2023,5,100.0,2.86,97.0,7,100.0,3.43,99.5,success,low_risk
+AIU20250275,Deepa Hussein,Data Science,2023,6,83.3,2.6,98.7,4,50.0,2.62,96.1,success,low_risk
+AIU20250276,Singh Nguyen,Law,2023,4,100.0,3.55,93.0,7,100.0,3.56,91.2,success,low_risk
+AIU20250277,Ibrahim Chen,Computer Science,2023,4,100.0,3.24,94.1,7,85.7,2.67,92.6,success,low_risk
+AIU20240278,Nadia Ismail,Law,2023,4,75.0,2.7,79.0,7,71.4,2.47,75.6,success,medium_risk
+AIU20230279,Lee Zhao,Computer Science,2024,5,20.0,1.2,82.2,7,71.4,2.6,70.5,struggled,medium_risk
+AIU20240280,Hana Abdullah,Business Administration,2024,6,100.0,3.46,93.3,4,100.0,3.31,86.7,success,low_risk
+AIU20250281,Yusuf Park,Islamic Studies,2023,6,100.0,3.28,89.9,6,50.0,1.76,83.6,success,low_risk
+AIU20230282,Mohamed Ibrahim,Islamic Studies,2024,4,50.0,1.98,76.3,7,71.4,2.17,78.9,struggled,medium_risk
+AIU20240283,Lakshmi Singh,Islamic Studies,2023,5,20.0,1.06,77.1,6,66.7,2.35,79.9,struggled,medium_risk
+AIU20230284,Hana Ahmad,Engineering,2023,4,75.0,1.93,76.8,4,25.0,1.49,79.5,success,medium_risk
+AIU20250285,Priya Tran,Computer Science,2024,6,66.7,1.95,83.6,6,83.3,2.9,73.8,success,medium_risk
+AIU20240286,Ali Mohamed,Medicine,2024,4,50.0,2.61,65.1,4,50.0,1.93,74.9,struggled,medium_risk
+AIU20230287,Noor Ali,Islamic Studies,2023,6,100.0,3.03,89.8,4,75.0,2.82,87.0,success,low_risk
+AIU20230288,Maryam Ibrahim,Computer Science,2024,4,100.0,3.32,92.3,5,100.0,3.14,89.9,success,low_risk
+AIU20230289,Mei Choi,Islamic Studies,2023,5,100.0,3.26,88.9,6,100.0,3.44,99.2,success,low_risk
+AIU20240290,Nguyen Ahmad,Computer Science,2024,4,100.0,3.23,97.6,7,100.0,3.53,85.5,success,low_risk
+AIU20240291,Hana Ahmed,Engineering,2024,4,100.0,3.0,96.9,5,80.0,2.78,99.5,success,low_risk
+AIU20240292,Chen Shah,Data Science,2023,5,100.0,3.57,90.0,4,100.0,3.09,96.4,success,low_risk
+AIU20240293,Ali Chowdhury,Law,2024,4,75.0,2.02,75.0,5,40.0,1.98,67.4,struggled,medium_risk
+AIU20230294,Wei Das,Accounting,2023,6,83.3,2.99,89.4,5,80.0,2.74,86.0,success,low_risk
+AIU20240295,Rashid Hassan,Medicine,2023,6,100.0,3.04,90.5,7,100.0,3.1,95.0,success,low_risk
+AIU20230296,Ahmad Patel,Medicine,2023,6,100.0,3.04,72.5,7,14.3,0.78,68.6,success,medium_risk
+AIU20240297,Zhang Zhao,Data Science,2023,6,66.7,2.74,70.5,6,33.3,1.69,72.4,success,medium_risk
+AIU20250298,Linh Kim,Engineering,2023,5,100.0,3.12,98.5,5,100.0,3.11,88.0,success,low_risk
+AIU20230299,Abdullah Abdullah,Law,2024,6,100.0,3.65,88.3,6,100.0,3.21,97.5,success,low_risk
+AIU20230300,Mei Rahman,Law,2024,5,100.0,2.94,90.2,6,83.3,2.66,72.4,success,low_risk
+AIU20250301,Wei Singh,Business Administration,2024,4,100.0,3.59,91.6,7,100.0,3.23,98.8,success,low_risk
+AIU20250302,Maryam Hassan,Engineering,2023,6,83.3,2.94,69.1,4,100.0,3.31,83.3,success,medium_risk
+AIU20240303,Nadia Shah,Business Administration,2024,4,50.0,1.91,78.4,4,50.0,2.2,67.8,struggled,medium_risk
+AIU20230304,Yuki Das,Business Administration,2024,5,100.0,3.33,90.2,4,100.0,3.18,89.5,success,low_risk
+AIU20250305,Fatima Park,Islamic Studies,2024,6,66.7,2.72,95.9,7,100.0,3.26,89.5,struggled,low_risk
+AIU20230306,Ravi Chen,Data Science,2023,4,100.0,3.21,98.8,7,100.0,3.7,99.5,success,low_risk
+AIU20250307,Ali Hussein,Medicine,2023,5,60.0,1.69,69.1,7,71.4,2.4,65.3,struggled,medium_risk
+AIU20240308,Kamal Tran,Accounting,2024,4,75.0,2.51,90.5,6,100.0,2.77,98.8,success,low_risk
+AIU20250309,Fatima Mohamed,Data Science,2023,4,50.0,2.15,89.2,6,100.0,3.29,93.0,success,low_risk
+AIU20240310,Hana Kim,Business Administration,2024,6,83.3,2.78,93.5,7,100.0,3.2,91.7,success,low_risk
+AIU20230311,Leila Ali,Islamic Studies,2023,4,100.0,2.62,98.3,4,50.0,2.15,67.1,success,low_risk
+AIU20250312,Fatima Lee,Islamic Studies,2024,6,100.0,3.28,95.5,6,83.3,2.34,68.1,success,low_risk
+AIU20230313,Linh Rahman,Data Science,2024,6,66.7,2.3,76.7,6,66.7,2.14,79.6,struggled,medium_risk
+AIU20230314,Ravi Ismail,Accounting,2023,6,33.3,1.37,52.5,5,20.0,1.19,60.8,struggled,high_risk
+AIU20230315,Nguyen Hussein,Computer Science,2023,4,75.0,2.18,74.6,7,42.9,1.58,80.1,success,medium_risk
+AIU20240316,Abdullah Kim,Islamic Studies,2024,6,50.0,1.81,74.4,5,60.0,2.42,71.1,struggled,medium_risk
+AIU20250317,Singh Mohamed,Law,2023,6,83.3,2.73,92.1,6,100.0,3.3,99.6,success,low_risk
+AIU20230318,Nadia Hassan,Medicine,2024,5,100.0,3.03,89.9,7,100.0,3.19,97.4,success,low_risk
+AIU20250319,Yuki Hassan,Business Administration,2024,4,100.0,3.43,98.1,6,100.0,3.33,97.0,success,low_risk
+AIU20230320,Yusuf Liu,Computer Science,2024,4,100.0,3.18,87.4,4,100.0,3.43,87.7,success,low_risk
+AIU20240321,Maryam Das,Computer Science,2024,6,83.3,2.94,98.0,5,100.0,2.96,98.9,success,low_risk
+AIU20230322,Yuki Lee,Data Science,2024,4,75.0,2.07,45.8,4,75.0,2.38,68.3,struggled,high_risk
+AIU20240323,Pooja Zhao,Islamic Studies,2024,4,100.0,3.09,99.4,4,100.0,3.15,99.3,success,low_risk
+AIU20250324,Arif Chen,Engineering,2023,4,25.0,1.23,48.2,7,85.7,2.65,41.0,struggled,high_risk
+AIU20240325,Wei Khan,Engineering,2023,4,75.0,2.64,91.6,4,25.0,1.07,68.9,success,low_risk
+AIU20230326,Linh Patel,Business Administration,2023,6,100.0,3.22,94.9,4,100.0,3.43,92.3,success,low_risk
+AIU20250327,Ibrahim Ahmed,Accounting,2023,5,60.0,1.7,52.8,4,75.0,2.43,67.4,struggled,high_risk
+AIU20230328,Ravi Hussein,Accounting,2024,6,50.0,1.27,41.3,6,66.7,2.29,70.9,struggled,high_risk
+AIU20240329,Singh Choi,Islamic Studies,2023,6,33.3,1.47,51.0,5,80.0,2.47,44.0,struggled,high_risk
+AIU20240330,Ahmad Ali,Law,2023,6,66.7,2.37,73.5,5,40.0,1.32,67.1,success,medium_risk
+AIU20250331,Patel Tan,Law,2024,5,40.0,1.97,76.2,7,71.4,2.05,76.5,struggled,medium_risk
+AIU20240332,Abdullah Das,Computer Science,2023,6,66.7,2.06,59.6,6,33.3,1.51,42.8,struggled,high_risk
+AIU20250333,Amina Singh,Accounting,2023,5,100.0,2.67,95.5,6,16.7,1.24,77.3,success,low_risk
+AIU20240334,Kumar Park,Computer Science,2023,6,100.0,3.4,97.6,7,85.7,2.82,89.8,success,low_risk
+AIU20250335,Deepa Nguyen,Business Administration,2024,6,100.0,3.25,99.3,5,40.0,1.26,65.6,success,low_risk
+AIU20240336,Nadia Nguyen,Data Science,2023,6,100.0,2.78,95.7,6,100.0,3.38,86.3,success,low_risk
+AIU20250337,Rashid Khan,Data Science,2024,6,100.0,3.72,92.9,4,100.0,3.14,93.5,success,low_risk
+AIU20230338,Hassan Ismail,Engineering,2023,5,80.0,2.84,99.0,4,100.0,3.0,98.8,success,low_risk
+AIU20250339,Sakura Khan,Accounting,2023,6,50.0,2.25,66.8,6,100.0,3.17,77.2,struggled,medium_risk
+AIU20240340,Ayumi Wang,Computer Science,2023,4,75.0,2.57,90.8,6,83.3,3.01,92.4,success,low_risk
+AIU20250341,Ahmad Chen,Data Science,2023,6,100.0,2.83,95.0,7,100.0,3.37,86.1,success,low_risk
+AIU20230342,Anita Kumar,Engineering,2024,4,100.0,3.34,99.3,7,71.4,2.09,80.3,success,low_risk
+AIU20230343,Patel Singh,Computer Science,2023,4,50.0,2.08,66.3,5,100.0,2.75,66.3,struggled,medium_risk
+AIU20230344,Meera Lee,Islamic Studies,2024,4,75.0,2.47,61.3,4,25.0,1.07,57.2,struggled,high_risk
+AIU20250345,Leila Hashim,Engineering,2024,6,33.3,1.53,63.8,7,42.9,1.7,45.4,struggled,high_risk
+AIU20250346,Meera Liu,Accounting,2024,5,40.0,1.28,50.8,7,42.9,1.48,48.9,struggled,high_risk
+AIU20250347,Maryam Chen,Business Administration,2023,4,100.0,3.31,97.6,6,100.0,3.12,93.3,success,low_risk
+AIU20240348,Rashid Shah,Business Administration,2023,5,80.0,2.76,98.4,7,42.9,1.38,74.9,success,low_risk
+AIU20250349,Wong Lee,Islamic Studies,2024,4,100.0,3.43,90.1,6,66.7,2.35,78.9,success,low_risk
+AIU20250350,Hana Chowdhury,Islamic Studies,2023,5,100.0,2.92,97.1,4,50.0,2.07,82.4,success,low_risk
+AIU20230351,Zahra Choi,Islamic Studies,2023,6,100.0,3.45,94.1,5,100.0,3.56,95.5,success,low_risk
+AIU20230352,Hassan Kim,Islamic Studies,2023,4,100.0,3.32,93.0,6,100.0,3.09,95.2,success,low_risk
+AIU20240353,Patel Singh,Accounting,2024,6,100.0,3.28,91.8,5,100.0,3.6,90.9,success,low_risk
+AIU20240354,Hassan Ahmad,Accounting,2024,4,75.0,2.41,74.7,4,50.0,2.23,77.6,struggled,medium_risk
+AIU20240355,Ayumi Das,Business Administration,2023,6,66.7,2.2,62.0,6,0.0,0.73,50.8,struggled,high_risk
+AIU20240356,Priya Ismail,Accounting,2024,4,100.0,3.55,94.5,6,66.7,2.15,96.0,success,low_risk
+AIU20230357,Maryam Rahman,Medicine,2024,5,100.0,3.32,93.3,7,100.0,3.33,87.7,success,low_risk
+AIU20230358,Hana Rahman,Islamic Studies,2023,6,100.0,3.34,96.3,7,100.0,3.49,88.3,success,low_risk
+AIU20230359,Nguyen Singh,Islamic Studies,2024,6,100.0,3.28,98.2,5,100.0,3.36,89.9,success,low_risk
+AIU20230360,Hana Rahman,Accounting,2023,5,100.0,3.42,98.3,6,100.0,3.17,99.8,success,low_risk
+AIU20230361,Anita Hashim,Law,2023,4,100.0,3.31,86.5,6,66.7,2.42,79.9,success,low_risk
+AIU20230362,Singh Kim,Computer Science,2023,4,25.0,1.21,46.0,7,57.1,2.28,81.2,success,high_risk
+AIU20230363,Ibrahim Das,Accounting,2023,6,100.0,3.03,91.0,7,100.0,3.1,94.0,success,low_risk
+AIU20250364,Tan Nguyen,Medicine,2024,4,50.0,1.72,60.7,6,33.3,1.35,65.1,struggled,high_risk
+AIU20230365,Yusuf Mohamed,Accounting,2023,4,50.0,2.55,48.3,5,60.0,2.56,69.2,struggled,high_risk
+AIU20250366,Singh Chen,Accounting,2023,5,80.0,2.88,92.4,4,100.0,3.43,88.6,success,low_risk
+AIU20230367,Arif Hussein,Accounting,2023,6,100.0,2.8,88.8,4,100.0,3.47,88.7,success,low_risk
+AIU20250368,Hana Kim,Data Science,2023,5,60.0,2.12,74.9,7,85.7,2.6,67.4,struggled,medium_risk
+AIU20250369,Mei Hassan,Accounting,2024,6,100.0,3.67,86.7,6,100.0,3.03,87.2,success,low_risk
+AIU20250370,Linh Kumar,Accounting,2023,6,100.0,3.42,90.9,5,100.0,3.42,86.3,success,low_risk
+AIU20230371,Hana Chen,Islamic Studies,2024,5,40.0,1.56,78.9,5,40.0,1.24,83.5,struggled,medium_risk
+AIU20230372,Ibrahim Hassan,Islamic Studies,2024,4,75.0,1.99,81.0,6,66.7,1.94,68.7,success,medium_risk
+AIU20240373,Lakshmi Shah,Data Science,2024,6,50.0,1.96,74.1,6,83.3,2.76,70.5,struggled,medium_risk
+AIU20240374,Nguyen Mohamed,Data Science,2023,4,50.0,1.37,83.6,6,50.0,1.49,66.9,success,medium_risk
+AIU20230375,Deepa Choi,Engineering,2023,4,100.0,3.14,97.7,7,57.1,2.11,67.9,success,low_risk
+AIU20250376,Ayumi Khan,Engineering,2024,4,75.0,2.37,99.0,5,100.0,3.11,90.5,success,low_risk
+AIU20240377,Tan Lee,Medicine,2023,4,100.0,3.37,91.8,6,100.0,3.31,88.5,success,low_risk
+AIU20230378,Khan Kumar,Business Administration,2023,5,100.0,3.66,96.5,4,50.0,2.12,69.9,success,low_risk
+AIU20230379,Nadia Shah,Engineering,2023,4,100.0,2.77,99.4,6,100.0,3.08,92.3,success,low_risk
+AIU20230380,Hana Tran,Accounting,2023,6,100.0,3.02,98.5,4,100.0,3.25,99.0,success,low_risk
+AIU20240381,Raj Zhao,Islamic Studies,2023,5,60.0,1.87,52.9,6,83.3,2.46,83.7,struggled,high_risk
+AIU20250382,Nadia Park,Law,2023,4,100.0,3.37,87.9,5,80.0,2.58,67.3,success,low_risk
+AIU20240383,Meera Liu,Accounting,2024,6,100.0,3.29,89.5,7,85.7,2.98,89.5,success,low_risk
+AIU20250384,Singh Kumar,Islamic Studies,2023,5,100.0,3.23,93.8,7,85.7,3.1,94.7,success,low_risk
+AIU20230385,Singh Kim,Computer Science,2023,5,40.0,1.99,65.0,5,60.0,1.54,77.9,success,medium_risk
+AIU20230386,Anita Patel,Law,2023,5,20.0,1.16,62.2,6,100.0,2.84,74.6,struggled,high_risk
+AIU20250387,Zhang Hussein,Medicine,2024,6,100.0,3.32,96.2,7,85.7,2.74,87.7,success,low_risk
+AIU20230388,Abdullah Liu,Islamic Studies,2024,5,60.0,2.21,77.2,5,80.0,2.11,66.3,success,medium_risk
+AIU20240389,Leila Patel,Islamic Studies,2023,5,60.0,1.94,40.1,4,25.0,0.68,58.6,struggled,high_risk
+AIU20250390,Zainab Rahman,Business Administration,2023,5,100.0,3.16,95.1,7,0.0,0.71,84.3,success,low_risk
+AIU20240391,Siti Ali,Accounting,2023,5,40.0,1.31,67.8,5,40.0,1.54,45.9,struggled,high_risk
+AIU20250392,Singh Kumar,Medicine,2024,6,100.0,3.27,99.5,7,100.0,3.22,85.6,success,low_risk
+AIU20240393,Zhang Nguyen,Law,2024,4,75.0,2.97,84.6,6,50.0,1.85,66.0,struggled,medium_risk
+AIU20250394,Lee Singh,Law,2024,4,75.0,3.0,66.6,4,50.0,1.85,42.3,struggled,high_risk
+AIU20250395,Ibrahim Mohamed,Computer Science,2024,4,25.0,1.22,53.8,5,40.0,1.59,64.0,struggled,high_risk
+AIU20240396,Ali Ismail,Computer Science,2023,5,100.0,3.59,95.3,5,100.0,3.45,99.7,success,low_risk
+AIU20250397,Ayumi Tan,Accounting,2023,6,83.3,2.96,96.2,6,100.0,3.3,89.0,success,low_risk
+AIU20240398,Nguyen Ahmad,Medicine,2024,5,40.0,1.56,65.4,4,0.0,1.11,84.5,struggled,medium_risk
+AIU20230399,Arif Chowdhury,Islamic Studies,2023,5,60.0,2.27,66.9,7,71.4,2.4,73.2,success,medium_risk
+AIU20230400,Mohamed Park,Engineering,2023,6,100.0,3.1,97.1,5,100.0,3.19,93.7,success,low_risk
+AIU20240401,Ahmad Das,Islamic Studies,2024,5,60.0,2.14,69.0,6,50.0,1.77,74.5,struggled,medium_risk
+AIU20240402,Wei Kim,Data Science,2023,4,100.0,2.53,82.7,6,50.0,1.42,68.9,struggled,medium_risk
+AIU20250403,Leila Singh,Business Administration,2023,4,0.0,0.67,41.5,5,60.0,2.01,43.8,struggled,high_risk
+AIU20240404,Anita Ibrahim,Engineering,2023,6,100.0,3.23,97.9,4,100.0,3.64,94.7,success,low_risk
+AIU20250405,Pooja Ahmad,Engineering,2024,5,60.0,2.48,74.8,4,75.0,2.8,77.0,struggled,medium_risk
+AIU20240406,Deepa Khan,Islamic Studies,2024,4,100.0,3.35,88.4,6,100.0,3.49,90.3,success,low_risk
+AIU20250407,Abdullah Kim,Engineering,2023,4,75.0,2.63,94.4,6,100.0,3.66,95.9,success,low_risk
+AIU20250408,Zhang Hussein,Data Science,2024,4,100.0,3.38,86.2,4,100.0,3.25,90.1,success,low_risk
+AIU20240409,Hassan Ahmad,Business Administration,2024,5,100.0,3.21,87.7,6,100.0,3.11,88.9,success,low_risk
+AIU20250410,Fatima Ahmed,Medicine,2023,4,100.0,3.07,93.9,5,60.0,2.41,96.4,success,low_risk
+AIU20240411,Mohamed Choi,Data Science,2023,4,50.0,1.66,76.9,4,25.0,1.16,82.6,success,medium_risk
+AIU20240412,Lakshmi Zhao,Engineering,2023,4,100.0,2.93,91.0,7,100.0,3.5,87.0,success,low_risk
+AIU20250413,Wei Liu,Computer Science,2024,4,75.0,1.74,63.7,4,50.0,1.79,52.8,struggled,high_risk
+AIU20250414,Zainab Mohamed,Engineering,2023,5,0.0,0.59,57.4,6,33.3,1.33,51.4,struggled,high_risk
+AIU20250415,Lakshmi Ali,Computer Science,2023,6,100.0,3.29,99.9,5,80.0,2.45,96.2,success,low_risk
+AIU20240416,Priya Rahman,Engineering,2024,6,33.3,1.26,61.8,5,20.0,1.1,61.4,struggled,high_risk
+AIU20230417,Hana Park,Engineering,2023,5,40.0,1.19,63.2,6,33.3,1.52,50.7,struggled,high_risk
+AIU20240418,Abdullah Kumar,Medicine,2023,6,100.0,3.38,93.8,6,100.0,3.2,86.2,success,low_risk
+AIU20250419,Siti Ahmad,Computer Science,2023,5,80.0,2.55,68.9,7,57.1,2.36,67.7,struggled,medium_risk
+AIU20230420,Pooja Ismail,Accounting,2024,4,100.0,3.25,88.0,7,100.0,3.68,96.3,success,low_risk
+AIU20250421,Zhang Singh,Engineering,2024,5,60.0,2.25,66.0,7,42.9,2.06,65.3,struggled,medium_risk
+AIU20230422,Anita Kim,Business Administration,2023,5,80.0,2.41,88.6,4,100.0,3.07,91.0,success,low_risk
+AIU20230423,Leila Hashim,Computer Science,2024,5,100.0,3.41,89.9,5,40.0,1.55,66.5,success,low_risk
+AIU20240424,Ibrahim Ahmed,Accounting,2023,6,33.3,1.81,73.7,6,33.3,1.55,78.9,struggled,medium_risk
+AIU20240425,Mei Shah,Data Science,2024,5,100.0,2.82,92.4,5,100.0,2.68,85.0,success,low_risk
+AIU20250426,Abdullah Shah,Islamic Studies,2023,6,100.0,3.21,97.8,6,100.0,3.25,98.0,success,low_risk
+AIU20250427,Mohamed Sharma,Data Science,2023,5,100.0,3.0,88.3,5,100.0,2.94,99.2,success,low_risk
+AIU20230428,Meera Singh,Accounting,2024,5,20.0,1.6,69.0,6,66.7,2.28,81.4,struggled,medium_risk
+AIU20250429,Mohamed Shah,Data Science,2024,5,40.0,1.52,75.6,4,100.0,2.75,82.1,struggled,medium_risk
+AIU20230430,Nguyen Sharma,Data Science,2024,4,50.0,1.64,74.9,6,50.0,1.71,81.2,struggled,medium_risk
+AIU20240431,Aisha Nguyen,Computer Science,2023,4,100.0,3.56,97.0,6,66.7,2.41,76.7,success,low_risk
+AIU20240432,Linh Ismail,Medicine,2024,5,80.0,3.06,92.9,5,40.0,1.94,70.2,success,low_risk
+AIU20250433,Sakura Choi,Islamic Studies,2023,6,100.0,3.32,87.3,4,100.0,3.04,98.0,success,low_risk
+AIU20230434,Hana Hashim,Engineering,2023,5,100.0,3.0,98.6,5,100.0,3.1,95.5,success,low_risk
+AIU20250435,Lee Ibrahim,Islamic Studies,2024,5,80.0,2.88,97.2,7,85.7,2.89,87.1,success,low_risk
+AIU20250436,Deepa Nguyen,Engineering,2023,6,100.0,3.05,90.2,5,80.0,2.77,86.2,success,low_risk
+AIU20250437,Arif Ali,Accounting,2023,5,100.0,3.27,86.4,5,80.0,2.62,99.5,success,low_risk
+AIU20230438,Abdullah Tran,Engineering,2023,4,50.0,1.51,79.9,4,50.0,2.0,80.2,success,medium_risk
+AIU20230439,Meera Ibrahim,Computer Science,2024,6,100.0,3.5,95.2,5,100.0,2.98,95.8,success,low_risk
+AIU20230440,Pooja Abdullah,Medicine,2024,4,100.0,3.11,72.3,6,66.7,2.42,66.2,success,medium_risk
+AIU20230441,Kamal Singh,Data Science,2024,6,100.0,3.5,86.9,6,100.0,3.22,87.1,success,low_risk
+AIU20240442,Hana Abdullah,Business Administration,2023,6,66.7,2.85,75.3,4,75.0,2.4,66.7,success,medium_risk
+AIU20240443,Kamal Mohamed,Medicine,2023,5,100.0,2.78,91.5,6,100.0,3.28,98.3,success,low_risk
+AIU20230444,Priya Zhao,Business Administration,2023,4,25.0,1.43,61.1,4,75.0,2.01,66.4,struggled,high_risk
+AIU20250445,Ibrahim Tan,Computer Science,2024,4,100.0,3.2,97.3,7,100.0,2.91,92.2,success,low_risk
+AIU20230446,Mei Singh,Data Science,2023,4,100.0,3.07,97.7,5,100.0,3.26,86.4,success,low_risk
+AIU20250447,Priya Shah,Islamic Studies,2024,4,75.0,2.61,99.6,7,85.7,3.0,93.1,success,low_risk
+AIU20240448,Singh Singh,Engineering,2023,5,40.0,1.56,56.8,7,42.9,1.82,58.0,struggled,high_risk
+AIU20240449,Ayumi Patel,Islamic Studies,2024,5,40.0,1.14,50.5,5,80.0,3.1,56.2,struggled,high_risk
+AIU20250450,Wong Tan,Engineering,2023,6,100.0,2.91,94.3,4,100.0,3.19,95.7,success,low_risk
+AIU20230451,Singh Chowdhury,Computer Science,2024,4,50.0,1.62,83.1,6,50.0,1.91,82.9,success,medium_risk
+AIU20230452,Maryam Nguyen,Law,2023,6,100.0,3.41,93.2,5,100.0,3.34,86.7,success,low_risk
+AIU20250453,Khan Kim,Computer Science,2024,5,100.0,3.33,97.1,5,100.0,3.15,89.5,success,low_risk
+AIU20250454,Zahra Wong,Engineering,2023,5,20.0,0.81,62.1,6,16.7,1.12,64.0,struggled,high_risk
+AIU20240455,Omar Nguyen,Engineering,2024,5,100.0,3.41,89.4,7,100.0,3.25,94.6,success,low_risk
+AIU20230456,Lee Abdullah,Business Administration,2024,6,33.3,1.44,51.4,6,50.0,1.63,50.8,struggled,high_risk
+AIU20230457,Leila Zhao,Engineering,2024,5,60.0,1.38,83.9,6,50.0,2.04,80.3,success,medium_risk
+AIU20240458,Ayumi Singh,Accounting,2024,5,100.0,3.39,90.3,4,100.0,3.42,99.9,success,low_risk
+AIU20240459,Patel Tran,Law,2023,5,60.0,2.38,81.9,6,66.7,1.83,76.0,struggled,medium_risk
+AIU20250460,Hana Singh,Medicine,2023,4,50.0,1.93,75.3,5,40.0,1.65,75.8,success,medium_risk
+AIU20250461,Ali Kim,Law,2023,4,75.0,3.01,93.2,4,75.0,2.6,87.5,success,low_risk
+AIU20230462,Ahmad Kim,Medicine,2023,4,50.0,1.92,58.8,7,42.9,1.47,62.0,struggled,high_risk
+AIU20250463,Hana Nguyen,Medicine,2024,5,60.0,1.89,65.1,6,50.0,1.98,82.4,success,medium_risk
+AIU20250464,Kumar Rahman,Computer Science,2024,6,100.0,3.09,90.7,7,71.4,2.35,91.4,success,low_risk
+AIU20230465,Ibrahim Choi,Data Science,2023,6,50.0,1.62,82.1,6,50.0,2.21,66.9,success,medium_risk
+AIU20250466,Sakura Tran,Law,2023,6,100.0,3.33,86.6,6,100.0,3.21,88.3,success,low_risk
+AIU20240467,Wong Tan,Computer Science,2024,4,75.0,2.36,85.1,4,100.0,2.93,98.9,success,low_risk
+AIU20240468,Ahmad Hashim,Business Administration,2023,5,60.0,2.22,91.4,4,100.0,3.58,85.1,success,low_risk
+AIU20250469,Hana Singh,Law,2024,6,16.7,0.89,51.6,4,25.0,1.5,44.3,struggled,high_risk
+AIU20250470,Meera Ahmed,Medicine,2023,4,50.0,1.78,73.4,4,50.0,1.74,83.6,struggled,medium_risk
+AIU20250471,Yuki Kim,Islamic Studies,2023,5,60.0,2.18,66.6,7,42.9,1.7,80.6,success,medium_risk
+AIU20230472,Khan Ahmad,Engineering,2024,5,0.0,0.38,79.0,4,75.0,2.73,73.4,struggled,medium_risk
+AIU20230473,Priya Singh,Business Administration,2024,4,100.0,2.84,86.5,7,85.7,2.95,96.6,struggled,low_risk
+AIU20250474,Zahra Ali,Computer Science,2024,5,100.0,2.58,98.2,5,100.0,3.23,85.2,struggled,low_risk
+AIU20250475,Hana Wang,Business Administration,2024,6,83.3,2.95,97.9,4,100.0,3.8,92.4,success,low_risk
+AIU20240476,Ali Nguyen,Data Science,2023,5,80.0,2.26,66.9,4,75.0,2.25,83.3,struggled,medium_risk
+AIU20230477,Ahmad Tran,Business Administration,2023,5,100.0,2.92,91.8,5,100.0,3.43,92.8,success,low_risk
+AIU20240478,Leila Ahmad,Engineering,2023,5,100.0,3.31,86.0,4,100.0,3.03,93.3,success,low_risk
+AIU20240479,Ibrahim Choi,Accounting,2023,6,100.0,2.74,92.6,7,100.0,3.25,85.9,success,low_risk
+AIU20240480,Anita Tan,Medicine,2023,6,83.3,3.09,87.0,7,100.0,3.34,91.9,success,low_risk
+AIU20250481,Mohamed Patel,Engineering,2023,6,100.0,3.04,89.0,6,100.0,2.84,97.6,success,low_risk
+AIU20240482,Wei Khan,Medicine,2024,4,100.0,3.32,91.6,7,100.0,3.28,88.8,success,low_risk
+AIU20250483,Nguyen Sharma,Islamic Studies,2024,6,66.7,2.12,94.6,6,83.3,2.7,88.5,success,low_risk
+AIU20230484,Wei Shah,Business Administration,2023,6,100.0,2.31,74.1,6,66.7,1.91,66.6,struggled,medium_risk
+AIU20240485,Aisha Abdullah,Islamic Studies,2024,6,100.0,3.23,96.7,4,100.0,2.98,89.5,success,low_risk
+AIU20240486,Zainab Wang,Accounting,2024,4,100.0,3.14,87.1,4,75.0,2.84,91.5,success,low_risk
+AIU20240487,Ali Tan,Accounting,2023,4,25.0,1.09,46.2,7,42.9,1.88,49.1,struggled,high_risk
+AIU20230488,Wei Ahmad,Engineering,2024,6,33.3,1.62,61.4,4,100.0,3.12,65.5,struggled,high_risk
+AIU20250489,Patel Ismail,Medicine,2024,4,50.0,2.04,68.8,5,60.0,2.27,74.4,struggled,medium_risk
+AIU20230490,Sakura Choi,Computer Science,2023,5,100.0,3.7,88.3,5,100.0,3.27,87.2,success,low_risk
+AIU20230491,Rashid Tran,Engineering,2023,6,66.7,2.11,73.1,7,57.1,1.82,67.1,struggled,medium_risk
+AIU20240492,Zhang Singh,Medicine,2024,4,100.0,3.54,93.6,7,57.1,1.96,71.6,success,low_risk
+AIU20250493,Zhang Singh,Data Science,2023,6,83.3,2.74,86.4,4,75.0,2.45,91.1,success,low_risk
+AIU20250494,Singh Ibrahim,Business Administration,2023,5,100.0,3.3,93.0,7,100.0,3.11,88.5,success,low_risk
+AIU20230495,Fatima Kumar,Islamic Studies,2023,5,100.0,3.12,90.9,6,100.0,3.18,88.7,success,low_risk
+AIU20230496,Singh Hassan,Computer Science,2024,5,100.0,2.63,72.4,7,28.6,1.34,83.5,struggled,medium_risk
+AIU20240497,Deepa Hussein,Islamic Studies,2024,5,100.0,3.02,89.1,7,85.7,3.01,97.3,success,low_risk
+AIU20250498,Zahra Tan,Business Administration,2023,4,100.0,3.4,98.5,6,100.0,3.48,87.2,success,low_risk
+AIU20250499,Lin Ahmad,Engineering,2024,4,25.0,1.6,68.8,6,50.0,2.11,76.0,struggled,medium_risk

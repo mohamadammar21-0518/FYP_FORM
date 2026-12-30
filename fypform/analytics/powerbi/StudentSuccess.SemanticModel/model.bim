@@ -1,0 +1,566 @@
+{
+  "name": "StudentSuccess",
+  "compatibilityLevel": 1600,
+  "model": {
+    "culture": "en-US",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "tables": [
+      {
+        "name": "Academic",
+        "columns": [
+          {
+            "name": "student_id",
+            "dataType": "string",
+            "sourceColumn": "student_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "term",
+            "dataType": "int64",
+            "sourceColumn": "term",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "prior_gpa",
+            "dataType": "double",
+            "sourceColumn": "prior_gpa",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "gpa_change",
+            "dataType": "double",
+            "sourceColumn": "gpa_change",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "registered_credits",
+            "dataType": "double",
+            "sourceColumn": "registered_credits",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "repeat_courses",
+            "dataType": "int64",
+            "sourceColumn": "repeat_courses",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "attendance",
+            "dataType": "double",
+            "sourceColumn": "attendance",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "source",
+            "dataType": "string",
+            "sourceColumn": "source",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "GPA band",
+            "dataType": "string",
+            "type": "calculated",
+            "expression": "IF(ISBLANK(Academic[prior_gpa]), \"Not reported\", FORMAT(FLOOR(Academic[prior_gpa],0.5),\"0.0\") & \"\u2013\" & FORMAT(MIN(4,FLOOR(Academic[prior_gpa],0.5)+0.5),\"0.0\"))"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Academic",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "  Source = Csv.Document(File.Contents(\"C:\\Users\\User\\OneDrive\\Desktop\\FYP\\fypform\\analytics\\output\\Academic.csv\"),[Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "  Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "  Blanks = Table.ReplaceValue(Headers,\"\",null,Replacer.ReplaceValue,Table.ColumnNames(Headers)),",
+                "  Typed = Table.TransformColumnTypes(Blanks,{{\"student_id\", type text},{\"term\", Int64.Type},{\"prior_gpa\", type number},{\"gpa_change\", type number},{\"registered_credits\", type number},{\"repeat_courses\", Int64.Type},{\"attendance\", type number},{\"source\", type text}},\"en-US\")",
+                "in Typed"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Average prior GPA",
+            "expression": "AVERAGE(Academic[prior_gpa])",
+            "formatString": "0.00"
+          },
+          {
+            "name": "Attendance reporting coverage",
+            "expression": "DIVIDE(COUNT(Academic[attendance]), COUNTROWS(Academic))",
+            "formatString": "0.0%"
+          }
+        ]
+      },
+      {
+        "name": "Calibration",
+        "columns": [
+          {
+            "name": "bin",
+            "dataType": "int64",
+            "sourceColumn": "bin",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "mean_probability",
+            "dataType": "double",
+            "sourceColumn": "mean_probability",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "observed_rate",
+            "dataType": "double",
+            "sourceColumn": "observed_rate",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "model",
+            "dataType": "string",
+            "sourceColumn": "model",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Calibration",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "  Source = Csv.Document(File.Contents(\"C:\\Users\\User\\OneDrive\\Desktop\\FYP\\fypform\\analytics\\output\\Calibration.csv\"),[Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "  Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "  Blanks = Table.ReplaceValue(Headers,\"\",null,Replacer.ReplaceValue,Table.ColumnNames(Headers)),",
+                "  Typed = Table.TransformColumnTypes(Blanks,{{\"bin\", Int64.Type},{\"mean_probability\", type number},{\"observed_rate\", type number},{\"model\", type text}},\"en-US\")",
+                "in Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Cases",
+        "columns": [
+          {
+            "name": "case_id",
+            "dataType": "int64",
+            "sourceColumn": "case_id",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "student_id",
+            "dataType": "string",
+            "sourceColumn": "student_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "status",
+            "dataType": "string",
+            "sourceColumn": "status",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "created_date",
+            "dataType": "dateTime",
+            "sourceColumn": "created_date",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "first_response_date",
+            "dataType": "dateTime",
+            "sourceColumn": "first_response_date",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "due_date",
+            "dataType": "dateTime",
+            "sourceColumn": "due_date",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "resolved_date",
+            "dataType": "dateTime",
+            "sourceColumn": "resolved_date",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "source",
+            "dataType": "string",
+            "sourceColumn": "source",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Cases",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "  Source = Csv.Document(File.Contents(\"C:\\Users\\User\\OneDrive\\Desktop\\FYP\\fypform\\analytics\\output\\Cases.csv\"),[Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "  Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "  Blanks = Table.ReplaceValue(Headers,\"\",null,Replacer.ReplaceValue,Table.ColumnNames(Headers)),",
+                "  Typed = Table.TransformColumnTypes(Blanks,{{\"case_id\", Int64.Type},{\"student_id\", type text},{\"status\", type text},{\"created_date\", type date},{\"first_response_date\", type date},{\"due_date\", type date},{\"resolved_date\", type date},{\"source\", type text}},\"en-US\")",
+                "in Typed"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Open cases",
+            "expression": "CALCULATE(COUNTROWS(Cases), Cases[status] <> \"resolved\")",
+            "formatString": "0"
+          },
+          {
+            "name": "Resolved cases",
+            "expression": "CALCULATE(COUNTROWS(Cases), Cases[status] = \"resolved\")",
+            "formatString": "0"
+          },
+          {
+            "name": "Resolution share",
+            "expression": "DIVIDE([Resolved cases], COUNTROWS(Cases))",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Overdue cases",
+            "expression": "COUNTROWS(FILTER(Cases, Cases[status] <> \"resolved\" && NOT ISBLANK(Cases[due_date]) && Cases[due_date] < DATE(2026,12,14)))",
+            "formatString": "0"
+          },
+          {
+            "name": "Average first response days",
+            "expression": "AVERAGEX(FILTER(Cases, NOT ISBLANK(Cases[first_response_date])), DATEDIFF(Cases[created_date], Cases[first_response_date], DAY))",
+            "formatString": "0.00"
+          }
+        ]
+      },
+      {
+        "name": "Confusion",
+        "columns": [
+          {
+            "name": "actual",
+            "dataType": "int64",
+            "sourceColumn": "actual",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "predicted",
+            "dataType": "int64",
+            "sourceColumn": "predicted",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "count",
+            "dataType": "int64",
+            "sourceColumn": "count",
+            "summarizeBy": "sum"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Confusion",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "  Source = Csv.Document(File.Contents(\"C:\\Users\\User\\OneDrive\\Desktop\\FYP\\fypform\\analytics\\output\\Confusion.csv\"),[Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "  Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "  Blanks = Table.ReplaceValue(Headers,\"\",null,Replacer.ReplaceValue,Table.ColumnNames(Headers)),",
+                "  Typed = Table.TransformColumnTypes(Blanks,{{\"actual\", Int64.Type},{\"predicted\", Int64.Type},{\"count\", Int64.Type}},\"en-US\")",
+                "in Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Models",
+        "columns": [
+          {
+            "name": "model",
+            "dataType": "string",
+            "sourceColumn": "model",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "precision",
+            "dataType": "double",
+            "sourceColumn": "precision",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "recall",
+            "dataType": "double",
+            "sourceColumn": "recall",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "alerts",
+            "dataType": "int64",
+            "sourceColumn": "alerts",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "average_precision",
+            "dataType": "double",
+            "sourceColumn": "average_precision",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "brier_score",
+            "dataType": "double",
+            "sourceColumn": "brier_score",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "source",
+            "dataType": "string",
+            "sourceColumn": "source",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Models",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "  Source = Csv.Document(File.Contents(\"C:\\Users\\User\\OneDrive\\Desktop\\FYP\\fypform\\analytics\\output\\Models.csv\"),[Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "  Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "  Blanks = Table.ReplaceValue(Headers,\"\",null,Replacer.ReplaceValue,Table.ColumnNames(Headers)),",
+                "  Typed = Table.TransformColumnTypes(Blanks,{{\"model\", type text},{\"precision\", type number},{\"recall\", type number},{\"alerts\", Int64.Type},{\"average_precision\", type number},{\"brier_score\", type number},{\"source\", type text}},\"en-US\")",
+                "in Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "PrecisionRecall",
+        "columns": [
+          {
+            "name": "point",
+            "dataType": "int64",
+            "sourceColumn": "point",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "precision",
+            "dataType": "double",
+            "sourceColumn": "precision",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "recall",
+            "dataType": "double",
+            "sourceColumn": "recall",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "threshold",
+            "dataType": "double",
+            "sourceColumn": "threshold",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "model",
+            "dataType": "string",
+            "sourceColumn": "model",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "PrecisionRecall",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "  Source = Csv.Document(File.Contents(\"C:\\Users\\User\\OneDrive\\Desktop\\FYP\\fypform\\analytics\\output\\PrecisionRecall.csv\"),[Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "  Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "  Blanks = Table.ReplaceValue(Headers,\"\",null,Replacer.ReplaceValue,Table.ColumnNames(Headers)),",
+                "  Typed = Table.TransformColumnTypes(Blanks,{{\"point\", Int64.Type},{\"precision\", type number},{\"recall\", type number},{\"threshold\", type number},{\"model\", type text}},\"en-US\")",
+                "in Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Predictions",
+        "columns": [
+          {
+            "name": "student_id",
+            "dataType": "string",
+            "sourceColumn": "student_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "actual",
+            "dataType": "int64",
+            "sourceColumn": "actual",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "probability",
+            "dataType": "double",
+            "sourceColumn": "probability",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "predicted",
+            "dataType": "int64",
+            "sourceColumn": "predicted",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "model",
+            "dataType": "string",
+            "sourceColumn": "model",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "source",
+            "dataType": "string",
+            "sourceColumn": "source",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Predictions",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "  Source = Csv.Document(File.Contents(\"C:\\Users\\User\\OneDrive\\Desktop\\FYP\\fypform\\analytics\\output\\Predictions.csv\"),[Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "  Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "  Blanks = Table.ReplaceValue(Headers,\"\",null,Replacer.ReplaceValue,Table.ColumnNames(Headers)),",
+                "  Typed = Table.TransformColumnTypes(Blanks,{{\"student_id\", type text},{\"actual\", Int64.Type},{\"probability\", type number},{\"predicted\", Int64.Type},{\"model\", type text},{\"source\", type text}},\"en-US\")",
+                "in Typed"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "True positives",
+            "expression": "COUNTROWS(FILTER(Predictions, Predictions[actual] = 1 && Predictions[predicted] = 1))",
+            "formatString": "0"
+          },
+          {
+            "name": "False positives",
+            "expression": "COUNTROWS(FILTER(Predictions, Predictions[actual] = 0 && Predictions[predicted] = 1))",
+            "formatString": "0"
+          },
+          {
+            "name": "False negatives",
+            "expression": "COUNTROWS(FILTER(Predictions, Predictions[actual] = 1 && Predictions[predicted] = 0))",
+            "formatString": "0"
+          },
+          {
+            "name": "Precision",
+            "expression": "DIVIDE([True positives], [True positives] + [False positives])",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Recall",
+            "expression": "DIVIDE([True positives], [True positives] + [False negatives])",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Brier score",
+            "expression": "AVERAGEX(Predictions, POWER(Predictions[probability] - Predictions[actual], 2))",
+            "formatString": "0.00"
+          }
+        ]
+      },
+      {
+        "name": "Students",
+        "columns": [
+          {
+            "name": "student_id",
+            "dataType": "string",
+            "sourceColumn": "student_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "advisor_id",
+            "dataType": "string",
+            "sourceColumn": "advisor_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "programme",
+            "dataType": "string",
+            "sourceColumn": "programme",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "source",
+            "dataType": "string",
+            "sourceColumn": "source",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Students",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "  Source = Csv.Document(File.Contents(\"C:\\Users\\User\\OneDrive\\Desktop\\FYP\\fypform\\analytics\\output\\Students.csv\"),[Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "  Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "  Blanks = Table.ReplaceValue(Headers,\"\",null,Replacer.ReplaceValue,Table.ColumnNames(Headers)),",
+                "  Typed = Table.TransformColumnTypes(Blanks,{{\"student_id\", type text},{\"advisor_id\", type text},{\"programme\", type text},{\"source\", type text}},\"en-US\")",
+                "in Typed"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Students",
+            "expression": "DISTINCTCOUNT(Students[student_id])",
+            "formatString": "0"
+          }
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "name": "82f43cbf-506e-4cc8-b6cf-06a4751fe44f",
+        "fromTable": "Academic",
+        "fromColumn": "student_id",
+        "toTable": "Students",
+        "toColumn": "student_id",
+        "crossFilteringBehavior": "oneDirection"
+      },
+      {
+        "name": "a296b0ad-abdb-4716-ab20-3e47660b1aa6",
+        "fromTable": "Cases",
+        "fromColumn": "student_id",
+        "toTable": "Students",
+        "toColumn": "student_id",
+        "crossFilteringBehavior": "oneDirection"
+      },
+      {
+        "name": "b533d1ce-184d-47c5-8888-c31960bd582a",
+        "fromTable": "Predictions",
+        "fromColumn": "student_id",
+        "toTable": "Students",
+        "toColumn": "student_id",
+        "crossFilteringBehavior": "oneDirection"
+      }
+    ]
+  }
+}

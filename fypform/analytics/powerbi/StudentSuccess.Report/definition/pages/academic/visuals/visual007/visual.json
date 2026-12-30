@@ -1,0 +1,122 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "visual007",
+  "position": {
+    "x": 20,
+    "y": 480,
+    "width": 1240,
+    "height": 290,
+    "z": 7,
+    "tabOrder": 7
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Academic"
+                    }
+                  },
+                  "Property": "student_id"
+                }
+              },
+              "queryRef": "Academic.student_id.None",
+              "nativeQueryRef": "student_id"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Academic"
+                    }
+                  },
+                  "Property": "prior_gpa"
+                }
+              },
+              "queryRef": "Academic.prior_gpa.None",
+              "nativeQueryRef": "prior_gpa"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Academic"
+                    }
+                  },
+                  "Property": "registered_credits"
+                }
+              },
+              "queryRef": "Academic.registered_credits.None",
+              "nativeQueryRef": "registered_credits"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Academic"
+                    }
+                  },
+                  "Property": "attendance"
+                }
+              },
+              "queryRef": "Academic.attendance.None",
+              "nativeQueryRef": "attendance"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Academic"
+                    }
+                  },
+                  "Property": "repeat_courses"
+                }
+              },
+              "queryRef": "Academic.repeat_courses.None",
+              "nativeQueryRef": "repeat_courses"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Academic records \u2022 fictional checkpoints, not longitudinal trends'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "14D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
