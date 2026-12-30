@@ -1,0 +1,146 @@
+.advisor-command {
+  background: #fff;
+  border: 1px solid #dce5f0;
+  border-radius: 23px;
+  padding: clamp(15px, 3vw, 32px);
+  color: #172849;
+  min-width: 0;
+}
+.advisor-command header,
+.advisor-command nav,
+.advisor-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.advisor-command h2 {
+  margin: 0;
+  font-size: clamp(23px, 3vw, 36px);
+  letter-spacing: -0.035em;
+}
+.advisor-command p,
+.advisor-command small,
+.advisor-command span {
+  color: #465b76;
+}
+.advisor-metrics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin: 18px 0;
+}
+.advisor-metrics div {
+  background: #f0f4fd;
+  border-radius: 13px;
+  padding: 14px;
+  display: grid;
+  align-content: start;
+}
+.advisor-metrics div:nth-child(2) {
+  background: #fff2e3;
+}
+.advisor-metrics div:nth-child(3) {
+  background: #e9f4ff;
+}
+.advisor-metrics div:nth-child(4) {
+  background: #e7f6f0;
+}
+.advisor-metrics strong {
+  font-size: 27px;
+}
+.advisor-command nav {
+  justify-content: start;
+  border-bottom: 1px solid #dce5f0;
+  padding-bottom: 10px;
+}
+.advisor-command button {
+  display: inline-flex;
+  gap: 7px;
+  align-items: center;
+  border: 1px solid #ced9e9;
+  border-radius: 9px;
+  background: #fff;
+  color: #243756;
+  padding: 8px 12px;
+  min-height: 40px;
+  cursor: pointer;
+}
+.advisor-command button[aria-pressed="true"],
+.advisor-command button:hover:not(:disabled) {
+  background: #edeaff;
+  color: #4536a5;
+}
+.advisor-command button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+.advisor-controls {
+  justify-content: start;
+  align-items: end;
+  margin: 12px 0;
+}
+.advisor-controls label {
+  display: grid;
+  gap: 5px;
+  max-width: 100%;
+}
+.advisor-controls input,
+.advisor-controls select {
+  border: 1px solid #bac9dc;
+  border-radius: 8px;
+  padding: 9px;
+  max-width: 100%;
+}
+.advisor-rows {
+  margin-top: 15px;
+  max-height: 560px;
+  overflow: auto;
+}
+.advisor-rows article {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  border-top: 1px solid #e2e9f2;
+  padding: 12px 5px;
+  overflow-wrap: anywhere;
+}
+.advisor-rows article > div,
+.advisor-rows article > p {
+  flex: 1 1 140px;
+  min-width: 0;
+}
+.advisor-rows small {
+  display: block;
+}
+@media (max-width: 640px) {
+  .advisor-metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .advisor-rows article > div,
+  .advisor-rows article > p {
+    flex-basis: 40%;
+  }
+}
+
+/* Align the advisor workspace with the student portal's visual language. */
+.advisor-command { border-radius:18px; border-color:#dce6eb; box-shadow:0 8px 28px #16375c08; color:#142f58; }
+.advisor-command>header { background:#142f58; color:white; border-radius:14px; padding:24px; }
+.advisor-command>header h2 { color:white; font-size:clamp(22px,2.4vw,30px); }
+.advisor-command>header p,.advisor-command>header small { color:#cadbea; }
+.advisor-metrics { gap:14px; margin:20px 0; }
+.advisor-metrics div,.advisor-metrics div:nth-child(n) { background:#f6f9fb; border:1px solid #e0e9ef; border-radius:12px; padding:18px; }
+.advisor-metrics strong { color:#17375e; }
+.advisor-command :is(button,input,select,a):focus-visible { outline:3px solid #15978d; outline-offset:3px; }
+@media (max-width:600px) { .advisor-command>header { padding:18px; } .advisor-metrics { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media (prefers-reduced-motion:reduce) { .advisor-command * { animation-duration:.01ms!important; transition-duration:.01ms!important; } }
+
+.advisor-model-explanation { margin-top:10px; max-width:420px; }
+.advisor-model-explanation summary { color:#376b9e;font-size:12px;cursor:pointer; }
+.advisor-model-explanation p { font-size:12px;line-height:1.7;color:#637c93;margin:10px 0; }
+
+.advisor-rows > article > .advisor-model-explanation { grid-column:1/-1; width:100%;max-width:none; padding:12px 16px;background:#f2f8fd;border:1px solid #dbe8f3;border-radius:11px;margin:0; }
+.advisor-rows > article > .advisor-model-explanation p { max-width:90ch; }

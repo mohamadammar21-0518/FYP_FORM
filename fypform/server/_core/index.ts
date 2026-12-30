@@ -1,5 +1,8 @@
 import "dotenv/config";
 import express from "express";
+import * as Sentry from "@sentry/node";
+import { installSecurity } from "../security";
+import { installAssistant } from "../assistantRoutes";
 import { createServer } from "http";
 import { createExpressMiddleware } from "@trpc/server/adapters/express";
 import { appRouter } from "../routers";
@@ -12,15 +15,16 @@ async function startServer() {
   const app = express();
   const server = createServer(app);
 
+  if (process.env.SENTRY_DSN) Sentry.init({ dsn: process.env.SENTRY_DSN, tracesSampleRate: 0, beforeSend(event) { delete event.user; delete event.request; delete event.breadcrumbs; return event; } });
   app.disable("x-powered-by");
+  installSecurity(app);
   app.use("/api", (_req,res,next)=>{res.set("Cache-Control","no-store");next()});
   app.use(express.json({ limit: "10mb" }));
   app.use(express.urlencoded({ limit: "10mb", extended: true }));
 
+  installAssistant(app);
+
   app.get("/api/health", (_req, res) => res.json({ status: "ok" }));
-  if (process.env.NODE_ENV === "development" && process.env.FYP_PYTHON_PORTAL === "1") {
-    app.get("/", (_req, res) => res.redirect("http://localhost:5000/"));
-  }
 
   app.use(
     "/api/trpc",
@@ -28,8 +32,16 @@ async function startServer() {
       router: appRouter,
       createContext,
       allowMethodOverride: true,
+      onError({ error }) { if (error.code === "INTERNAL_SERVER_ERROR") Sentry.captureException(error.cause ?? error); },
     })
   );
+
+  app.use("/api", (_req, res) => res.status(404).json({ error: "API endpoint not found." }));
+  app.use(((error, _req, res, _next) => {
+    const status = error?.type === "entity.too.large" ? 413 : error instanceof SyntaxError ? 400 : 500;
+    if (status === 500) Sentry.captureException(error);
+    res.status(status).json({ error: status === 413 ? "The request is too large." : status === 400 ? "Invalid request format." : "Unable to complete this request." });
+  }) as express.ErrorRequestHandler);
 
   if (process.env.NODE_ENV === "development") {
     await setupVite(app, server);

@@ -1,4 +1,7 @@
+import {IntakeFields} from "@/components/IntakeFields";
+import { countries } from "@shared/studentCountry";
 import { useEffect, useMemo, useRef, useState } from "react";
+import { motion, useReducedMotion } from "framer-motion";
 import {
   ArrowLeft,
   ArrowRight,
@@ -16,15 +19,20 @@ import {
   formatIntake,
   intakeList,
   semesterList,
+  semesterLabel,
+  semestersPerYear,
+  studyYears,
+  studyYearForSemester,
   schoolList,
 } from "@shared/courses";
 import { trpc } from "@/lib/trpc";
 import type { RouterInputs } from "@/lib/trpc";
 
 type CourseRow = {
+  creditEntry?:string;
+  classesPerWeek?:string;
   courseCode: string;
   courseName: string;
-  grade: string;
   attendancePercentage: string;
 };
 
@@ -37,8 +45,6 @@ type FormValues = {
   school: string;
   programme: string;
   courses: CourseRow[];
-  gpa: string;
-  cgpa: string;
 };
 
 type Step = 1 | 2 | 3;
@@ -46,7 +52,6 @@ type Step = 1 | 2 | 3;
 const emptyCourse = (): CourseRow => ({
   courseCode: "",
   courseName: "",
-  grade: "",
   attendancePercentage: "",
 });
 
@@ -59,39 +64,55 @@ const emptyForm: FormValues = {
   school: "",
   programme: "",
   courses: [emptyCourse()],
-  gpa: "",
-  cgpa: "",
 };
 
 const stepLabels: Record<Step, string> = {
   1: "Your details",
-  2: "Course attendance",
-  3: "Review and submit",
+  2: "Current courses",
+  3: "Review & save",
 };
 
 export type StudentSubmission = Omit<RouterInputs["studentSurvey"]["submit"], "key">;
 type Preview = {
   profile: Pick<FormValues, "fullName" | "studentId" | "studentAdvisor">;
-  initial?: StudentSubmission;
-  save: (submission: StudentSubmission) => void;
+  initial?: StudentSubmission & {country?:string;teachingWeeks?:number;courseAttendance:(StudentSubmission["courseAttendance"][number]&{classesPerWeek?:number})[]};
+  save: (submission: StudentSubmission,credits:Record<string,number|undefined>,country?:string,schedule?:{teachingWeeks:number;classes:Record<string,number|undefined>}) => void | Promise<void>;
+  authenticated?: boolean;
+  editableProfile?: boolean; advisorOptions?:string[]; assigned?:string|null; linked?:boolean; autoEnroll?:boolean;
+  separatePreviousResults?: boolean;
 };
 
 export default function Home({ preview }: { preview?: Preview }) {
+  const Container = preview?.separatePreviousResults ? "div" : "main";
   const [values, setValues] = useState<FormValues>(() => ({
     ...emptyForm,
     ...preview?.profile,
     ...(preview?.initial && {
       intakeYear: preview.initial.intakeYear,
       semester: preview.initial.semester,
-      gpa: String(preview.initial.gpa ?? ""),
-      cgpa: String(preview.initial.cgpa ?? ""),
+      school: preview.initial.school,
+      programme: preview.initial.programme,
       courses: preview.initial.courseAttendance.map(course => ({
         ...course,
-        attendancePercentage: String(course.attendancePercentage),
+        classesPerWeek:String((course as {classesPerWeek?:number}).classesPerWeek??""),
+        creditEntry:String((course as {credits?:number}).credits??""),
+        attendancePercentage: course.attendancePercentage === null ? "" : String(course.attendancePercentage),
       })),
     }),
   }));
+  const [teachingWeeks,setTeachingWeeks]=useState(String(preview?.initial?.teachingWeeks??14));
+  const [country, setCountry] = useState(preview?.initial?.country ?? "");
   const [step, setStep] = useState<Step>(1);
+  const reduceMotion = useReducedMotion();
+  const stepMotion = {
+    initial: reduceMotion ? false : { opacity: 0, y: 8 },
+    animate: { opacity: 1, y: 0 },
+    transition: { duration: 0.2 },
+  };
+  const [profileGpa,setProfileGpa]=useState(String(preview?.initial?.gpa??""));
+  const [profileCgpa,setProfileCgpa]=useState(String(preview?.initial?.cgpa??""));
+  const [studyYear, setStudyYear] = useState(() => String(studyYearForSemester(preview?.initial?.semester ?? "") ?? ""));
+  const firstSemesterIndex = (Number(studyYear) - 1) * semestersPerYear;
   const [key, setKey] = useState("");
   const identify = trpc.advising.identify.useMutation({
     onSuccess: profile => setValues(v => ({ ...v, ...profile })),
@@ -100,12 +121,11 @@ export default function Home({ preview }: { preview?: Preview }) {
     (Omit<PastGrade, "grade"> & { grade: Grade | "" })[]
   >(preview?.initial?.previousGrades ?? []);
   const [submitted, setSubmitted] = useState(false);
+  const [saving, setSaving] = useState(false);
   const [formError, setFormError] = useState("");
   const formRef = useRef<HTMLFormElement>(null);
   const stepHeadingRef = useRef<HTMLHeadingElement>(null);
   const hasVisitedStep = useRef(false);
-
-  const isFirstSemester = values.semester === "Semester 1";
 
   const completedRequired = useMemo(() => {
     const detailCount =
@@ -113,17 +133,17 @@ export default function Home({ preview }: { preview?: Preview }) {
       Number(values.studentId.trim().length > 0) +
       Number(values.studentAdvisor.trim().length > 0) +
       Number(values.intakeYear.length > 0) +
+      Number(studyYear.length > 0) +
+      Number(values.school.length > 0) +
+      Number(values.programme.length > 0) +
       Number(values.semester.length > 0);
     const courseCount = values.courses.filter(
       c => c.courseCode && c.attendancePercentage.trim() !== ""
     ).length;
-    const gpaCount = isFirstSemester
-      ? 0
-      : Number(values.gpa.trim() !== "") + Number(values.cgpa.trim() !== "");
-    return detailCount + courseCount + gpaCount;
-  }, [values, isFirstSemester]);
+    return detailCount + courseCount;
+  }, [values, studyYear]);
 
-  const totalRequired = 5 + values.courses.length + (isFirstSemester ? 0 : 2);
+  const totalRequired = 8 + values.courses.length;
 
   useEffect(() => {
     if (!hasVisitedStep.current) {
@@ -163,8 +183,9 @@ export default function Home({ preview }: { preview?: Preview }) {
       const courses = v.courses.map((c, i) => {
         if (i !== index) return c;
         if (field === "courseCode") {
-          const found = courseList.find(cl => cl.code === value);
-          return { ...c, courseCode: value, courseName: found?.name ?? "" };
+          const code = value.toUpperCase();
+          const found = courseList.find(cl => cl.code === code);
+          return { ...c, courseCode: code, courseName: found?.name ?? "" };
         }
         return { ...c, [field]: value };
       });
@@ -188,6 +209,7 @@ export default function Home({ preview }: { preview?: Preview }) {
 
   const handleContinue = () => {
     if (!formRef.current?.reportValidity()) return;
+    if (step === 1 && preview?.authenticated && !country.trim()) { setFormError("Choose or enter your country of origin."); document.getElementById("student-country")?.focus(); return; }
     if (step === 1 && !values.fullName.trim()) {
       setFormError("Enter your full name.");
       document.getElementById("full-name")?.focus();
@@ -201,15 +223,15 @@ export default function Home({ preview }: { preview?: Preview }) {
     // Extra validation for step 2
     if (step === 2) {
       const invalid = values.courses.some(
-        c => !c.courseCode || c.attendancePercentage.trim() === ""
+        c => !c.courseCode.trim() || !c.courseName.trim()
       );
       if (invalid) {
         setFormError(
-          "Please select a course and enter attendance for all rows."
+          "Please select a course for every row. Attendance is optional."
         );
         return;
       }
-      const codes = values.courses.map(c => c.courseCode);
+      const codes = values.courses.map(c => c.courseCode.trim().toUpperCase());
       if (new Set(codes).size !== codes.length) {
         setFormError("You have selected the same course more than once.");
         return;
@@ -224,9 +246,9 @@ export default function Home({ preview }: { preview?: Preview }) {
     setStep(s => (s === 3 ? 2 : 1));
   };
 
-  const handleSubmit = () => {
+  const handleSubmit = async () => {
     setFormError("");
-    if (step !== 3 || submit.isPending || !formRef.current?.reportValidity())
+    if (step !== 3 || submit.isPending || saving || !formRef.current?.reportValidity())
       return;
     const submission: StudentSubmission = {
       previousGrades: past.filter(
@@ -242,19 +264,22 @@ export default function Home({ preview }: { preview?: Preview }) {
       school: values.school,
       programme: values.programme,
       courseAttendance: values.courses.map(c => ({
-        grade: c.grade as Grade,
         courseCode: c.courseCode,
         courseName: c.courseName,
-        attendancePercentage: Number(c.attendancePercentage),
+        attendancePercentage: c.attendancePercentage.trim() === "" ? null : Number(c.attendancePercentage),
       })),
-      gpa: values.gpa === "" ? null : Number(values.gpa),
-      cgpa: values.cgpa === "" ? null : Number(values.cgpa),
+      gpa: profileGpa===""?null:Number(profileGpa),
+      cgpa: profileCgpa===""?null:Number(profileCgpa),
     };
     if (preview) {
+      setSaving(true);
       try {
-        preview.save(submission);
-      } catch {
-        setFormError("Could not save this preview in your browser. Check browser storage and try again.");
+        await preview.save(submission,Object.fromEntries(values.courses.map(c=>[c.courseCode,c.creditEntry?Number(c.creditEntry):undefined])),country.trim(),{teachingWeeks:Number(teachingWeeks),classes:Object.fromEntries(values.courses.map(c=>[c.courseCode,c.classesPerWeek?Number(c.classesPerWeek):undefined]))});
+        if (preview.authenticated) setSubmitted(true);
+      } catch (error) {
+        setFormError(preview.authenticated && error instanceof Error ? error.message : "Could not save this preview in your browser. Check browser storage and try again.");
+      } finally {
+        setSaving(false);
       }
     } else {
       submit.mutate({ key, ...submission });
@@ -264,7 +289,8 @@ export default function Home({ preview }: { preview?: Preview }) {
   const startAnother = () => {
     setSubmitted(false);
     setFormError("");
-    setValues(emptyForm);
+    setValues({ ...emptyForm, ...preview?.profile });
+    setStudyYear("");
     setKey("");
     identify.reset();
     setPast([]);
@@ -305,8 +331,8 @@ export default function Home({ preview }: { preview?: Preview }) {
       </main>
     );
   return (
-    <main className="page-shell">
-      <header className="topbar">
+    <Container className="page-shell">
+      {!preview?.separatePreviousResults && <header className="topbar">
         <a className="brand" href="/" aria-label="Student data collection home">
           <img
             className="brand-logo"
@@ -322,19 +348,16 @@ export default function Home({ preview }: { preview?: Preview }) {
         <span className="project-badge">
           <span aria-hidden="true" /> Research Survey
         </span>
-      </header>
+      </header>}
 
       <section className="intro" aria-labelledby="page-title">
         <div className="intro-copy">
           <p className="eyebrow">
-            <span className="eyebrow-mark" aria-hidden="true" /> FOR AIU
-            STUDENTS · ACADEMIC RESEARCH
+            <span className="eyebrow-mark" aria-hidden="true" /> {preview?.separatePreviousResults?"ACADEMICS · CURRENT SEMESTER":"FOR AIU STUDENTS · ACADEMIC RESEARCH"}
           </p>
-          <h1 id="page-title">Share your academic data.</h1>
+          <h1 id="page-title">{preview?.separatePreviousResults?"Update your semester":"Share your academic data."}</h1>
           <p className="intro-text">
-            Select your enrolled courses, enter attendance percentages from
-            Student Hub, and provide your GPA and CGPA. Your data supports
-            academic research.
+            {preview?.separatePreviousResults?`${preview.initial?.fullName??preview.profile?.fullName} · ${preview.initial?.studentId??preview.profile?.studentId}. Update your enrolment and current courses. Previous results stay separate.`:"Select your enrolled courses and enter attendance percentages from Student Hub."}
           </p>
         </div>
         <div className="intro-aside" aria-hidden="true">
@@ -343,7 +366,7 @@ export default function Home({ preview }: { preview?: Preview }) {
         </div>
       </section>
 
-      <section className="form-panel" aria-label="Student data collection">
+      <section className="form-panel" aria-label={preview?.separatePreviousResults?"Semester editor":"Student data collection"}>
         {submitted ? (
           <div className="success-view" role="status" aria-live="polite">
             <div className="success-icon">
@@ -410,7 +433,7 @@ export default function Home({ preview }: { preview?: Preview }) {
                     key={n}
                     type="button"
                     className={`step-item${isComplete ? " is-complete" : ""}${isCurrent ? " is-current" : ""}`}
-                    disabled={n > step || submit.isPending}
+                    disabled={n > step || submit.isPending || saving}
                     aria-current={isCurrent ? "step" : undefined}
                     onClick={() => {
                       if (n < step) {
@@ -443,7 +466,7 @@ export default function Home({ preview }: { preview?: Preview }) {
             >
               {/* ── Step 1: Your details ── */}
               {step === 1 && (
-                <section
+                <motion.section {...stepMotion} key="details"
                   className="form-section"
                   aria-label="Step 1: Your details"
                 >
@@ -461,7 +484,7 @@ export default function Home({ preview }: { preview?: Preview }) {
                         Full name <span className="required-mark">*</span>
                       </label>
                       <input
-                        readOnly
+                        readOnly={!preview?.editableProfile}
                         id="full-name"
                         name="fullName"
                         type="text"
@@ -474,12 +497,18 @@ export default function Home({ preview }: { preview?: Preview }) {
                       />
                     </div>
 
+                    {preview?.authenticated && <div className="field">
+                      <label htmlFor="student-country">Country of origin <span className="required-mark">*</span></label>
+                      <input id="student-country" list="student-country-options" autoComplete="country-name" required maxLength={90} value={country} onChange={e=>setCountry(e.target.value)} placeholder="Choose or enter your country"/>
+                      <datalist id="student-country-options">{countries.map(c=><option key={c} value={c}/>)}</datalist>
+                      <span className="field-help">Visible in your profile. Excluded from model predictions.</span>
+                    </div>}
                     <div className="field">
                       <label htmlFor="student-id">
                         Student ID <span className="required-mark">*</span>
                       </label>
                       <input
-                        readOnly
+                        readOnly={!preview?.editableProfile}
                         id="student-id"
                         name="studentId"
                         type="text"
@@ -506,28 +535,18 @@ export default function Home({ preview }: { preview?: Preview }) {
                       </span>
                     </div>
 
+                    <IntakeFields value={values.intakeYear} onChange={value=>update("intakeYear",value)}/>
+
                     <div className="field">
-                      <label htmlFor="intake-year">
-                        Intake year <span className="required-mark">*</span>
-                      </label>
-                      <select
-                        id="intake-year"
-                        name="intakeYear"
-                        value={values.intakeYear}
-                        onChange={e => update("intakeYear", e.target.value)}
-                        required
-                      >
-                        <option value="" disabled>
-                          Select intake
-                        </option>
-                        {intakeList.map(intake => (
-                          <option key={intake} value={intake}>
-                            {formatIntake(intake)}
-                          </option>
-                        ))}
+                      <label htmlFor="study-year">Year of study <span className="required-mark">*</span></label>
+                      <select id="study-year" value={studyYear} required onChange={event => {
+                        setStudyYear(event.target.value);
+                        update("semester", "");
+                      }}>
+                        <option value="" disabled>Select year of study</option>
+                        {studyYears.map(year => <option key={year} value={year}>Year {year}</option>)}
                       </select>
                     </div>
-
                     <div className="field">
                       <label htmlFor="semester">
                         Current semester{" "}
@@ -537,15 +556,16 @@ export default function Home({ preview }: { preview?: Preview }) {
                         id="semester"
                         name="semester"
                         value={values.semester}
+                        disabled={!studyYear}
                         onChange={e => update("semester", e.target.value)}
                         required
                       >
                         <option value="" disabled>
-                          Select semester
+                          {studyYear ? "Select semester" : "Select year of study first"}
                         </option>
-                        {semesterList.map(s => (
+                        {studyYear && semesterList.slice(firstSemesterIndex, firstSemesterIndex + semestersPerYear).map(s => (
                           <option key={s} value={s}>
-                            {s}
+                            {semesterLabel(s)}
                           </option>
                         ))}
                       </select>
@@ -589,8 +609,14 @@ export default function Home({ preview }: { preview?: Preview }) {
                       <label htmlFor="student-advisor">
                         Student advisor <span className="required-mark">*</span>
                       </label>
-                      <input
-                        readOnly
+                      {preview?.advisorOptions ? <>
+<select id="student-advisor" name="studentAdvisor" required disabled={!!preview.assigned} value={values.studentAdvisor} onChange={e=>update("studentAdvisor",e.target.value)}>
+<option value="">Choose your advisor</option>
+{!preview.assigned && values.studentAdvisor && !preview.advisorOptions.includes(values.studentAdvisor) && <option disabled value={values.studentAdvisor}>Choose a new advisor</option>}
+{(preview.assigned ? [preview.assigned] : preview.advisorOptions).map(name=><option key={name} value={name}>{name === "aa" ? "aa (test account)" : name}</option>)}
+</select>
+<small>{preview.assigned?"Assigned by your department":!preview.advisorOptions.length?"No advisors available. Contact your department.":preview.linked||preview.autoEnroll?"Saving connects your university account and student ID to this advisor. Check your selection before submitting.":"Preview only. Use your verified university email for automatic linking."}</small></>:<input
+                        readOnly={!preview?.editableProfile}
                         id="student-advisor"
                         name="studentAdvisor"
                         type="text"
@@ -599,30 +625,44 @@ export default function Home({ preview }: { preview?: Preview }) {
                         onChange={e => update("studentAdvisor", e.target.value)}
                         maxLength={150}
                         required
-                      />
+                      />}
                     </div>
+                    {preview?.separatePreviousResults ? <aside className="course-history-note"><strong>Previous grades belong in Academic history</strong><p>GPA and CGPA come from your reviewed result sheets. No grades are needed for courses you are currently studying.</p></aside> : <><label>Latest published GPA (optional)<input type="number" min="0" max="4" step="0.01" value={profileGpa} onChange={e=>setProfileGpa(e.target.value)}/></label><label>Latest published CGPA (optional)<input type="number" min="0" max="4" step="0.01" value={profileCgpa} onChange={e=>setProfileCgpa(e.target.value)}/></label></>}
                   </div>
-                </section>
+                </motion.section>
               )}
 
               {/* ── Step 2: Course attendance ── */}
               {step === 2 && (
-                <section
+                <motion.section {...stepMotion} key="attendance"
                   className="form-section"
                   aria-label="Step 2: Course attendance"
                 >
                   <div className="section-heading">
                     <span className="section-number">02</span>
                     <div>
-                      <h3>Course attendance</h3>
+                      <h3>Your current courses</h3>
                       <p>
-                        Select each course and enter its attendance from Student
-                        Hub.
+                        {preview?.separatePreviousResults?"Add the courses you are taking, their credits and weekly class schedule. You do not need final grades.":"Select each course and enter attendance from Student Hub if available."}
                       </p>
                     </div>
                   </div>
 
-                  <div className="course-builder">
+                  {preview?.separatePreviousResults ? <div className="current-course-editor">
+                    <div className="course-schedule-setting"><label htmlFor="course-teaching-weeks">Teaching weeks this semester<input id="course-teaching-weeks" type="number" min="1" max="52" required value={teachingWeeks} onChange={e=>setTeachingWeeks(e.target.value)}/></label><p>Usually 14 weeks. Planned classes = teaching weeks × classes per week. Confirm timetable exceptions in Attendance.</p></div>
+                    {values.courses.map((course,index)=><fieldset className="current-course-card" key={index}>
+                      <legend>Course {index+1}{course.courseCode?" · "+course.courseCode:""}</legend>
+                      <div className="current-course-fields">
+                        <label>Course code<input aria-label={"Course code "+(index+1)} list="student-course-catalog" required maxLength={18} value={course.courseCode} placeholder="e.g. CFG200" onChange={e=>updateCourse(index,"courseCode",e.target.value)}/></label>
+                        <label>Course name<input aria-label={"Course name "+(index+1)} required maxLength={150} value={course.courseName} placeholder="e.g. Communication" onChange={e=>updateCourse(index,"courseName",e.target.value)}/></label>
+                        <label>Credits (optional)<input aria-label={"Credits for course "+(index+1)} type="number" min="1" max="30" step="1" value={course.creditEntry??""} placeholder="e.g. 3" onChange={e=>updateCourse(index,"creditEntry",e.target.value)}/></label>
+                        <label>Classes per week (optional)<input aria-label={"Classes per week for course "+(index+1)} type="number" min="1" max="50" step="1" value={course.classesPerWeek??""} placeholder="e.g. 2" onChange={e=>updateCourse(index,"classesPerWeek",e.target.value)}/></label>
+                      </div>
+                      <footer><span>{course.classesPerWeek&&teachingWeeks?Number(course.classesPerWeek)*Number(teachingWeeks)+" planned classes":"Add classes per week to see the planned total"}</span>{values.courses.length>1&&<button type="button" onClick={()=>removeCourse(index)} aria-label={"Remove course "+(index+1)}><Trash2 size={14}/>Remove</button>}</footer>
+                    </fieldset>)}
+                    {values.courses.length<8&&<button type="button" className="course-add-btn" onClick={addCourse}><Plus size={16}/>Add a course</button>}
+                    <p className="course-history-note">Record held and attended classes in Weekly reports. Existing attendance stays unchanged when you edit course details.</p>
+                  </div> : <>                  <div className="course-builder">
                     {values.courses.map((course, index) => (
                       <div key={index} className="course-builder-row">
                         <div className="course-builder-num">
@@ -634,7 +674,20 @@ export default function Home({ preview }: { preview?: Preview }) {
                             <label htmlFor={`course-${index}`}>
                               Course <span className="required-mark">*</span>
                             </label>
-                            <select
+                            {preview?.separatePreviousResults ? (
+                              <>
+                                <input id={`course-${index}`} list="student-course-catalog" required
+                                  value={course.courseCode} placeholder="Course code"
+                                  maxLength={18} pattern="[A-Za-z0-9][A-Za-z0-9 \-]{0,17}"
+                                  onChange={e => updateCourse(index, "courseCode", e.target.value)} />
+                                <label htmlFor={`course-name-${index}`}>Course name</label>
+                                <input id={`course-name-${index}`} required maxLength={150}
+                                  value={course.courseName}
+                                  onChange={e => updateCourse(index, "courseName", e.target.value)} />
+                                <label htmlFor={`credits-${index}`}>Credits (optional)</label>
+                                <input type="number" id={`credits-${index}`} min={1} max={30} step={1} value={course.creditEntry??""} onChange={e=>updateCourse(index,"creditEntry",e.target.value)}/>
+                              </>
+                            ) : <select
                               id={`course-${index}`}
                               value={course.courseCode}
                               onChange={e =>
@@ -661,28 +714,12 @@ export default function Home({ preview }: { preview?: Preview }) {
                                   {cl.name}
                                 </option>
                               ))}
-                            </select>
+                            </select>}
                           </div>
 
-                          <label className="field">
-                            Letter grade
-                            <select
-                              required
-                              value={course.grade}
-                              onChange={e =>
-                                updateCourse(index, "grade", e.target.value)
-                              }
-                            >
-                              <option value="">Select grade</option>
-                              {grades.map(g => (
-                                <option key={g}>{g}</option>
-                              ))}
-                            </select>
-                          </label>
                           <div className="field course-pct-field">
                             <label htmlFor={`att-${index}`}>
-                              Attendance %{" "}
-                              <span className="required-mark">*</span>
+                              Attendance % (optional)
                             </label>
                             <div className="percentage-input">
                               <input
@@ -692,7 +729,7 @@ export default function Home({ preview }: { preview?: Preview }) {
                                 min="0"
                                 max="100"
                                 step="0.01"
-                                placeholder="0.00"
+                                placeholder="Not available"
                                 value={course.attendancePercentage}
                                 onChange={e =>
                                   updateCourse(
@@ -701,7 +738,7 @@ export default function Home({ preview }: { preview?: Preview }) {
                                     e.target.value
                                   )
                                 }
-                                required
+
                               />
                               <span aria-hidden="true">%</span>
                             </div>
@@ -739,82 +776,30 @@ export default function Home({ preview }: { preview?: Preview }) {
                     You can add up to 8 courses. Enter the percentage shown in
                     Student Hub (0–100).
                   </p>
-                </section>
+</>}
+                  {preview?.separatePreviousResults && (
+                    <datalist id="student-course-catalog">
+                      {courseList.map(course => <option key={course.code} value={course.code}>{course.name}</option>)}
+                    </datalist>
+                  )}
+                </motion.section>
               )}
 
-              {/* ── Step 3: GPA/CGPA + Review ── */}
+              {/* ── Step 3: Review attendance ── */}
               {step === 3 && (
-                <section
+                <motion.section {...stepMotion} key="review"
                   className="form-section"
-                  aria-label="Step 3: Academic results and review"
+                  aria-label="Step 3: Review current attendance"
                 >
                   <div className="section-heading">
                     <span className="section-number">03</span>
                     <div>
-                      <h3>Academic results</h3>
-                      <p>Your GPA and CGPA from Student Hub.</p>
+                      <h3>Review your semester</h3>
+                      <p>Check your intake, advisor, courses and weekly schedule before saving.</p>
                     </div>
                   </div>
 
-                  {isFirstSemester && (
-                    <div className="semester1-notice">
-                      Leave GPA or CGPA blank if the result is unavailable in
-                      Semester 1.
-                    </div>
-                  )}
-
-                  <div
-                    className="field-grid result-grid"
-                    style={{ marginLeft: 0 }}
-                  >
-                    <div className="field">
-                      <label htmlFor="gpa">
-                        GPA{" "}
-                        {!isFirstSemester && (
-                          <span className="required-mark">*</span>
-                        )}
-                      </label>
-                      <input
-                        id="gpa"
-                        name="gpa"
-                        type="number"
-                        inputMode="decimal"
-                        min="0"
-                        max="4"
-                        step="0.01"
-                        placeholder="e.g. 3.75"
-                        value={values.gpa}
-                        onChange={e => update("gpa", e.target.value)}
-                        required={!isFirstSemester}
-                      />
-                    </div>
-                    <div className="field">
-                      <label htmlFor="cgpa">
-                        CGPA{" "}
-                        {!isFirstSemester && (
-                          <span className="required-mark">*</span>
-                        )}
-                      </label>
-                      <input
-                        id="cgpa"
-                        name="cgpa"
-                        type="number"
-                        inputMode="decimal"
-                        min="0"
-                        max="4"
-                        step="0.01"
-                        placeholder="e.g. 3.60"
-                        value={values.cgpa}
-                        onChange={e => update("cgpa", e.target.value)}
-                        required={!isFirstSemester}
-                      />
-                    </div>
-                    <p className="field-hint results-hint">
-                      Enter results on the 0.00–4.00 scale.
-                    </p>
-                  </div>
-
-                  {semesterList.indexOf(
+                  {(!preview || (preview.authenticated && !preview.separatePreviousResults)) && semesterList.indexOf(
                     values.semester as (typeof semesterList)[number]
                   ) > 0 && (
                     <details>
@@ -913,16 +898,17 @@ export default function Home({ preview }: { preview?: Preview }) {
                     <div className="review-heading-row">
                       <div>
                         <span className="review-kicker">FINAL CHECK</span>
-                        <h3 id="review-heading">Review your response</h3>
+                        <h3 id="review-heading">Semester summary</h3>
                       </div>
                       <span className="review-badge">
-                        <Check size={13} aria-hidden="true" /> Ready to submit
+                        <Check size={13} aria-hidden="true" /> Ready to save
                       </span>
                     </div>
                     <dl className="review-identity">
                       <div>
                         <dt>Full name</dt>
                         <dd>{values.fullName.trim()}</dd>
+                        {preview?.authenticated && <><dt>Country of origin</dt><dd>{country.trim()}</dd></>}
                       </div>
                       <div>
                         <dt>Student ID</dt>
@@ -942,7 +928,7 @@ export default function Home({ preview }: { preview?: Preview }) {
                       </div>
                       <div>
                         <dt>Semester</dt>
-                        <dd>{values.semester}</dd>
+                        <dd>{values.semester ? semesterLabel(values.semester as (typeof semesterList)[number]) : "—"}</dd>
                       </div>
                       <div>
                         <dt>School</dt>
@@ -951,14 +937,6 @@ export default function Home({ preview }: { preview?: Preview }) {
                       <div>
                         <dt>Programme</dt>
                         <dd>{values.programme || "—"}</dd>
-                      </div>
-                      <div>
-                        <dt>GPA</dt>
-                        <dd>{values.gpa || "—"}</dd>
-                      </div>
-                      <div>
-                        <dt>CGPA</dt>
-                        <dd>{values.cgpa || "—"}</dd>
                       </div>
                     </dl>
                     <ul
@@ -971,8 +949,7 @@ export default function Home({ preview }: { preview?: Preview }) {
                             {c.courseName || c.courseCode || `Course ${i + 1}`}
                           </span>
                           <strong>
-                            {c.grade} ·{" "}
-                            {c.attendancePercentage
+                            {preview?.separatePreviousResults ? `${c.creditEntry||"—"} credits · ${c.classesPerWeek||"—"} classes/week` : c.attendancePercentage
                               ? `${c.attendancePercentage}%`
                               : "—"}
                           </strong>
@@ -980,7 +957,7 @@ export default function Home({ preview }: { preview?: Preview }) {
                       ))}
                     </ul>
                   </div>
-                </section>
+                </motion.section>
               )}
 
               <div className="form-actions">
@@ -988,7 +965,7 @@ export default function Home({ preview }: { preview?: Preview }) {
                   <button
                     className="back-button"
                     type="button"
-                    disabled={submit.isPending}
+                    disabled={submit.isPending || saving}
                     onClick={handleBack}
                   >
                     <ArrowLeft size={16} aria-hidden="true" /> Back
@@ -1003,8 +980,8 @@ export default function Home({ preview }: { preview?: Preview }) {
                     <button className="primary-button" type="submit">
                       <span>
                         {step === 1
-                          ? "Continue to attendance"
-                          : "Review your response"}
+                          ? "Continue to courses"
+                          : "Review semester"}
                       </span>
                       <ArrowRight size={17} aria-hidden="true" />
                     </button>
@@ -1012,15 +989,15 @@ export default function Home({ preview }: { preview?: Preview }) {
                     <button
                       className="primary-button"
                       type="submit"
-                      disabled={submit.isPending}
+                      disabled={submit.isPending || saving}
                     >
                       <span>
-                        {submit.isPending ? "Saving…" : "Submit response"}
+                        {(submit.isPending || saving) ? "Saving…" : (preview?.separatePreviousResults?"Save semester":"Submit response")}
                       </span>
-                      {!submit.isPending && (
+                      {!submit.isPending && !saving && (
                         <ArrowRight size={17} aria-hidden="true" />
                       )}
-                      {submit.isPending && (
+                      {(submit.isPending || saving) && (
                         <span className="button-spinner" aria-hidden="true" />
                       )}
                     </button>
@@ -1039,9 +1016,9 @@ export default function Home({ preview }: { preview?: Preview }) {
       </section>
 
       <footer className="page-footer">
-        <span>AIU · ACADEMIC RESEARCH</span>
-        <span>Student data collection · Not an official AIU portal</span>
+        <span>{preview?.separatePreviousResults?"STUDENT PORTAL · ACADEMICS":"AIU · ACADEMIC RESEARCH"}</span>
+        <span>{preview?.separatePreviousResults?"Review your changes before saving":"Student data collection · Not an official AIU portal"}</span>
       </footer>
-    </main>
+    </Container>
   );
 }

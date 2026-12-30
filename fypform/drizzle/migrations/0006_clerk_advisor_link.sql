@@ -1,0 +1,3 @@
+ALTER TABLE "clerk_student_records" ADD COLUMN "verified_student_id" varchar(11);--> statement-breakpoint
+ALTER TABLE "clerk_student_records" ADD COLUMN "updated_at" timestamp DEFAULT now() NOT NULL;--> statement-breakpoint
+ALTER TABLE "clerk_student_records" ADD CONSTRAINT "clerk_student_records_verified_student_id_student_roster_id_fk" FOREIGN KEY ("verified_student_id") REFERENCES "public"."student_roster"("id") ON DELETE set null ON UPDATE no action;

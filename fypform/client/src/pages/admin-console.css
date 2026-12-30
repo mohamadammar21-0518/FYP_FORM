@@ -1,0 +1,133 @@
+.admin-console {
+  width: min(calc(100% - 2rem), 76rem);
+  margin: 1rem auto 3rem;
+  display: grid;
+  grid-template-columns: minmax(11rem, 14rem) minmax(0, 1fr);
+  gap: 1rem;
+  align-items: start;
+  color: #162f43;
+}
+.admin-console-header {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.25rem;
+  border-radius: 0.85rem;
+  background: #142f47;
+  color: #fff;
+}
+.admin-console-header img { background: white; border-radius: 0.45rem; object-fit: contain; }
+.admin-console-header h1 { font-size: clamp(1.45rem, 4vw, 2rem); font-weight: 750; }
+.admin-console-header .admin-topbar-actions { margin-left: auto; }
+.admin-console-nav { display: grid; gap: 0.35rem; padding: 0.55rem; background: #eaf0f6; border-radius: 0.75rem; }
+.admin-console-nav button { min-height: 44px; padding: 0.45rem 0.7rem; border-radius: 0.45rem; text-align: left; }
+.admin-console-nav button:hover { background: #dce8f1; }
+.admin-console-nav button[aria-pressed="true"] { background: #235274; color: white; }
+.admin-console-content { min-width: 0; }
+.admin-record-count { color:#65798b; font-size:.8rem; margin:.5rem 0; }
+.admin-console-nav { position:sticky; top:1rem; }
+.admin-console-nav button { transition:background .18s ease,color .18s ease; }
+.admin-console-metrics button { transition:transform .18s ease,box-shadow .18s ease; }
+.admin-console-metrics button:hover { transform:translateY(-3px); box-shadow:0 8px 22px #142f4712; }
+.admin-console-metrics strong { letter-spacing:-.05em; font-variant-numeric:tabular-nums; }
+.admin-directory-search { grid-column:1/-1; display:grid; gap:.4rem; color:#52697e; font-size:.85rem; font-weight:650; }
+.admin-directory-search input { padding:.7rem .85rem; border:1px solid #cfdae3; border-radius:.6rem; background:white; color:#203b52; }
+.admin-directory form label { display:grid; gap:.35rem; margin-top:.65rem; color:#52697e; font-size:.83rem; }
+.admin-directory form :is(input,select) { width:100%; min-height:42px; padding:.5rem .65rem; border:1px solid #cfdae3; border-radius:.45rem; color:#203b52; background:white; }
+.admin-directory form button { min-height:42px; padding:.55rem .85rem; margin-top:.8rem; background:#235274; color:white; border-radius:.5rem; }
+.admin-directory form button:disabled { opacity:.5; cursor:not-allowed; }
+.admin-console h2 { font-size: 1.35rem; font-weight: 750; margin-bottom: 0.8rem; }
+.admin-console h3 { font-weight: 700; margin-block: 0.55rem; }
+.admin-console-metrics, .admin-directory { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); gap: 0.75rem; }
+.admin-console-metrics button, .admin-console-task, .admin-console-record, .admin-directory form {
+  padding: 1rem; border: 1px solid #ccdbe6; border-radius: 0.65rem; background: white;
+}
+.admin-console-metrics button { text-align: left; }
+.admin-console-metrics button:hover { border-color: #235274; }
+.admin-console-metrics strong { display: block; font-size: 1.7rem; }
+.admin-console-task, .admin-console-record { margin-top: 0.8rem; }
+.admin-coverage p { color:#647b8e; font-size:.88rem; margin:.4rem 0 .8rem; }
+.admin-coverage-label { display:flex; justify-content:space-between; flex-wrap:wrap; gap:.4rem; font-size:.83rem; }
+.admin-coverage-label span { color:#647b8e; }
+.admin-coverage-track { height:.65rem; overflow:hidden; background:#e8eff4; border-radius:99px; margin-top:.6rem; }
+.admin-coverage-track span { display:block; height:100%; border-radius:inherit; background:linear-gradient(90deg,#1d5b78,#5fa7a0); }
+.admin-console-task button { color: #194d73; text-decoration: underline; min-height: 44px; }
+.admin-console-record summary { cursor: pointer; padding-block: 0.35rem; }
+.admin-console-record ul { padding-left: 1.2rem; list-style: disc; }
+.admin-console-table { grid-column: 1 / -1; max-width: 100%; overflow: auto; }
+.admin-console-table table { width: 100%; white-space: nowrap; border-collapse: collapse; }
+.admin-console-table :is(th, td) { padding: 0.65rem; text-align: left; border-bottom: 1px solid #d7e3ec; }
+.admin-console-table th { background: #eaf0f6; }
+.admin-console .admin-card-courses { overflow-x: auto; }
+.admin-console .admin-toolbar { flex-wrap: wrap; }
+.admin-console :is(button, input, select, summary):focus-visible { outline: 2px solid #235274; outline-offset: 2px; }
+.admin-records-intro { color: #63778a; margin: -0.3rem 0 1rem; }
+.admin-student-record { padding: 1.1rem; border-color: #d8e3eb; box-shadow: 0 5px 18px #102b4308; }
+.admin-student-record-head { display:flex; justify-content:space-between; align-items:flex-start; gap:1rem; }
+.admin-student-record-head h3 { margin:.18rem 0 .15rem; font-size:1.12rem; }
+.admin-student-record-head p { margin:0; color:#63778a; }
+.admin-record-eyebrow { color:#71859a; font-size:.68rem; font-weight:800; letter-spacing:.1em; }
+.admin-record-status { border-radius:99px; padding:.35rem .65rem; font-size:.76rem; font-weight:700; white-space:nowrap; }
+.admin-record-status.is-linked { color:#146246; background:#e7f5ef; }
+.admin-record-status.is-unlinked { color:#8b651b; background:#fbf2df; }
+.admin-record-summary { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:.6rem; margin:1rem 0; }
+.admin-record-summary span { background:#f5f8fb; border:1px solid #e7edf2; border-radius:.55rem; padding:.65rem .75rem; min-width:0; }
+.admin-record-summary small,.admin-record-summary strong { display:block; }
+.admin-record-summary small { color:#6f8192; font-size:.73rem; }
+.admin-record-summary strong { margin-top:.2rem; font-size:.92rem; overflow-wrap:anywhere; }
+.admin-record-actions { display:flex; flex-wrap:wrap; gap:.45rem; }
+.admin-record-actions button,.admin-edit-courses-heading button { display:inline-flex; align-items:center; justify-content:center; gap:.4rem; min-height:38px; padding:.4rem .7rem; border:1px solid #d7e2eb; border-radius:.5rem; background:white; color:#23445f; font-size:.83rem; font-weight:650; }
+.admin-record-actions button:hover,.admin-edit-courses-heading button:hover { background:#f1f6fa; border-color:#9db5c9; }
+.admin-record-actions .is-danger,.admin-dialog-actions .is-danger { color:#a33e46; }
+.admin-record-actions .is-danger:hover,.admin-dialog-actions .is-danger:hover { background:#fff3f3; border-color:#ecc5c8; }
+.admin-previous-records { border-top:1px solid #e7edf2; margin-top:1rem; padding-top:.85rem; }
+.admin-previous-records h4 { display:flex; align-items:center; gap:.5rem; margin:0 0 .55rem; font-size:.9rem; }
+.admin-previous-records h4 span { color:#49657d; background:#eaf1f6; border-radius:99px; padding:.1rem .45rem; font-size:.75rem; }
+.admin-result-row { display:flex; justify-content:space-between; align-items:center; gap:.8rem; padding:.7rem 0; border-top:1px solid #edf1f4; }
+.admin-result-row > div:first-child { display:grid; gap:.17rem; min-width:0; }
+.admin-result-row > div:first-child span { color:#65798b; font-size:.8rem; }
+.admin-record-actions.compact button { min-height:34px; padding:.3rem .55rem; font-size:.78rem; }
+.admin-dialog-backdrop { position:fixed; inset:0; z-index:1000; display:grid; place-items:center; overflow:auto; padding:1rem; background:#102437a8; backdrop-filter:blur(4px); }
+.admin-record-dialog { position:relative; width:min(100%,52rem); max-height:min(92vh,56rem); overflow:auto; padding:1.4rem; border:1px solid #dce5ec; border-radius:1rem; background:#fff; box-shadow:0 24px 80px #10243740; }
+.admin-dialog-close { position:absolute; right:1rem; top:1rem; display:grid; place-items:center; width:40px; height:40px; border:1px solid #e1e8ed; border-radius:50%; background:white; color:#40566b; }
+.admin-dialog-heading { padding-right:2.8rem; }
+.admin-dialog-heading h3 { font-size:1.35rem; margin:.2rem 0; }
+.admin-dialog-heading p { color:#697e90; margin:0; }
+.admin-dialog-body { margin-top:1.2rem; }
+.admin-edit-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.75rem; }
+.admin-edit-field,.admin-edit-course label { display:grid; gap:.3rem; min-width:0; }
+.admin-edit-field span,.admin-edit-course label span { color:#52697e; font-size:.77rem; font-weight:700; }
+.admin-record-dialog input { width:100%; min-height:40px; padding:.5rem .65rem; border:1px solid #cfdae3; border-radius:.45rem; color:#203b52; background:#fff; }
+.admin-record-dialog input:disabled { background:#f6f8fa; color:#44596d; opacity:1; }
+.admin-edit-courses-heading { display:flex; justify-content:space-between; align-items:center; gap:.8rem; margin:1.2rem 0 .55rem; }
+.admin-edit-courses-heading h4 { margin:0; }
+.admin-edit-courses-heading p { color:#718397; font-size:.78rem; margin:.1rem 0 0; }
+.admin-edit-course-list { display:grid; gap:.55rem; }
+.admin-edit-course { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:.6rem; padding:.7rem; border:1px solid #e3eaf0; border-radius:.65rem; background:#f9fbfc; }
+.admin-edit-course-wide { grid-column:span 3; }
+.admin-edit-remove { align-self:end; justify-self:end; width:40px; height:40px; border:1px solid #edcdd0; border-radius:.45rem; background:white; color:#a33e46; }
+.admin-dialog-actions { display:flex; justify-content:flex-end; flex-wrap:wrap; gap:.55rem; margin-top:1.1rem; padding-top:.9rem; border-top:1px solid #e7edf2; }
+.admin-dialog-actions button { display:inline-flex; align-items:center; justify-content:center; gap:.4rem; min-height:42px; padding:.5rem .8rem; border:1px solid #d6e1e9; border-radius:.5rem; background:white; color:#29475f; font-weight:700; }
+.admin-dialog-actions .admin-primary-action { color:#fff; background:#1e5b78; border-color:#1e5b78; }
+.admin-dialog-actions .admin-primary-action:hover { background:#174760; }
+.admin-dialog-actions button:disabled { opacity:.65; cursor:wait; }
+.admin-dialog-error { color:#a33e46; background:#fff3f3; padding:.65rem; border-radius:.5rem; }
+.admin-delete-dialog { width:min(100%,29rem); }
+.admin-delete-icon { display:grid; place-items:center; width:44px; height:44px; border-radius:.7rem; color:#a33e46; background:#fff0f0; }
+.admin-delete-dialog > p { color:#5e7385; line-height:1.5; }
+@media (max-width: 700px) {
+  .admin-console-nav { position:static; }
+  .admin-console { grid-template-columns: minmax(0, 1fr); }
+  .admin-console-nav { display: flex; flex-wrap: wrap; }
+  .admin-console .admin-card-header { flex-wrap: wrap; }
+  .admin-record-summary { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .admin-student-record-head,.admin-result-row { align-items:flex-start; flex-direction:column; }
+  .admin-edit-grid { grid-template-columns:1fr; }
+  .admin-edit-course { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .admin-edit-course-wide { grid-column:span 2; }
+  .admin-edit-remove { justify-self:start; }
+  .admin-record-dialog { padding:1rem; }
+}
+@media(prefers-reduced-motion:reduce) { .admin-console-metrics button:hover { transform:none; } .admin-console-nav button,.admin-console-metrics button { transition:none; } }

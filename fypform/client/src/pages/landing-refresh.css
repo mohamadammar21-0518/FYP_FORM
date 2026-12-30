@@ -1,0 +1,37 @@
+.portal-landing .portal-landing-hero { min-height:29rem; display:flex; align-items:center; border-radius:1.4rem; background:linear-gradient(90deg,#092d2bf2 0%,#123e3ce0 50%,#123e3c55 100%),url('/albukhary-campus.jpg') center/cover; }
+.portal-landing .portal-landing-hero h1 { max-width:13ch; letter-spacing:-.055em; line-height:1.05; }
+.portal-landing .portal-landing-hero h1 em { font-style:normal; color:#cde9b5; }
+.portal-landing .portal-landing-hero p { max-width:35rem; line-height:1.7; }
+.landing-kicker,.landing-eyebrow { display:block; font-size:.7rem; font-weight:800; letter-spacing:.14em; color:#36786e; }
+.landing-kicker { color:#c9e6c4; margin-bottom:1.2rem; }
+.landing-intro-strip { display:grid; grid-template-columns:repeat(3,1fr); gap:1rem; padding:1.2rem 1.4rem; margin:-1.5rem 1.5rem 0; position:relative; background:white; border:1px solid #e2ece9; border-radius:1rem; box-shadow:0 14px 35px #163e3714; }
+.landing-intro-strip > div { display:flex; align-items:center; gap:.75rem; color:#267568; }
+.landing-intro-strip span { display:grid; gap:.15rem; color:#183c38; }
+.landing-intro-strip small { color:#6a817b; font-size:.76rem; }
+.landing-benefits,.landing-roles,.landing-faq { padding:clamp(3rem,7vw,5rem) 0 0; }
+.landing-section-intro { display:flex; align-items:end; justify-content:space-between; gap:1.5rem; margin-bottom:1.7rem; }
+.landing-section-intro h2,.landing-faq h2 { font-size:clamp(1.7rem,3.5vw,2.6rem); max-width:21ch; line-height:1.15; letter-spacing:-.04em; margin:.55rem 0 0; color:#173d38; }
+.landing-section-intro > p,.landing-faq > div > p,.landing-section-copy { color:#678079; line-height:1.6; max-width:20rem; }
+.landing-benefit-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:.85rem; }
+.landing-benefit-grid article,.landing-role-grid article { border:1px solid #dce9e5; border-radius:1rem; background:#fff; padding:1.35rem; }
+.landing-benefit-grid article h3,.landing-role-grid h3 { font-size:1.05rem; margin:1.15rem 0 .55rem; color:#1b403b; }
+.landing-benefit-grid article p,.landing-role-grid p { font-size:.87rem; line-height:1.65; color:#637c75; margin:0; }
+.landing-card-top { display:flex; justify-content:space-between; align-items:start; color:#88a59b; }
+.landing-card-top span { display:grid; place-items:center; width:44px; height:44px; border-radius:.8rem; background:#eaf4ed; color:#2a7966; }
+.landing-card-top small { font-weight:700; }
+.portal-landing .portal-how { margin-top:4rem; }
+.portal-landing .portal-how h2 { letter-spacing:-.035em; margin-top:.45rem; }
+.landing-role-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.85rem; }
+.landing-role-grid article { display:flex; flex-direction:column; align-items:flex-start; min-height:14rem; color:#267568; }
+.landing-role-grid article p { flex:1; }
+.landing-role-grid :is(a,button) { display:inline-flex; align-items:center; gap:.4rem; margin-top:1.2rem; padding:.45rem 0; color:#14695d; font-size:.85rem; font-weight:750; text-decoration:none; }
+.landing-role-grid :is(a,button):hover { text-decoration:underline; }
+.landing-faq { display:grid; grid-template-columns:1fr 1.5fr; gap:2rem; }
+.landing-faq details { border-bottom:1px solid #dbe8e3; padding:1rem 0; }
+.landing-faq summary { cursor:pointer; font-weight:700; color:#204740; }
+.landing-faq details p { color:#637c75; font-size:.9rem; line-height:1.65; }
+.landing-footer { display:flex; justify-content:space-between; flex-wrap:wrap; gap:1rem; margin-top:4rem; padding:1.8rem 0; border-top:1px solid #dbe8e3; color:#315b51; }
+.landing-footer p { font-size:.85rem; color:#718880; margin:.3rem 0; }.landing-footer > div:last-child { display:flex; flex-wrap:wrap; gap:1rem; }.landing-footer a { color:inherit; font-size:.85rem; }
+@media(max-width:850px) { .landing-benefit-grid { grid-template-columns:repeat(2,1fr); } }
+@media(max-width:600px) { .portal-landing .portal-landing-hero { min-height:27rem; background-position:60% center; }.landing-intro-strip { grid-template-columns:1fr; margin:-1rem .6rem 0; }.landing-section-intro { display:block; }.landing-benefit-grid,.landing-role-grid,.landing-faq { grid-template-columns:1fr; }.landing-role-grid article { min-height:0; }.landing-faq { gap:.5rem; } }
+@media(prefers-reduced-motion:reduce) { .landing-benefit-grid article { transform:none !important; } }

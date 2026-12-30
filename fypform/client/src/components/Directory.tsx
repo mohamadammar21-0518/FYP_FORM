@@ -1,12 +1,22 @@
+import DataTable from "@/components/DataTable";
 import { useState } from "react";
 import { trpc } from "@/lib/trpc";
-export function Directory({ password }: { password: string }) {
+export function Directory() {
   const [role, setRole] = useState<"student" | "advisor">("student");
-  const rotate = trpc.admin.rotateKey.useMutation();
-  const directory = trpc.admin.directory.useQuery({ password });
+  const [linkRole, setLinkRole] = useState<"student" | "advisor">("student");
+  const directory = trpc.admin.directory.useQuery();
+  const utils = trpc.useUtils();
+  const link = trpc.admin.linkAccount.useMutation({
+    onSuccess: () => {
+      void directory.refetch();
+      void utils.admin.overview.invalidate();
+      void utils.admin.portalRecords.invalidate();
+    },
+  });
   const enroll = trpc.admin.enroll.useMutation({
     onSuccess: () => {
       void directory.refetch();
+      void utils.admin.overview.invalidate();
     },
   });
   const assign = trpc.admin.assign.useMutation({
@@ -20,10 +30,20 @@ export function Directory({ password }: { password: string }) {
     </option>
   ));
   return (
-    <details className="admin-login-card">
-      <summary>Manage advisor assignments and access</summary>
+    <div className="admin-directory">
+      {directory.isLoading && <p role="status">Loading roster…</p>}
+      {directory.error && <p role="alert">{directory.error.message}</p>}
+      <div className="admin-console-table"><DataTable>
+        <thead><tr><th scope="col">Student</th><th scope="col">ID</th><th scope="col">Advisor</th><th scope="col">Current record</th></tr></thead>
+        <tbody>{directory.data?.students.map(student => <tr key={student.id}>
+          <td>{student.name}</td><td>{student.id}</td>
+          <td>{directory.data?.advisors.find(advisor => advisor.id === student.advisorId)?.name ?? student.advisorId}</td>
+          <td>{directory.data?.linkedStudents.some(item => item.id === student.id) ? "Linked" : "No linked record"}</td>
+        </tr>)}</tbody>
+      </DataTable></div>
+      {directory.data?.students.length === 0 && <p>No students have been enrolled.</p>}
       {directory.data?.advisors.length === 0 && (
-        <p role="status">Create an advisor first. Select Advisor under Role, enter their name and an ID such as ADV-01, then create their access key. You can then enroll students and assign them to that advisor.</p>
+        <p role="status">Create an advisor first. Select Advisor under Role, enter their name and an ID such as ADV-01, then add them to the roster. You can then enroll students and assign them to that advisor.</p>
       )}
       <form
         className="admin-login-form"
@@ -31,7 +51,6 @@ export function Directory({ password }: { password: string }) {
           e.preventDefault();
           const f = new FormData(e.currentTarget);
           enroll.mutate({
-            password,
             role,
             id: String(f.get("id")),
             name: String(f.get("name")),
@@ -72,13 +91,8 @@ export function Directory({ password }: { password: string }) {
             </select>
           </label>
         )}
-        <button disabled={enroll.isPending || directory.isLoading || (role === "student" && !directory.data?.advisors.length)}>Create access key</button>
-        {enroll.data && (
-          <label>
-            Share privately with the account holder
-            <input readOnly value={enroll.data.key} />
-          </label>
-        )}
+        <button disabled={enroll.isPending || directory.isLoading || (role === "student" && !directory.data?.advisors.length)}>Save roster entry</button>
+        {enroll.isSuccess && <p>Roster entry saved.</p>}
         {enroll.error && (
           <p role="alert">
             {enroll.error.message}
@@ -91,7 +105,6 @@ export function Directory({ password }: { password: string }) {
           e.preventDefault();
           const f = new FormData(e.currentTarget);
           assign.mutate({
-            password,
             studentId: String(f.get("student")),
             advisorId: String(f.get("advisor")),
           });
@@ -114,54 +127,33 @@ export function Directory({ password }: { password: string }) {
             {choices}
           </select>
         </label>
-        <button disabled={assign.isPending}>Save assignment</button>
+        <button disabled={assign.isPending || !directory.data?.students.length || !directory.data?.advisors.length}>Save assignment</button>
         {assign.isSuccess && <p>Assignment saved.</p>}
         {(assign.error || directory.error) && (
           <p role="alert">Unable to load or update assignments.</p>
         )}
       </form>
-      <form
-        className="admin-login-form"
-        onSubmit={e => {
-          e.preventDefault();
-          const fields = new FormData(e.currentTarget);
-          const account = String(fields.get("account"));
-          const split = account.indexOf(":");
-          rotate.mutate({
-            password,
-            role: account.slice(0, split) as "student" | "advisor",
-            id: account.slice(split + 1),
-          });
-        }}
-      >
-        <h3>Replace a lost access key</h3>
-        <label>
-          Account
-          <select name="account" required>
-            <option value="">Choose an account</option>
-            {directory.data?.advisors.map(a => (
-              <option key={a.id} value={"advisor:" + a.id}>
-                Advisor · {a.name} ({a.id})
-              </option>
-            ))}
-            {directory.data?.students.map(s => (
-              <option key={s.id} value={"student:" + s.id}>
-                Student · {s.name} ({s.id})
-              </option>
-            ))}
-          </select>
-        </label>
-        <button disabled={rotate.isPending}>
-          Invalidate old key and issue replacement
-        </button>
-        {rotate.data && (
-          <label>
-            Replacement access key
-            <input readOnly value={rotate.data.key} />
-          </label>
-        )}
-        {rotate.error && <p role="alert">Unable to replace the access key.</p>}
+      <form className="admin-login-form" onSubmit={event => {
+        event.preventDefault();
+        const fields = new FormData(event.currentTarget);
+        link.mutate({ role: linkRole, id: String(fields.get("rosterId")), email: String(fields.get("email")) });
+      }}>
+        <h3>Link a verified Clerk account</h3>
+        <label>Role <select value={linkRole} onChange={event => {
+          setLinkRole(event.target.value === "advisor" ? "advisor" : "student");
+          link.reset();
+        }}><option value="student">Student</option><option value="advisor">Advisor</option></select></label>
+        <label>Roster entry <select key={linkRole} name="rosterId" required defaultValue="">
+          <option value="" disabled>Choose a roster entry</option>
+          {(linkRole === "student" ? directory.data?.students : directory.data?.advisors)?.map(entry => (
+            <option value={entry.id} key={entry.id}>{entry.name} ({entry.id})</option>
+          ))}
+        </select></label>
+        <label>Verified Clerk email <input name="email" type="email" required /></label>
+        <button disabled={link.isPending}>{link.isPending ? "Linking…" : "Link account"}</button>
+        {link.isSuccess && <p role="status">Account linked.</p>}
+        {link.error && <p role="alert">{link.error.message}</p>}
       </form>
-    </details>
+    </div>
   );
 }

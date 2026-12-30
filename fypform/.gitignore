@@ -111,3 +111,17 @@ temp/
 
 # Manus version file (auto-generated, not part of source)
 client/public/__manus__/version.json
+
+coverage/
+playwright-report/
+test-results/
+
+# Local research outputs and Python environment
+ml/output/
+.venv/
+__pycache__/
+
+analytics/output/
+
+ml/data/
+ml/public_model/evaluation.csv

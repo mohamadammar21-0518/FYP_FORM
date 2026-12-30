@@ -2,6 +2,8 @@ import { cn } from "@/lib/utils";
 import { AlertTriangle, RotateCcw } from "lucide-react";
 import { Component, ReactNode } from "react";
 
+import { captureException } from "@sentry/react";
+
 interface Props {
   children: ReactNode;
 }
@@ -21,6 +23,8 @@ class ErrorBoundary extends Component<Props, State> {
     return { hasError: true, error };
   }
 
+  componentDidCatch(error: Error) { captureException(error); }
+
   render() {
     if (this.state.hasError) {
       return (
@@ -35,7 +39,7 @@ class ErrorBoundary extends Component<Props, State> {
 
             <div className="p-4 w-full rounded bg-muted overflow-auto mb-6">
               <pre className="text-sm text-muted-foreground whitespace-break-spaces">
-                {this.state.error?.stack}
+                {import.meta.env.DEV ? this.state.error?.stack : "Please reload the portal. If this continues, contact the administrator."}
               </pre>
             </div>
 

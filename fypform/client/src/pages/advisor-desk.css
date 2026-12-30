@@ -1,0 +1,286 @@
+.mentor {
+  color: #152945;
+  font-size: 15px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+  --edge: #dae2eb;
+  --accent: #5142bf;
+}
+.mentor header,
+.mentor nav,
+.mentor .choices,
+.mentor button,
+.mentor h3 {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  flex-wrap: wrap;
+}
+.mentor header {
+  background:
+    radial-gradient(ellipse at 85% 120%, #27777b, transparent 50%),
+    linear-gradient(110deg, #112343, #263778);
+  padding: 28px;
+  border-radius: 22px;
+  color: white;
+  gap: 18px;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+.mentor header:before {
+  content: "";
+  position: absolute;
+  width: 410px;
+  height: 410px;
+  border-radius: 50%;
+  border: 1px solid #ffffff22;
+  box-shadow:
+    0 0 0 30px #ffffff08,
+    0 0 0 60px #ffffff08,
+    0 0 0 90px #ffffff08;
+  right: 3%;
+  top: 15%;
+  z-index: -1;
+}
+.mentor header div {
+  flex: 1 1 240px;
+}
+.mentor header h2 {
+  font-size: clamp(21px, 2vw, 30px);
+  line-height: 1.18;
+  color: white;
+  margin: 4px 0;
+  letter-spacing: -0.035em;
+}
+.mentor header span {
+  color: #d5e5ff;
+  font-size: 14px;
+}
+.mentor header .monogram {
+  background: #bef4e4;
+  color: #133e49;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  width: 62px;
+  height: 62px;
+  font-size: 21px;
+  font-weight: 750;
+}
+.mentor small {
+  font-weight: 650;
+  font-size: 12px;
+  color: #50627b;
+  letter-spacing: 0.02em;
+}
+.mentor header small {
+  color: #9be6d9;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+.mentor button,
+.mentor input,
+.mentor select,
+.mentor textarea {
+  font: inherit;
+  max-width: 100%;
+  border: 1px solid var(--edge);
+  border-radius: 11px;
+  background: white;
+  color: #243651;
+  padding: 10px 14px;
+}
+.mentor button {
+  display: inline-flex;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 650;
+  transition:
+    background 0.18s,
+    border-color 0.18s;
+  min-height: 42px;
+}
+.mentor button:hover:not(:disabled),
+.mentor button[aria-pressed="true"] {
+  background: #eeecff;
+  border-color: #a59be8;
+  color: #4235ad;
+}
+.mentor button.primary {
+  background: var(--accent);
+  color: white;
+  border-color: transparent;
+}
+.mentor button.primary:hover:not(:disabled) {
+  background: #362898;
+  color: white;
+}
+.mentor button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.mentor :focus-visible {
+  outline: 3px solid #3b98ce;
+  outline-offset: 2px;
+}
+.mentor nav {
+  margin: 18px 0;
+  padding: 5px;
+  background: #edf1f7;
+  border-radius: 15px;
+  gap: 4px;
+}
+.mentor nav button {
+  flex: auto;
+  background: transparent;
+  border: 0;
+}
+.mentor nav button[aria-pressed="true"] {
+  background: white;
+  box-shadow: 0 2px 6px #21314d14;
+}
+.mentor nav b {
+  border-radius: 20px;
+  background: #503bbe;
+  color: white;
+  padding: 1px 7px;
+  font-size: 12px;
+}
+.mentor fieldset {
+  min-width: 0;
+  margin: 0;
+  border: none;
+  padding: 0;
+}
+.mentor .mgrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(270px, 1fr);
+  align-items: start;
+  gap: 18px;
+}
+.mentor section {
+  background: white;
+  border-radius: 18px;
+  padding: clamp(16px, 2vw, 28px);
+  border: 1px solid var(--edge);
+  box-shadow: 0 5px 20px #11234306;
+  min-width: 0;
+}
+.mentor aside {
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+}
+.mentor h3 {
+  font-size: 21px;
+  letter-spacing: -0.03em;
+  justify-content: space-between;
+  margin: 0 0 14px;
+}
+.mentor h3 small {
+  background: #e0f6ef;
+  border-radius: 20px;
+  padding: 4px 10px;
+  color: #166051;
+}
+.mentor h4 {
+  margin: 17px 0 8px;
+  font-weight: 650;
+}
+.mentor p {
+  font-size: 14px;
+  color: #495d77;
+  margin: 10px 0 16px;
+  white-space: pre-wrap;
+}
+.mentor .choices {
+  margin: 12px 0;
+}
+.mentor textarea {
+  width: 100%;
+  resize: vertical;
+  min-height: 95px;
+  background: #fafbfe;
+}
+.mentor article {
+  border-top: 1px solid #e7ebf0;
+  padding: 16px 0 4px;
+  margin-top: 12px;
+}
+.mentor article h4 {
+  margin: 6px 0 10px;
+}
+.mentor .thread {
+  max-height: 43vh;
+  overflow: auto;
+  margin-bottom: 18px;
+  padding: 6px;
+}
+.mentor .thread article {
+  background: #f0f4f8;
+  border: 0;
+  width: fit-content;
+  max-width: 86%;
+  padding: 14px 17px;
+  border-radius: 16px 16px 16px 3px;
+}
+.mentor .thread article.mine {
+  margin-left: auto;
+  background: #eeedff;
+  border-radius: 16px 16px 3px 16px;
+}
+.mentor .thread p {
+  margin: 5px 0;
+  color: #162943;
+}
+.mentor .weekbars {
+  display: flex;
+  align-items: end;
+  overflow: auto;
+  gap: 4px;
+  padding: 6px;
+}
+.mentor .weekbars button {
+  flex: 1;
+  min-width: 45px;
+  padding: 6px 2px;
+  flex-direction: column;
+  min-height: 155px;
+  justify-content: end;
+}
+.mentor .weekbars i {
+  width: 65%;
+  border-radius: 6px;
+}
+.mentor [role="status"]:not(:empty),
+.mentor [role="alert"] {
+  background: #def7ed;
+  color: #105948;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+}
+.mentor [role="alert"] {
+  background: #fff0eb;
+  color: #982c1b;
+}
+@media (max-width: 960px) {
+  .mentor .mgrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .mentor header {
+    padding: 20px;
+  }
+  .mentor nav button {
+    padding: 9px;
+    font-size: 13px;
+  }
+  .mentor .choices button {
+    flex: auto;
+  }
+  .mentor .thread article {
+    max-width: 96%;
+  }
+}

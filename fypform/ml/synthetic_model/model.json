@@ -1,0 +1,32 @@
+{
+  "coefficients": [
+    -0.09079863035415228,
+    -0.08002879834137078,
+    -2.4934289161040892,
+    -3.5265240216365767
+  ],
+  "intercept": 9.397282002485959,
+  "threshold": 0.4077536078137212,
+  "feature_names": [
+    "Courses Enrolled",
+    "Pass Rate",
+    "GPA (Sem 1)",
+    "Attendance (Sem 1)"
+  ],
+  "metrics": {
+    "roc_auc": 0.9287683823529411,
+    "precision": 0.7631578947368421,
+    "recall": 0.90625,
+    "f1_score": 0.8285714285714286
+  },
+  "training_info": {
+    "n_samples_train": 300,
+    "n_samples_test": 100,
+    "cv_mean_roc_auc": 0.932112323491656,
+    "cv_std_roc_auc": 0.024370452107668177,
+    "trained_at": "2026-12-17T20:28:33.436225",
+    "dataset": "synthetic_500",
+    "feature_count": 4,
+    "attendance_mean_fill": 0.88
+  }
+}

@@ -1,0 +1,153 @@
+.achievement-portfolio { margin: 1.25rem 0; scroll-margin-top: 1rem; }
+.achievement-hero {
+  padding: clamp(1.25rem, 4vw, 2.5rem);
+  border-radius: 1rem;
+  color: #fff;
+  background: linear-gradient(90deg, #103d36, #103d36db 65%, #103d3670),
+    url("/albukhary-campus.jpg") center 42% / cover;
+}
+.achievement-hero h2, .achievement-hero p { color: #fff; }
+.achievement-hero .aiu-primary-action { margin-top: 1rem; }
+.achievement-editor, .achievement-timeline { padding: 1.25rem 0 .25rem; }
+.achievement-editor legend, .achievement-timeline h3 { font-weight: 750; }
+.achievement-categories, .achievement-fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: .75rem;
+  margin: .75rem 0 1rem;
+}
+.achievement-categories label {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: .35rem .65rem;
+  padding: .85rem;
+  border: 1px solid #d5e4de;
+  border-radius: .65rem;
+  cursor: pointer;
+}
+.achievement-categories label:has(:checked) { background: #e9f5ed; border-color: #267563; }
+.achievement-categories small { grid-column: 2; color: #496861; }
+.achievement-fields label, .achievement-timeline label { display: grid; gap: .35rem; font-weight: 650; }
+.achievement-fields :is(input, textarea), .achievement-timeline select {
+  width: 100%;
+  border: 1px solid #bfd2ca;
+  border-radius: .5rem;
+  background: #fff;
+  padding: .55rem .65rem;
+}
+.achievement-timeline select { max-width: 23rem; }
+.achievement-timeline ol { display: grid; gap: .7rem; padding: 0; margin-top: 1rem; list-style: none; }
+.achievement-timeline li { background: #f6faf7; border-left: 3px solid #4c9077; border-radius: .45rem; padding: .85rem 1rem; overflow-wrap: anywhere; }
+.achievement-item-heading { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .4rem; color: #39685a; font-size: .8rem; }
+.achievement-item-heading span { display: inline-flex; align-items: center; gap: .3rem; }
+.achievement-timeline h4 { margin-top: .45rem; font-weight: 750; }
+.achievement-timeline li button { min-height: 44px; color: #8d3744; text-decoration: underline; }
+.achievement-evidence { padding:.85rem; margin: 0 0 1rem; border:1px dashed #7ea89a; border-radius:.75rem; background:#f2f8f4; }
+.achievement-evidence select { width:100%; padding:.55rem; background:white; border:1px solid #bfd2ca; border-radius:.5rem; }
+.achievement-item-actions { display:flex; flex-wrap:wrap; column-gap:1rem; }
+.achievement-item-actions button:not(:last-child) { color:#185f50; }
+.achievement-campus button { min-height:44px; color:#185f50; text-decoration:underline; }
+.achievement-campus video { display:block; width:min(100%, 40rem); border-radius:.75rem; }
+.achievement-gallery { position:relative; isolation:isolate; display:grid; align-items:end; min-height:clamp(20rem,42vw,33rem); margin:1rem 0; overflow:hidden; border-radius:1rem; background:#183c34 url("/albukhary-campus.jpg") center/cover; color:white; }
+.achievement-gallery-scene { position:absolute; inset:0; z-index:-2; pointer-events:none; }
+.achievement-gallery::after { content:""; position:absolute; inset:0; z-index:-1; background:linear-gradient(0deg,#102c25 0%,#102c25e8 19%,#102c2540 63%,transparent); }
+.achievement-gallery-content { width:min(100%,44rem); padding:clamp(1rem,4vw,2.5rem); overflow-wrap:anywhere; }
+.achievement-gallery-content h2 { color:white; font-size:clamp(1.5rem,4vw,3rem); font-weight:750; line-height:1.1; }
+.achievement-gallery-content a { color:white; text-decoration:underline; }
+.achievement-gallery-content p { color:#d8ece2; }
+.achievement-gallery-controls { display:flex; flex-wrap:wrap; gap:.5rem; margin-top:.75rem; }
+.achievement-gallery button { min-height:44px; padding:.45rem .75rem; border:1px solid #95b9aa; border-radius:.45rem; color:white; }
+.achievement-gallery button:disabled { opacity:.45; }
+.achievement-gallery button:hover:not(:disabled) { background:#326658; }
+.achievement-gallery-details { margin-top:.8rem; border-top:1px solid #95b9aa; padding-top:.75rem; }
+.achievement-flow { display:flex; flex-wrap:wrap; gap:.5rem; margin-bottom:1.5rem; }
+.achievement-flow span { padding:.65rem .9rem; border:1px solid #d8d5c5; border-radius:99px; font-size:.75rem; color:#67705b; background:#faf8f0; }
+.achievement-flow span[data-active=true] { background:#344c38;color:#fff;border-color:#344c38; }
+.achievement-success { padding:1rem; background:#e8f1dc; color:#304f2d; border:1px solid #c1d5ad; border-radius:12px; margin:1rem 0; }
+.achievement-file-picker { background:#f4f3e8; border:1px dashed #8a9878; padding:1.1rem; border-radius:12px; }
+.achievement-file-picker small,.achievement-privacy-note { font-size:.8rem; color:#58634e; line-height:1.6; }
+.achievement-search { margin:1rem 0; }
+.achievement-search input { padding:.8rem 1rem; border:1px solid #cfd4c2; border-radius:12px; width:100%; background:#fffdf8; }
+.achievement-timeline ol { grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem; }
+.achievement-timeline ol li { padding:1.25rem; border:1px solid #ded9c7; border-top:4px solid #809367; border-radius:16px; background:#fffdf8; }
+.achievement-timeline ol li:nth-child(3n+2) { border-top-color:#be9569; }
+.achievement-timeline ol li:nth-child(3n) { border-top-color:#8094b7; }
+.achievement-timeline h4 { font-size:1.2rem; color:#303d2d; line-height:1.3; }
+.achievement-card-details { margin:.85rem 0; border-block:1px solid #e4e3d6; padding:.7rem 0; }
+.achievement-card-details summary { cursor:pointer; font-size:.8rem; color:#465a3b; min-height:28px; }
+.achievement-card-details p { font-size:.85rem; line-height:1.7; margin-top:.7rem; }
+.achievement-item-actions { margin-top:1rem;gap:.4rem; }
+.achievement-timeline .achievement-item-actions button { padding:.5rem .7rem; border:1px solid #d4dac8; border-radius:8px; text-decoration:none; font-size:.75rem; }
+@media(max-width:700px) { .achievement-timeline ol { grid-template-columns:1fr; }.achievement-flow { display:grid; }.achievement-fields { grid-template-columns:1fr; } }
+
+
+/* Desktop collection redesign */
+@media (min-width:951px) {
+ body .portal-app .achievement-portfolio { padding:0 0 30px; border:0; background:transparent; box-shadow:none; }
+ body .portal-app .achievement-hero { position:relative; display:flex; justify-content:space-between; align-items:end; gap:35px; min-height:285px; padding:38px 42px; overflow:hidden; border:1px solid #2b4768; border-radius:24px; background:linear-gradient(100deg,#101d36 5%,#18385add 60%,#16314bc0),url('/albukhary-campus.jpg') center/cover; box-shadow:0 22px 55px #142a4b18; }
+ .achievement-hero::after { content:''; position:absolute; width:310px; height:310px; right:-50px; top:-160px; border:1px solid #ffffff24; border-radius:50%; box-shadow:0 0 0 45px #ffffff09,0 0 0 100px #ffffff06; pointer-events:none; }
+ .achievement-hero-copy { position:relative; z-index:1; max-width:630px; }
+ .achievement-eyebrow { display:inline-flex; align-items:center; gap:8px; color:#f3a88d; font-size:10px; font-weight:800; letter-spacing:.15em; }
+ body .portal-app .achievement-hero h2 { margin:15px 0 12px; color:white; font:400 clamp(38px,4vw,58px)/1.04 'Instrument Serif',Georgia,serif; letter-spacing:-.03em; }
+ .achievement-hero h2 em { color:#b9dff5; font-weight:400; }
+ body .portal-app .achievement-hero p { max-width:56ch; margin:0; color:#deebf6; font-size:14px; line-height:1.7; }
+ .achievement-hero-aside { position:relative; z-index:1; display:grid; justify-items:end; gap:20px; }
+ .achievement-hero-count { display:grid; justify-items:end; padding-right:4px; color:white; }
+ .achievement-hero-count strong { font:400 56px/1 'Instrument Serif',Georgia,serif; }
+ .achievement-hero-count small { color:#c6d9e9; font-size:11px; }
+ body .portal-app .achievement-hero .aiu-primary-action { display:inline-flex; align-items:center; gap:8px; margin:0; padding:13px 19px; border:0; border-radius:11px; background:#ef9a78; color:#172a45; font-size:13px; font-weight:750; box-shadow:0 12px 28px #0c1c3038; }
+ body .portal-app .achievement-hero .aiu-primary-action:hover { background:#ffc1a8; transform:translateY(-2px); }
+ .achievement-overview { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin:18px 0; }
+ .achievement-overview > div { display:grid; grid-template-columns:32px auto; align-items:center; gap:3px 10px; min-height:93px; padding:17px 22px; border:1px solid #dce8f2; border-radius:16px; background:#fff; box-shadow:0 8px 30px #1d3c6009; }
+ .achievement-overview svg { grid-row:1/3; color:#4d83ab; }
+ .achievement-overview > div:nth-child(2) svg { color:#cd7759; }
+ .achievement-overview strong { color:#192d4b; font-size:25px; line-height:1; }
+ .achievement-overview span { color:#718095; font-size:11px; }
+ .achievement-campus { display:flex; justify-content:flex-end; margin:0 0 8px; }
+ body .portal-app .achievement-campus button { display:inline-flex; align-items:center; gap:8px; color:#356b9a; font-size:12px; font-weight:700; text-decoration:none; }
+ .achievement-campus video { margin-left:auto; max-height:360px; object-fit:cover; }
+ body .portal-app .achievement-editor { padding:25px; margin:18px 0; border:1px solid #dbe7f1; border-radius:20px; background:#fff; box-shadow:0 18px 45px #1b365415; }
+ .achievement-editor fieldset { border:0; padding:0; }
+ .achievement-editor legend { color:#1a3150; font:400 27px 'Instrument Serif',Georgia,serif; }
+ body .portal-app .achievement-flow span { background:#edf5fb; border-color:#d7e8f4; color:#536b81; }
+ body .portal-app .achievement-flow span[data-active=true] { background:#193656; border-color:#193656; color:white; }
+ .achievement-categories { grid-template-columns:repeat(3,minmax(0,1fr)); }
+ body .portal-app .achievement-categories label { min-height:100px; padding:15px; border-color:#dce7ef; border-radius:13px; background:#fbfdff; transition:transform .2s,border-color .2s,box-shadow .2s; }
+ body .portal-app .achievement-categories label:hover { transform:translateY(-2px); border-color:#9fc5e0; box-shadow:0 10px 25px #1d3c6010; }
+ body .portal-app .achievement-categories label:has(:checked) { background:#e9f4fc; border-color:#4e8eb9; }
+ .achievement-categories strong { color:#213b59; font-size:13px; }
+ .achievement-categories small { color:#6b7d8d; font-size:11px; line-height:1.5; }
+ .achievement-timeline { margin-top:22px; padding:0; }
+ .achievement-collection-heading { display:flex; justify-content:space-between; align-items:end; gap:18px; margin:24px 0 14px; }
+ .achievement-collection-heading .achievement-eyebrow { color:#b46549; }
+ .achievement-collection-heading h3 { margin:6px 0 0; color:#192d4b; font:400 31px 'Instrument Serif',Georgia,serif; }
+ .achievement-collection-heading > p { margin:0; color:#72849a; font-size:12px; }
+ .achievement-controls { display:grid; grid-template-columns:minmax(0,1fr) 230px; align-items:end; gap:14px; margin:16px 0 20px; }
+ .achievement-controls label { display:grid; gap:7px; color:#536a81; font-size:11px; font-weight:700; }
+ .achievement-search { margin:0; }
+ .achievement-search span { display:flex; align-items:center; gap:7px; }
+ body .portal-app .achievement-controls :is(input,select) { min-height:44px; padding:10px 13px; border:1px solid #d6e4ef; border-radius:10px; background:white; color:#203b59; font-size:12px; }
+ body .portal-app .achievement-timeline ol { gap:16px; }
+ body .portal-app .achievement-timeline ol li { position:relative; padding:22px; border:1px solid #dce7f0; border-top:3px solid #8bbbdc; border-radius:16px; background:#fff; box-shadow:0 8px 30px #1d3c6009; transition:transform .2s,box-shadow .2s; }
+ body .portal-app .achievement-timeline ol li:hover { transform:translateY(-3px); box-shadow:0 18px 38px #1d3c6018; }
+ body .portal-app .achievement-timeline ol li:nth-child(3n+2) { border-top-color:#ee9c7c; }
+ body .portal-app .achievement-timeline ol li:nth-child(3n) { border-top-color:#173b61; }
+ .achievement-timeline h4 { color:#1c3554; font:400 24px 'Instrument Serif',Georgia,serif; }
+ .achievement-item-heading { color:#5c7890; }
+ .achievement-card-details { border-color:#e4edf3; }
+ .achievement-item-actions button { transition:background .2s,transform .2s; }
+ .achievement-item-actions button:hover { transform:translateY(-1px); background:#edf5fb; }
+}
+
+@media (min-width:951px) {
+ body .portal-app .achievement-portfolio .achievement-hero { background:linear-gradient(100deg,#101d36 5%,#18385add 60%,#16314bc0),url('/albukhary-campus.jpg') center/cover !important; }
+ body .portal-app .achievement-portfolio .achievement-hero .aiu-primary-action { background:#ef9a78 !important; color:#172a45 !important; border-color:#ef9a78 !important; }
+ body .portal-app .achievement-portfolio .achievement-hero .aiu-primary-action:hover { background:#ffc1a8 !important; }
+}
+
+@media (min-width:951px) {
+ body .portal-app .achievement-portfolio .page-sections { display:flex; gap:7px; padding:6px; border:1px solid #d9e7f2; border-radius:12px; background:#eaf3fa; }
+ body .portal-app .achievement-portfolio .page-sections button { min-height:40px; padding:9px 17px; border-radius:9px; color:#526a83; }
+ body .portal-app .achievement-portfolio .page-sections button:is([aria-current],[aria-pressed=true],.active) { background:#fff !important; color:#173b61 !important; box-shadow:0 3px 11px #15365412; }
+ body .portal-app .achievement-portfolio .achievement-timeline h4 { color:#1c3554 !important; font:400 24px 'Instrument Serif',Georgia,serif !important; }
+}

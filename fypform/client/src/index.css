@@ -39,6 +39,28 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 }
 ::selection { color: #fff; background: var(--aiu-navy); }
 
+/* Shared interaction and reading rhythm across the three workspaces. */
+:is(.portal-landing,.advisor-workspace,.admin-console) button { cursor:pointer; }
+:is(.portal-landing,.advisor-workspace,.admin-console) button:disabled { cursor:not-allowed; }
+:is(.student-panel,.admin-console-record,.advisor-layout > section) { box-shadow:0 6px 24px #18304a06; }
+:is(.student-panel,.advisor-layout > section) h2 { letter-spacing:-.025em; }
+:is(.student-section-nav,.advisor-navigation) { gap:.5rem; }
+:is(.student-section-nav,.advisor-navigation) a { border-radius:.6rem; text-decoration:none; }
+:is(.student-section-nav,.advisor-navigation) a:hover { background:#e7f2ee; color:#174b41; }
+:is(.portal-header,.student-session-toolbar) { row-gap:.75rem; }
+:is(.portal-header nav,.student-session-toolbar) { flex-wrap:wrap; }
+.student-session-toolbar { padding-block:.7rem; border-bottom:1px solid #e0e8ed; }
+@media(prefers-reduced-motion:no-preference) {
+  :is(.portal-landing,.advisor-workspace,.admin-console) button { transition:background-color .18s ease,border-color .18s ease,box-shadow .18s ease; }
+  :is(.student-panel,.admin-console-record,.advisor-layout > section) { animation:workspace-reveal .3s ease both; }
+  @keyframes workspace-reveal { from { opacity:.5; transform:translateY(5px); } to { opacity:1; transform:translateY(0); } }
+}
+@media(max-width:600px) {
+  .portal-header { align-items:flex-start; }
+  .portal-header nav { width:100%; justify-content:flex-start; gap:.65rem; }
+  :is(.student-section-nav,.advisor-navigation) a { min-height:44px; display:inline-flex; align-items:center; padding:.5rem .7rem; }
+}
+
 /* Top colour stripe */
 body::before {
   position: fixed;
@@ -791,3 +813,21 @@ body::before {
 .student-preview ul { padding-left: 1.25rem; list-style: disc; }
 .student-preview-strip { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; padding: .8rem 1rem; background: #edf6f5; }
 .student-preview-strip button { text-decoration: underline; }
+
+.intake-fields { grid-column: 1 / -1; min-width: 0; margin: 0; padding: 20px; border: 1px solid #d9e5ef; border-radius: 12px; background: #f5f9fd; }
+.intake-fields legend { padding: 0 7px; color: #17376a; font-weight: 650; font-size: 14px; }
+.intake-fields-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 18px; }
+.intake-fields-grid label { display: grid; gap: 8px; color: #254668; font-size: 13px; font-weight: 600; }
+.intake-fields-grid select { width: 100%; min-width: 0; min-height: 46px; border: 1px solid #c9d8e5; border-radius: 8px; padding: 10px 12px; background: white; color: #16386b; font: inherit; }
+.intake-fields small { display: block; margin-top: 12px; color: #60758b; font-size: 12px; }
+.semester-editor-inline .form-panel { border-radius: 16px; box-shadow: 0 4px 20px #17376a05; }
+.semester-editor-inline .form-section { padding: 28px; }
+.semester-editor-inline .field-grid { gap: 22px; }
+.semester-editor-inline .field :is(input, select) { min-height: 46px; border-radius: 8px; }
+.semester-editor-inline .section-heading { margin-bottom: 24px; }
+@media(max-width:560px) {
+ .intake-fields { padding: 16px; }
+ .intake-fields-grid { grid-template-columns: minmax(0,1fr); gap: 15px; }
+ .semester-editor-inline .form-section { padding: 18px; }
+ .semester-editor-inline .field-grid { gap: 18px; }
+}

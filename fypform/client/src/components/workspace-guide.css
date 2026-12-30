@@ -1,0 +1,18 @@
+.workspace-guide { --guide-accent:#1c625b; padding:1.15rem; margin:1rem 0; border:1px solid #d7e5e5; border-radius:1rem; background:linear-gradient(120deg,#f0f7f6,#fff 75%); color:#213d45; }
+.workspace-guide-heading { display:flex; align-items:center; gap:.8rem; }
+.workspace-guide-symbol { display:grid; place-items:center; width:46px; height:46px; flex-shrink:0; border:1px solid #d9e9e4; background:#fff; color:var(--guide-accent); border-radius:.8rem; }
+.workspace-guide-heading > div { flex:1; min-width:0; }
+.workspace-guide .workspace-guide-heading h2 { font-size:1.05rem; margin:0 0 .2rem; font-weight:750; letter-spacing:-.02em; }
+.workspace-guide-heading p { margin:0; color:#607780; font-size:.85rem; line-height:1.5; }
+.workspace-guide-heading > button { display:grid; place-items:center; width:44px; height:44px; border-radius:.6rem; background:transparent; border:1px solid #d7e5e5; flex-shrink:0; }
+.workspace-guide-steps { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.7rem; overflow:hidden; }
+.workspace-guide-steps > button { text-align:left; min-width:0; display:grid; align-content:start; gap:.5rem; padding:1rem; margin-top:1rem; border:1px solid #dce8e7; border-radius:.7rem; background:#ffffffd9; color:#213d45; }
+.workspace-guide-steps > button:hover { border-color:var(--guide-accent); box-shadow:0 5px 16px #183b4310; }
+.workspace-guide-number { display:grid; place-items:center; width:30px; height:30px; background:#eaf2f3; color:var(--guide-accent); border-radius:.5rem; font-size:.75rem; font-weight:800; }
+.workspace-guide-number.complete { background:#e4f4e9; color:#286543; }
+.workspace-guide-steps strong { display:flex; gap:.4rem; justify-content:space-between; align-items:center; font-size:.9rem; }
+.workspace-guide-steps strong svg { flex-shrink:0; }
+.workspace-guide-steps > button > span:last-child { font-size:.8rem; line-height:1.55; color:#647982; }
+.admin-console .workspace-guide { --guide-accent:#235274; background:linear-gradient(120deg,#eef4fa,#fff); }
+@media(max-width:650px) { .workspace-guide { padding:.85rem; } .workspace-guide-steps { grid-template-columns:1fr; gap:0; } .workspace-guide-steps > button { grid-template-columns:30px 1fr; padding:.8rem; margin-top:.65rem; } .workspace-guide-steps > button > span:last-child { grid-column:2; } .workspace-guide-number { grid-row:span 2; } }
+@media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }

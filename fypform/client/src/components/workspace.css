@@ -1,0 +1,27 @@
+
+.product-shell{--ink:#152c43;--edge:#dce4ec;--teal:#086d64;color:var(--ink);background:#f2f5f8;line-height:1.55;font-family:Inter,"Segoe UI",sans-serif}
+.product-shell .product-rail{background:#10283b!important;border:0!important;padding-top:24px;color:#e0eaf4}
+.product-shell .product-rail :is(.product-brand,.product-collapse,.product-university){color:#fff!important}
+.product-shell .product-rail :is(.product-role,.product-brand-sub,.product-index){color:#a7c7d2!important}
+.product-shell .product-rail nav a{color:#d5e3ed!important;padding:12px;transition:background .18s}
+.product-shell .product-rail nav a:is(:hover,.selected){background:#21465a!important;color:white!important;box-shadow:inset 3px 0 #53debf!important}
+.desk-head{display:flex;align-items:center;justify-content:space-between;background:white;border-bottom:1px solid var(--edge);padding:16px clamp(18px,3vw,48px);gap:14px}
+.desk-head small,.desk-head strong{display:block}.desk-head small{color:#51677a;letter-spacing:.1em;text-transform:uppercase;font-size:10px;font-weight:650}.desk-head strong{font-size:20px;letter-spacing:-.03em}
+.desk-search{position:relative;width:min(34vw,320px)}.desk-search input{width:100%;font-size:14px}.desk-search>div{position:absolute;top:100%;right:0;z-index:90;background:white;min-width:220px;max-height:300px;overflow:auto;box-shadow:0 12px 34px #12324b24;padding:8px;border-radius:12px}.desk-search button{display:block;width:100%;text-align:left;background:white;color:#163448;padding:12px}.desk-search button:hover{background:#e8f4f3}
+.product-shell main:is(.sdb-main,.admin-console,.advisor-workspace){background:transparent!important;width:100%!important;max-width:1520px!important;min-width:0}
+.product-shell :is(.sdb-topbar,.admin-console-header,.advisor-hero){display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px;margin:0 0 20px!important;padding:10px 0 20px!important;border-radius:0!important}
+.product-shell :is(.sdb-kpis,.advisor-kpis,.admin-console-metrics){display:grid!important;grid-template-columns:repeat(auto-fit,minmax(min(158px,100%),1fr))!important;gap:14px!important;margin:18px 0 24px}
+.product-shell :is(.sdb-kpi,.advisor-kpis>div,.admin-console-metrics button){background:white!important;box-shadow:0 3px 8px #18324905!important;border:1px solid var(--edge)!important;border-radius:14px!important;padding:18px!important;text-align:left!important;min-width:0}
+.product-shell :is(.sdb-kpi dd,.admin-console-metrics strong,.advisor-kpis strong){color:var(--ink)!important;font-size:clamp(21px,2vw,30px)!important;font-variant-numeric:tabular-nums;letter-spacing:-.035em;line-height:1.25;overflow-wrap:anywhere}
+.product-shell .sdb-kpi:first-child dd{font-size:17px!important}
+.product-shell :is(.sdb-kpi dt,.sdb-kpi small){color:#526879!important}
+.product-shell :is(.admin-console-nav,.sdb-tabs){display:flex;flex-wrap:nowrap;overflow-x:auto;border-bottom:1px solid var(--edge);gap:5px;padding:4px 0 12px}
+.product-shell :is(.admin-console-nav,.sdb-tabs) button{white-space:nowrap;background:transparent!important;color:#425a6e!important;padding:11px 15px!important;border:0!important}
+.product-shell :is(.admin-console-nav,.sdb-tabs) :is([aria-pressed=true],[aria-current=page]){background:#d7eeea!important;color:#075851!important;box-shadow:none!important}
+.product-shell :is(.sdb-card,.admin-console-task,.advisor-profile-head,.progress-support,.risk-panel,.cohort,.student-panel){border-radius:16px!important;border:1px solid var(--edge)!important;box-shadow:0 4px 10px #173a5804!important;background:#fff!important}
+.product-shell :is(.sdb-edit-btn,.ai-assistant-trigger,.cohort header button){background:#086d64!important;color:#fff!important;border:none!important;padding:11px 17px!important}
+.cohort .review-filter{display:flex;gap:9px;align-items:center;color:#344d63}.cohort .record-view{margin:18px 0;background:#f4faf9}.record-view>button{float:right}.record-view>div{display:grid;grid-template-columns:1fr 1fr;gap:24px}.record-view h4{font-weight:700}.record-view b{float:right}
+.cohort .data-table table{min-width:1010px;width:100%;font-variant-numeric:tabular-nums}.cohort .data-table :is(td,th){padding:12px!important;border-bottom:1px solid #e6ecf1;text-align:left}.cohort .data-table td button,.record-view>button{color:#076b63;font-weight:650;cursor:pointer;background:transparent;white-space:nowrap}
+.cohort .figures article:last-child{background:#fff5e9;color:#823e12}.cohort .figures article:first-child{background:#e4f4f1;color:#075851}
+.product-shell .data-table{max-width:100%;overflow:auto}.product-shell :is(fieldset,form,.admin-console-content,.sdb-section,.advisor-layout){min-width:0}.product-shell summary{cursor:pointer;font-weight:650}
+@media(max-width:780px){.record-view>div{grid-template-columns:1fr}.desk-head{padding:12px 16px}.desk-head strong{font-size:16px}.desk-search{width:42%}.product-shell :is(.sdb-kpis,.admin-console-metrics,.advisor-kpis){grid-template-columns:1fr 1fr!important}.product-shell .sdb-kpi{padding:12px!important}.product-shell .product-rail{padding:15px}.product-shell :is(.student-panels,.progress-grid,.advisor-layout){grid-template-columns:1fr!important}}

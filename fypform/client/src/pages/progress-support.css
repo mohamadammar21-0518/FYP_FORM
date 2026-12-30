@@ -1,0 +1,11 @@
+.progress-support{color:#193d40;scroll-margin-top:6rem}.progress-support header{max-width:48rem}.progress-support h2{font-size:clamp(1.5rem,3vw,2.2rem);line-height:1.15}.progress-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.12em;font-weight:700;color:#496b61}.progress-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:1rem;margin:1.5rem 0}.progress-insight{padding:1.25rem;border:1px solid #d5e0d7;border-radius:18px;background:linear-gradient(130deg,#f1f6ed,#fffdf7)}.progress-insight h3{margin:.5rem 0;font-size:1.1rem}.progress-insight p{line-height:1.6}.progress-disclosure{padding:.75rem 1rem;background:#edf3f3;border-radius:10px;font-size:.875rem}.progress-support details{border-top:1px solid #d5dfd9;padding:1rem 0}.progress-support summary{cursor:pointer;font-weight:650;padding:.5rem 0}.progress-support label{display:grid;gap:.4rem;margin:.75rem 0}.progress-support input:not([type=checkbox]),.progress-support textarea,.progress-support select{width:100%;padding:.75rem;border:1px solid #afc0b9;border-radius:8px;background:white;color:#193d40}.progress-support textarea{min-height:100px}.progress-inputs{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1rem}.progress-support fieldset{padding:1rem;border:1px solid #d5dfd9;border-radius:12px;margin:1rem 0}.progress-support button{background:#155e59;color:white;padding:.7rem 1.1rem;border-radius:10px;cursor:pointer}.progress-support button:disabled{opacity:.55;cursor:wait}.progress-history{padding:1rem;margin:.8rem 0;border-left:3px solid #8da78f;background:#f6f7f2;border-radius:0 12px 12px 0}.progress-support :focus-visible{outline:3px solid #167b73;outline-offset:3px}
+
+/* Loading spinner animation */
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.real-model-description { margin-bottom:20px;padding:20px;border:1px solid #d7e7f3;border-radius:14px;background:#edf6fd;color:#314e6b; }
+.real-model-description p { font-size:13px;line-height:1.7;margin:8px 0; }
+.real-model-description small { display:block;margin-top:12px;font-size:11px;line-height:1.6; }

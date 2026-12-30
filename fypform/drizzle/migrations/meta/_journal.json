@@ -29,6 +29,97 @@
       "when": 1796238260306,
       "tag": "0003_advising",
       "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1796302838149,
+      "tag": "0004_clerk_student_records",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1796305110906,
+      "tag": "0005_expand_intake_options",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1796320258090,
+      "tag": "0006_clerk_advisor_link",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1796322208698,
+      "tag": "0007_advisor_followups",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "7",
+      "when": 1796327715408,
+      "tag": "0008_advisor_display_name",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "7",
+      "when": 1796586752065,
+      "tag": "0009_student_achievements",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "7",
+      "when": 1796587595443,
+      "tag": "0010_achievement_evidence",
+      "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "7",
+      "when": 1796738701675,
+      "tag": "0011_portal_hardening",
+      "breakpoints": true
+    },
+    {
+      "idx": 12,
+      "version": "7",
+      "when": 1797100000000,
+      "tag": "0012_manual_progress",
+      "breakpoints": true
+    },
+    {
+      "idx": 13,
+      "version": "7",
+      "when": 1797250653560,
+      "tag": "0013_brown_nightmare",
+      "breakpoints": true
+    },
+    {
+      "idx": 14,
+      "version": "7",
+      "when": 1797251141335,
+      "tag": "0014_amazing_pete_wisdom",
+      "breakpoints": true
+    },
+    {
+      "idx": 15,
+      "version": "7",
+      "when": 1797961311533,
+      "tag": "0015_student_consultations",
+      "breakpoints": true
+    },
+    {
+      "idx": 16,
+      "version": "7",
+      "when": 1798052048183,
+      "tag": "0016_student_setup_drafts",
+      "breakpoints": true
     }
   ]
 }

@@ -1,0 +1,289 @@
+.student-immersive-header:has(.vault),
+.student-header-scene:has(.vault) {
+  position: relative !important;
+  inset: auto !important;
+  width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  padding: 0 !important;
+  overflow: visible !important;
+  pointer-events: auto !important;
+}
+.vault {
+  isolation: isolate;
+  position: relative;
+  overflow: hidden;
+  border-radius: 22px;
+  background:
+    radial-gradient(ellipse at 75% 45%, #246361, transparent 52%),
+    linear-gradient(115deg, #081b28, #102e39);
+  color: #fff7e2;
+  padding: clamp(18px, 3vw, 40px);
+  font:
+    15px/1.5 "Segoe UI",
+    sans-serif;
+}
+.vault header,
+.vault footer,
+.vault span,
+.vault button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.vault header {
+  justify-content: space-between;
+  flex-wrap: wrap;
+  font-size: 13px;
+  border-bottom: 1px solid #ffffff30;
+  padding-bottom: 16px;
+}
+.vault header span:first-child,
+.vault small {
+  color: #f2d394;
+  text-transform: uppercase;
+  letter-spacing: 0.13em;
+  font-weight: 650;
+  font-size: 11px;
+}
+.vault-stage {
+  display: grid;
+  grid-template-columns: 42% 58%;
+  align-items: center;
+}
+.vault-copy {
+  position: relative;
+  z-index: 1;
+  overflow-wrap: anywhere;
+}
+.vault .vault-copy h2,
+.product-shell .vault .vault-copy h2 {
+  color: #fff9e9 !important;
+  font:
+    normal clamp(30px, 3.8vw, 60px) / 1.07 Georgia,
+    serif !important;
+  letter-spacing: -0.04em !important;
+  margin: 14px 0;
+}
+.vault-copy p,
+.vault-copy span {
+  color: #cae2dd !important;
+  margin: 12px 0;
+  font-size: 14px;
+}
+.vault button,
+.vault a {
+  cursor: pointer;
+  background: #ffffff0b;
+  border: 1px solid #ffffff45;
+  color: inherit;
+  padding: 10px 14px;
+  border-radius: 50px !important;
+  font-weight: 600;
+  min-height: 42px;
+}
+.vault button:hover {
+  background: #ffffff21;
+}
+.vault button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.vault button.vault-open,
+.vault a {
+  background: #f6dfa9;
+  color: #152935;
+  margin-top: 24px;
+  display: inline-flex;
+}
+.vault-art {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-width: 0;
+  height: clamp(330px, 34vw, 480px);
+  perspective: 1050px;
+  color: #edce90;
+}
+.vault-art > div {
+  position: absolute !important;
+  inset: 0;
+  pointer-events: none;
+}
+.vault-art:before {
+  content: "";
+  position: absolute;
+  width: 74%;
+  height: 8%;
+  bottom: 6%;
+  border-radius: 100%;
+  background: #0007;
+  filter: blur(16px);
+}
+.vault-art .vault-frame,
+.product-shell .vault-art .vault-frame {
+  position: relative;
+  width: 79%;
+  aspect-ratio: 1.47;
+  max-height: 80%;
+  background: #fcf8ed !important;
+  color: #163d44;
+  padding: 3%;
+  border: 5px ridge #d9b469;
+  border-radius: 4px !important;
+  box-shadow:
+    0 0 0 3px #16252a,
+    0 0 0 5px #c0995c,
+    0 12px 0 #75522e,
+    0 32px 48px #04141888;
+  transform: rotateY(var(--tilt, -11deg)) rotateX(5deg) rotateZ(-3deg);
+  transition: transform 0.35s ease;
+}
+.vault-frame img {
+  position: absolute;
+  inset: 4%;
+  width: 92%;
+  height: 92%;
+  object-fit: contain;
+}
+.vault-frame span {
+  margin: auto;
+  flex-direction: column;
+  text-align: center;
+  overflow-wrap: anywhere;
+  max-width: 100%;
+  font: clamp(16px, 2vw, 30px) / 1.15 Georgia;
+  max-height: 100%;
+  overflow: hidden;
+}
+.vault footer {
+  border-top: 1px solid #ffffff30;
+  padding-top: 16px;
+  flex-wrap: wrap;
+  font-variant-numeric: tabular-nums;
+}
+.vault footer button:last-child {
+  margin-left: auto;
+}
+.vault dialog {
+  margin: auto;
+  width: min(960px, 94vw);
+  max-height: 92dvh;
+  background: #f9f8f4;
+  color: #142d37;
+  border: 0;
+  border-radius: 18px;
+  padding: 18px;
+  overflow: auto;
+  overflow-wrap: anywhere;
+}
+.vault dialog::backdrop {
+  background: #041923cf;
+  backdrop-filter: blur(6px);
+}
+.vault dialog header {
+  position: sticky;
+  top: -18px;
+  background: #f9f8f4;
+  z-index: 1;
+  flex-wrap: nowrap;
+  font-size: 18px;
+  padding: 10px 0;
+}
+.vault dialog button {
+  border-color: #b7c8c9;
+  color: #12333d;
+  background: white;
+}
+.vault dialog small {
+  color: #77602c;
+}
+.vault dialog article {
+  padding: 18px 0;
+}
+.vault-reader {
+  max-height: 55dvh;
+  overflow: auto;
+  background: #e4e9e9;
+}
+.vault-reader img {
+  max-width: none;
+  display: block;
+}
+@media (max-width: 760px) {
+  .vault-stage {
+    grid-template-columns: 100%;
+  }
+  .vault-art {
+    grid-row: 1;
+    height: clamp(230px, 65vw, 340px);
+  }
+  .vault-copy {
+    padding: 8px 0 22px;
+  }
+  .vault footer {
+    gap: 6px;
+  }
+  .vault footer button {
+    padding: 9px;
+  }
+  .vault-art .vault-frame {
+    max-width: 390px;
+  }
+  .vault header {
+    gap: 6px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .vault .vault-art .vault-frame {
+    transform: none;
+    transition: none;
+  }
+}
+
+.vault-wall {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(min(140px, 100%), 1fr));
+  max-height: 410px;
+  overflow: auto;
+  padding: 16px 6px;
+  perspective: 950px;
+}
+.vault .vault-wall button {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: 6px;
+  min-width: 0;
+  padding: 12px;
+  border-radius: 12px;
+  background: #ffffff0b;
+  border: 1px solid #ffffff36;
+  color: white;
+  transition: transform 0.25s;
+}
+.vault-wall strong {
+  font-size: 13px;
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+.vault-wall small {
+  color: #b4d7da;
+}
+.vault-wall img {
+  width: 100%;
+  max-width: 170px;
+  background: ivory;
+  box-shadow: 0 6px 12px #0005;
+  border: 3px ridge #eaca87;
+}
+.vault .vault-wall button[aria-pressed="true"] {
+  border-color: #ffdc91;
+  background: #ffdc911a;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .vault .vault-wall button:hover {
+    transform: translateY(-5px) rotateY(-7deg);
+  }
+}

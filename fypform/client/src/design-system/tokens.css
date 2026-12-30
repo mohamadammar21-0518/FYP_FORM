@@ -1,0 +1,146 @@
+/* ═══════════════════════════════════════════════════════════════
+   AIU STUDENT PORTAL — DESIGN TOKENS
+   Light blue + green palette · Top nav · Collapsible sidebar
+   ═══════════════════════════════════════════════════════════════ */
+
+:root {
+  /* ── Brand palette ──────────────────────────────────────────── */
+  --sp-blue-50:  #eef6ff;
+  --sp-blue-100: #dbeeff;
+  --sp-blue-200: #b9dcfe;
+  --sp-blue-300: #7cc3fd;
+  --sp-blue-400: #3ba4f9;
+  --sp-blue-500: #1486ea;
+  --sp-blue-600: #0d6dd0;
+  --sp-blue-700: #0a52a8;
+  --sp-blue-800: #09418a;
+  --sp-blue-900: #082f63;
+
+  --sp-green-50:  #f0faf4;
+  --sp-green-100: #dcf4e7;
+  --sp-green-200: #b8e9d0;
+  --sp-green-300: #80d4b0;
+  --sp-green-400: #4bba8a;
+  --sp-green-500: #2a9d6e;
+  --sp-green-600: #1f8059;
+  --sp-green-700: #1a6648;
+  --sp-green-800: #164f39;
+  --sp-green-900: #113b2c;
+
+  /* ── Semantic colours ───────────────────────────────────────── */
+  --sp-accent:        var(--sp-blue-600);
+  --sp-accent-hover:  var(--sp-blue-700);
+  --sp-accent-soft:   var(--sp-blue-50);
+  --sp-accent-border: var(--sp-blue-200);
+
+  --sp-success:       var(--sp-green-600);
+  --sp-success-soft:  var(--sp-green-50);
+  --sp-success-border:var(--sp-green-200);
+
+  --sp-warning:       #c8740a;
+  --sp-warning-soft:  #fff8ed;
+  --sp-warning-border:#fde68a;
+
+  --sp-danger:        #c0273a;
+  --sp-danger-soft:   #fff0f2;
+  --sp-danger-border: #fecdd3;
+
+  /* ── Neutral ink / surface ──────────────────────────────────── */
+  --sp-ink-900:  #0d1b2a;   /* headings        */
+  --sp-ink-700:  #1e3a5f;   /* body text       */
+  --sp-ink-500:  #4a6480;   /* secondary text  */
+  --sp-ink-400:  #6b87a3;   /* placeholder     */
+  --sp-ink-300:  #9ab1c8;   /* disabled text   */
+
+  --sp-surface-0:  #ffffff;   /* card / panel     */
+  --sp-surface-1:  #f4f8fc;   /* page background  */
+  --sp-surface-2:  #eaf1f8;   /* hover tint       */
+  --sp-surface-3:  #dde8f2;   /* active tint      */
+
+  --sp-border:     #d0dde9;
+  --sp-border-soft:#e5edf5;
+
+  /* ── Sidebar specific ───────────────────────────────────────── */
+  --sp-sidebar-bg:        #0a1e35;
+  --sp-sidebar-hover:     #12304f;
+  --sp-sidebar-active:    #1a4068;
+  --sp-sidebar-text:      #c8ddf0;
+  --sp-sidebar-text-muted:#6e97ba;
+  --sp-sidebar-border:    #1c3454;
+  --sp-sidebar-width:     240px;
+  --sp-sidebar-width-col: 64px;
+
+  /* ── Topbar ─────────────────────────────────────────────────── */
+  --sp-topbar-h:   56px;
+  --sp-topbar-bg:  #ffffff;
+  --sp-topbar-border: #d8e6f0;
+
+  /* ── Typography ─────────────────────────────────────────────── */
+  --sp-font-sans: "IBM Plex Sans", system-ui, -apple-system, sans-serif;
+  --sp-font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  --sp-text-xs:   0.72rem;   /* 11.5px */
+  --sp-text-sm:   0.825rem;  /* 13.2px */
+  --sp-text-base: 0.9375rem; /* 15px   */
+  --sp-text-md:   1.0625rem; /* 17px   */
+  --sp-text-lg:   1.25rem;   /* 20px   */
+  --sp-text-xl:   1.5rem;    /* 24px   */
+  --sp-text-2xl:  1.875rem;  /* 30px   */
+  --sp-text-3xl:  2.25rem;   /* 36px   */
+
+  --sp-weight-regular: 400;
+  --sp-weight-medium:  500;
+  --sp-weight-semibold:600;
+  --sp-weight-bold:    700;
+
+  /* ── Spacing ────────────────────────────────────────────────── */
+  --sp-space-1:   4px;
+  --sp-space-2:   8px;
+  --sp-space-3:   12px;
+  --sp-space-4:   16px;
+  --sp-space-5:   20px;
+  --sp-space-6:   24px;
+  --sp-space-8:   32px;
+  --sp-space-10:  40px;
+  --sp-space-12:  48px;
+  --sp-space-16:  64px;
+
+  /* ── Radius ─────────────────────────────────────────────────── */
+  --sp-radius-sm:  6px;
+  --sp-radius-md:  10px;
+  --sp-radius-lg:  14px;
+  --sp-radius-xl:  20px;
+  --sp-radius-full:9999px;
+
+  /* ── Shadow ─────────────────────────────────────────────────── */
+  --sp-shadow-xs:  0 1px 2px rgba(13,43,80,.06);
+  --sp-shadow-sm:  0 2px 6px rgba(13,43,80,.08);
+  --sp-shadow-md:  0 4px 14px rgba(13,43,80,.10);
+  --sp-shadow-lg:  0 8px 28px rgba(13,43,80,.13);
+  --sp-shadow-xl:  0 16px 48px rgba(13,43,80,.16);
+
+  /* ── Motion ─────────────────────────────────────────────────── */
+  --sp-ease:        cubic-bezier(.22,.68,0,1.2);
+  --sp-ease-out:    cubic-bezier(0,0,.4,1);
+  --sp-duration-xs: 100ms;
+  --sp-duration-sm: 160ms;
+  --sp-duration-md: 240ms;
+  --sp-duration-lg: 360ms;
+
+  /* ── Z-index layers ─────────────────────────────────────────── */
+  --sp-z-base:    1;
+  --sp-z-sticky:  10;
+  --sp-z-overlay: 100;
+  --sp-z-modal:   200;
+  --sp-z-toast:   300;
+}
+
+/* ── Reduced-motion override ─────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --sp-duration-xs: 0ms;
+    --sp-duration-sm: 0ms;
+    --sp-duration-md: 0ms;
+    --sp-duration-lg: 0ms;
+  }
+}

@@ -1,0 +1,127 @@
+.ains {
+  color: #182c4b;
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+.ains header,
+.ains nav,
+.ains-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin: 15px 0;
+}
+.ains header {
+  justify-content: space-between;
+}
+.ains button,
+.ains select {
+  border: 1px solid #d4deef;
+  border-radius: 10px;
+  background: white;
+  color: #233958;
+  padding: 10px 14px;
+  cursor: pointer;
+  min-height: 43px;
+  font: inherit;
+  max-width: 100%;
+}
+.ains button[aria-pressed="true"],
+.ains button:hover {
+  background: #4235ad;
+  color: white;
+}
+.ains label {
+  display: grid;
+  gap: 6px;
+  max-width: 100%;
+  min-width: 0;
+}
+.ains-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin: 18px 0;
+}
+.ains-summary div {
+  background: #eef3fc;
+  padding: 16px;
+  border-radius: 14px;
+}
+.ains-summary strong {
+  display: block;
+  font-size: 25px;
+}
+.ains-list {
+  overflow: auto;
+  max-height: 450px;
+}
+.ains-list button {
+  display: grid;
+  grid-template-columns: 32% 1fr 75px;
+  text-align: left;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  border: 0;
+  border-bottom: 1px solid #dee6ee;
+  border-radius: 0;
+}
+.ains small {
+  display: block;
+  font-size: 13px;
+  margin: 5px 0;
+}
+.ains-bar {
+  background: #dde5f1;
+  height: 10px;
+  border-radius: 10px;
+}
+.ains-bar i {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+}
+.ains article {
+  padding: 15px 0;
+  border-top: 1px solid #dee6ee;
+}
+@media (max-width: 650px) {
+  .ains-summary div {
+    padding: 8px;
+    font-size: 13px;
+  }
+  .ains-summary strong {
+    font-size: 18px;
+  }
+  .ains-list button {
+    grid-template-columns: 1fr auto;
+  }
+  .ains-bar {
+    grid-row: 2;
+    grid-column: 1/-1;
+  }
+}
+.ains button.country-row {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  gap: 16px;
+  align-items: center;
+  text-align: left;
+  margin: 6px 0;
+  padding: 16px;
+}
+.ains .country-row .ains-bar {
+  display: block;
+}
+@media (max-width: 760px) {
+  .ains button.country-row {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  .country-row > span:first-child {
+    grid-column: 1/-1;
+  }
+}

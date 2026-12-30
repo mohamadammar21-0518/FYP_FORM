@@ -1,0 +1,27 @@
+.student-results-form { border:1px solid #dbe6ef; background:#fff; border-radius:16px; padding:24px; margin-top:24px; display:grid; gap:20px; color:#16386b; }
+.result-review-header { display:flex; align-items:flex-start; justify-content:space-between; gap:20px; }
+.result-review-header>div>span { font-size:10px; letter-spacing:1.3px; color:#428b91; font-weight:700; }
+.student-results-form .result-review-header h3 { font-size:23px; line-height:1.4; margin:8px 0; }
+.result-review-header p,.student-results-form>p { color:#687f95; font-size:13px; line-height:1.65; margin:0; }
+.result-review-badge { font-size:11px; color:#97662f; background:#fff4df; border-radius:20px; padding:7px 12px; white-space:nowrap; }
+.result-review-summary { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; padding:20px; background:#eef7f9; border-radius:12px; }
+.result-review-summary div { display:grid; gap:8px; }
+.result-review-summary small { color:#567a8d; font-size:11px; }
+.result-review-summary strong { font-size:26px; }
+.student-results-form>.student-results-controls:not(.result-review-actions) { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; background:#f7f9fc; border:1px solid #e3ebf3; border-radius:12px; padding:20px; }
+.student-results-form label { display:grid; gap:8px; font-size:12px; font-weight:600; color:#3c5b78; min-width:0; }
+.student-results-form :is(input:not([type=checkbox]),select) { width:100%; min-width:0; min-height:46px; border-radius:8px; border:1px solid #cbdbe9; padding:10px 12px; font-size:14px; color:#183a6e; background:#fff; }
+.student-results-form :is(input,select,button):focus-visible { outline:3px solid #00aaa7; outline-offset:3px; }
+.student-results-form .result-review-course { display:grid; grid-template-columns:minmax(110px,1fr) minmax(180px,2fr) minmax(100px,.8fr) minmax(80px,.7fr) auto; align-items:end; gap:16px; padding:22px; margin:0; min-width:0; border:1px solid #dce5ef; border-radius:12px; background:#fff; transition:box-shadow .15s,border-color .15s; }
+.result-review-course:focus-within { border-color:#55aaa9; box-shadow:0 0 0 3px #00aaa70b; }
+.result-review-course legend { padding:0 8px; font-size:12px; color:#245a77; font-weight:700; }
+.result-review-course button { min-height:42px; border:0; border-radius:8px; background:#fff0ea; color:#a34e35; padding:10px 12px; cursor:pointer; font-size:12px; }
+.result-review-course button:disabled { opacity:.4; cursor:default; }
+.student-results-form .result-review-actions { display:flex; flex-wrap:wrap; align-items:center; gap:14px; padding:20px; border:1px solid #dce5ef; border-radius:12px; background:#f6f9fc; }
+.result-review-actions>label { flex-basis:100%; background:#edf5fa; padding:14px; border-radius:8px; font-weight:500; line-height:1.65; }
+.result-review-actions>label input { accent-color:#008f91; width:17px; height:17px; vertical-align:middle; }
+.result-review-actions button { border:1px solid #ccdbe7; color:#28506f; background:white; padding:11px 15px; border-radius:8px; font-size:12px; cursor:pointer; }
+.result-review-actions button.student-results-save { background:#153871; border-color:#153871; color:white; margin-left:auto; }
+.result-review-actions button:disabled { opacity:.5; cursor:default; }
+@media(max-width:1100px) { .student-results-form .result-review-course { grid-template-columns:repeat(2,minmax(0,1fr)); } .result-review-course>button { justify-self:end; grid-column:1/-1; } }
+@media(max-width:600px) { .student-results-form { padding:16px; gap:17px; } .result-review-header { flex-direction:column; gap:10px; } .student-results-form .result-review-header h3 { font-size:21px; } .result-review-summary { gap:10px; padding:15px; } .result-review-summary strong { font-size:23px; } .result-review-summary small { font-size:10px; } .student-results-form .result-review-course { padding:16px; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; } .result-review-course>label:nth-of-type(2) { grid-column:1/-1; grid-row:2; } .student-results-form>.student-results-controls:not(.result-review-actions) { padding:16px; gap:13px; } .student-results-form .result-review-actions { padding:14px; } .result-review-actions button.student-results-save { margin-left:0; } }
