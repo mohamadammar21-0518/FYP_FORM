@@ -24,6 +24,9 @@ function csvCell(value: string | number | null) {
 }
 
 type Submission = {
+  school?: string | null;
+  programme?: string | null;
+  previousGrades?: unknown;
   id: number;
   fullName: string;
   studentId: string;
@@ -113,14 +116,14 @@ function AdminDashboard() {
     const courseHeaders = Array.from({ length: maxCourses }, (_, i) =>
       [`Course ${i + 1} Code`, `Course ${i + 1} Name`, `Course ${i + 1} Attendance (%)`, `Course ${i + 1} Grade`]
     ).flat();
-    const headers = ["#", "Full Name", "Student ID", "Intake Year", "Semester", ...courseHeaders, "GPA", "CGPA", "Submitted At", "Student Advisor"];
+    const headers = ["#", "Full Name", "Student ID", "School", "Programme", "Previous Grades", "Intake Year", "Semester", ...courseHeaders, "GPA", "CGPA", "Submitted At", "Student Advisor"];
     const rows = filtered.map((s, i) => {
       const ca = s.courseAttendance ?? [];
       const courseCols = Array.from({ length: maxCourses }, (_, ci) => {
         const c = ca[ci];
         return c ? [c.courseCode, c.courseName, c.attendancePercentage, c.grade ?? ""] : ["", "", "", ""];
       }).flat();
-      return [i + 1, s.fullName, s.studentId, formatIntake(s.intakeYear), s.semester,
+      return [i + 1, s.fullName, s.studentId, s.school ?? "", s.programme ?? "", JSON.stringify(s.previousGrades ?? []), formatIntake(s.intakeYear), s.semester,
         ...courseCols, s.gpa ?? "", s.cgpa ?? "", new Date(s.createdAt).toISOString(), s.studentAdvisor];
     });
     const csv = [headers, ...rows].map(row => row.map(csvCell).join(",")).join("\r\n");

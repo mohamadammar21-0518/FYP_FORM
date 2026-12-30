@@ -195,7 +195,7 @@ export default function Home({ preview }: { preview?: Preview }) {
   };
 
   const addCourse = () => {
-    if (values.courses.length >= 8) return;
+    if (values.courses.length >= 10) return;
     setValues(v => ({ ...v, courses: [...v.courses, emptyCourse()] }));
   };
 
@@ -660,7 +660,7 @@ export default function Home({ preview }: { preview?: Preview }) {
                       </div>
                       <footer><span>{course.classesPerWeek&&teachingWeeks?Number(course.classesPerWeek)*Number(teachingWeeks)+" planned classes":"Add classes per week to see the planned total"}</span>{values.courses.length>1&&<button type="button" onClick={()=>removeCourse(index)} aria-label={"Remove course "+(index+1)}><Trash2 size={14}/>Remove</button>}</footer>
                     </fieldset>)}
-                    {values.courses.length<8&&<button type="button" className="course-add-btn" onClick={addCourse}><Plus size={16}/>Add a course</button>}
+                    {values.courses.length<10&&<button type="button" className="course-add-btn" onClick={addCourse}><Plus size={16}/>Add a course</button>}
                     <p className="course-history-note">Record held and attended classes in Weekly reports. Existing attendance stays unchanged when you edit course details.</p>
                   </div> : <>                  <div className="course-builder">
                     {values.courses.map((course, index) => (
@@ -759,7 +759,7 @@ export default function Home({ preview }: { preview?: Preview }) {
                     ))}
                   </div>
 
-                  {values.courses.length < 8 && (
+                  {values.courses.length < 10 && (
                     <button
                       type="button"
                       className="course-add-btn"
@@ -773,7 +773,7 @@ export default function Home({ preview }: { preview?: Preview }) {
                     className="field-hint"
                     style={{ marginLeft: 0, marginTop: 14 }}
                   >
-                    You can add up to 8 courses. Enter the percentage shown in
+                    You can add up to 10 courses. Enter the percentage shown in
                     Student Hub (0–100).
                   </p>
 </>}
